@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-28--polyglot-90-gigachat/rust/exercises/practice/decimal",
+    "testcase": "decimal",
+    "model": "openai/gigachat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 201.01610136032104,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 5,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 4,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 88237,
+    "completion_tokens": 19134,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "b3176c97f90e620c44d94457a3168ed05587f2a4"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "5eb7902fdeb28fd121dc782f2c200a97248ee1ac"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "41af2cadc1e9dc412196f59c57bb663bc8243183"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "41af2cadc1e9dc412196f59c57bb663bc8243183"
+        ]
+    ]
+}

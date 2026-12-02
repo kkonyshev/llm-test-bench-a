@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-28--polyglot-90-gigachat/java/exercises/practice/simple-linked-list",
+    "testcase": "simple-linked-list",
+    "model": "openai/gigachat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 12.569656372070312,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6174,
+    "completion_tokens": 1991,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "0d1cb38f4e921b89b7ffd463c383bf3485a2e9ee"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "42eecdb52ab08c582ce8771432db43f9169f1255"
+        ]
+    ]
+}

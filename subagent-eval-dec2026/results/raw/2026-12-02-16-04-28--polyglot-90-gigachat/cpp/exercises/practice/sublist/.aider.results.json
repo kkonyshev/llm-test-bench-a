@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-28--polyglot-90-gigachat/cpp/exercises/practice/sublist",
+    "testcase": "sublist",
+    "model": "openai/gigachat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 86.11998414993286,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 5,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 76774,
+    "completion_tokens": 17451,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "0b958727aab4ce696402ffc93f8ff63502995ceb"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "6ad1bdc5c1a4bd63beb341077e67b696cd55169f"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "929434454631eb9ff9baf483b379d8533ac16dab"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "504e04b92b40e714f7e1201cfe5041e6c71123ae"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "bd956fa5c1b2cb41365d23b027275d9c0f0bf3af"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "dbad2a1bb090c9874bf725b121829f0c740a3b60"
+        ]
+    ]
+}

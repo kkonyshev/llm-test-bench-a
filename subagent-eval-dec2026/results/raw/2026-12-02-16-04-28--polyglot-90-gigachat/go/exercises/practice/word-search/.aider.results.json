@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-28--polyglot-90-gigachat/go/exercises/practice/word-search",
+    "testcase": "word-search",
+    "model": "openai/gigachat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 27.766052722930908,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 5187,
+    "completion_tokens": 6443,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "cfb8a6f9c3893cbd09cf4d841fb088ab17827931"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "66f536c62497cd83a077f8b93db994abc33b5e85"
+        ]
+    ]
+}

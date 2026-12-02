@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-28--polyglot-90-gigachat/java/exercises/practice/pythagorean-triplet",
+    "testcase": "pythagorean-triplet",
+    "model": "openai/gigachat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 126.86250042915344,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 3,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 3,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 31235,
+    "completion_tokens": 26876,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "c6dd826629fcaa3f255366a173f7691f25b850c7"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "da6818e34b86c62cb4b81dcd0efbf68309f81d57"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "721a056a01c460fa287dfa24d37ce7d868abc419"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "721a056a01c460fa287dfa24d37ce7d868abc419"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "b28424af1f3af2d95694c6ce7c174febb448bdf2"
+        ]
+    ]
+}

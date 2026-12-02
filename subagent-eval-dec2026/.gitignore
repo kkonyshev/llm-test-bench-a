@@ -1,0 +1,4 @@
+proxy/proxy.pid
+proxy/run_tag
+logs/proxy.out
+__pycache__/

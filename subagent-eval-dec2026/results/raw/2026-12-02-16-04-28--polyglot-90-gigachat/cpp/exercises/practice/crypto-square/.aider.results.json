@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-28--polyglot-90-gigachat/cpp/exercises/practice/crypto-square",
+    "testcase": "crypto-square",
+    "model": "openai/gigachat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 183.09008693695068,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 5,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 30802,
+    "completion_tokens": 43718,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "15ae121a3f4e3f46f752f9862b8e0caac13e05c8"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "9b3ccb18636681b60b55c55efb13dd204247662f"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "d4a523a7588df74592bd320f21d2f9cd1012457a"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "9b8c4c99ace68fdb17d83eb3a6a0f5bedf29005d"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "9c9d4897056b54f4e94f23fd4bbf1ed6e349d9cc"
+        ],
+        [
+            "fc677228daed28ff0cbe5fc21cbba99a5dace912",
+            "c59e71ae7f5eb133a9beb62a7aad19542b803f3a"
+        ]
+    ]
+}
