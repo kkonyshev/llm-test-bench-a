@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-03--polyglot-90-qwen-gptq/cpp/exercises/practice/diamond",
+    "testcase": "diamond",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 1531.6516208648682,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 37313,
+    "completion_tokens": 126886,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "3ac52fb8c969028fc76505c2dc803358b43bf5d4"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "4a5b320d4ea7ab36895824eecadad1dcec271ec1"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "1bd9f3ffaf776caccd76ccfae82fad49e03d4a32"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "aa896f1eb021f7fa25f8b9c6b12f965e6c1f9f2c"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "de2127568dd7c07de641b0562226d900bf8db3e0"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "b1c35d5db1091744a9d5708111bb60b50355126b"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "dceccc8c7001a762d561e08920bfbb237d2478a9"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "3df122e99267afe37a15b7f1e3aef9550b8ead53"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-02-19-53-18--polyglot-90-gigachat-t1.0-p0.95/java/exercises/practice/satellite",
+    "testcase": "satellite",
+    "model": "openai/gigachat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 29.258728504180908,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 5240,
+    "completion_tokens": 6798,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "f5c6face54854dccbfaf9e2b0910a0cc1d27937a"
+        ],
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "e45d716d3b431a2a4f681e471b46660f8d9b9f66"
+        ]
+    ]
+}

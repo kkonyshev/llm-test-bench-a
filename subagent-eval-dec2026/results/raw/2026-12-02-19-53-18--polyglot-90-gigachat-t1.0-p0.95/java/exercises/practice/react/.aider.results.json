@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-02-19-53-18--polyglot-90-gigachat-t1.0-p0.95/java/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/gigachat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 99.84245443344116,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 12290,
+    "completion_tokens": 20779,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "c358da43b36cbc3ae8532ca4e320da348e0a833e"
+        ],
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "406b40c77aebab96f19fd6530a3df37c0479a70f"
+        ],
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "793fc42bda12352ce06508e12a74780ecc59e506"
+        ]
+    ]
+}

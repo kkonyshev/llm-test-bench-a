@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-02-19-53-18--polyglot-90-gigachat-t1.0-p0.95/cpp/exercises/practice/diamond",
+    "testcase": "diamond",
+    "model": "openai/gigachat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 26.271573781967163,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 10766,
+    "completion_tokens": 4691,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "6edef50a9e98b6326546303cd88e6da012ff2846"
+        ],
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "60f6e59320c0e68321c15f1c5d3cf3a5eac6da73"
+        ],
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "9f3d8295a74874d07ce4dec913b685fe912fef5b"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-02-19-53-18--polyglot-90-gigachat-t1.0-p0.95/rust/exercises/practice/simple-cipher",
+    "testcase": "simple-cipher",
+    "model": "openai/gigachat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 67.0074565410614,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9159,
+    "completion_tokens": 16632,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "455fe05b10d751fbedc61070bdf1c84ddcbaa84b"
+        ],
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "b41b8897c43de83ac83ca00ab1573e4b27aa3f07"
+        ]
+    ]
+}

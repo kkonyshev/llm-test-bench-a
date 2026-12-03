@@ -1,0 +1,42 @@
+{
+    "testdir": "/benchmarks/2026-12-02-22-09-43--polyglot-90-deepseek-t1.0-p0.95/cpp/exercises/practice/diamond",
+    "testcase": "diamond",
+    "model": "openai/deepseek",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 1059.1288223266602,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 11709,
+    "completion_tokens": 53193,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "40976d69f3c391370ad35fc425d3b35df0f8f6a6"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "dbe8216b04efb1b328b4cb3f295604b8372fbc30"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "a1ef5aa5c15796fa4192812236fcb133c09a359c"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "f3c8090e0036a7f9e286b87d407dd42a30ef7614"
+        ]
+    ]
+}

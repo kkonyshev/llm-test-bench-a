@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Task-by-model matrix for the Aider Polyglot-90 runs: which model solved which task, on which try, and how long it took.
+Usage: compare_tasks.py RAW_DIR [OUT_PREFIX]
+RAW_DIR holds the runs' result folders (<date>--polyglot-90-<run>/ with <lang>/exercises/practice/<task>/.aider.results.json);
+the newest folder of each run name is used. Writes OUT_PREFIX.csv (one row per task) and OUT_PREFIX.md (summary + matrix).
+Cell codes: 1 = solved on the 1st try, 2 = solved on the 2nd try (after seeing the failing tests), x = not solved, . = not run yet."""
+import csv, glob, json, os, sys
+from collections import OrderedDict
+
+# model and quantization for each profile (the run name adds the sampling: t0 = Aider's temperature 0)
+QUANT = {"qwen-gptq": "Qwen3.8-Flash-Next NVFP4-GPTQ", "qwen-iq3": "Qwen3.8-Flash-Next IQ3_S", "qwen36": "Qwen3.6-35B-A3B Q8_0",
+         "inkling": "Inkling-2-Mini UD-Q4_K_XL", "gigachat": "GigaChat4-37B-A4B Q4_K_M",
+         "deepseek": "DeepSeek-V4.1-Flash IST-DAS 2.25bpw", "hy4": "Hy4-Flash SQ-128"}
+
+
+def label(run):
+    prof = max((p for p in QUANT if run == p or run.startswith(p + "-")), key=len, default=None)
+    if not prof:
+        return run
+    rest = run[len(prof) + 1:] or "t0"
+    rest = rest.replace("card", "карточка").replace("t1.0-p0.95", "t1.0 p0.95")
+    return "%s, %s" % (QUANT[prof], rest)
+
+
+raw = sys.argv[1]
+out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(raw, "..", "tasks-matrix")
+runs = OrderedDict()
+for d in sorted(glob.glob(os.path.join(raw, "*--polyglot-90-*"))):
+    runs[d.split("--polyglot-90-", 1)[1]] = d          # sorted by date: the newest folder of a run name wins
+tasks, res = set(), {}
+subset = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "aider", "SUBSET-polyglot-90.txt")
+if os.path.exists(subset):
+    tasks.update(l.strip() for l in open(subset) if l.strip() and not l.startswith("#"))
+for run, d in runs.items():
+    for f in glob.glob(os.path.join(d, "*", "exercises", "practice", "*", ".aider.results.json")):
+        rel = os.path.relpath(f, d).split(os.sep)
+        key = "%s/%s" % (rel[0], rel[3])
+        tasks.add(key)
+        r = json.load(open(f))
+        t = r.get("tests_outcomes") or []
+        code = "1" if t and t[0] else "2" if t and t[-1] else "x"
+        res[(key, run)] = dict(code=code, s=round(r.get("duration", 0)), out=r.get("completion_tokens") or 0,
+                               malformed=r.get("num_malformed_responses", 0), loops=r.get("num_exhausted_context_windows", 0))
+tasks = sorted(tasks)
+names = list(runs)
+with open(out + ".csv", "w", newline="") as f:
+    w = csv.writer(f)
+    w.writerow(["language", "task"] + [h for n in names for h in (label(n) + " result", label(n) + " seconds", label(n) + " output tokens")])
+    for k in tasks:
+        row = k.split("/", 1)
+        for n in names:
+            x = res.get((k, n))
+            row += [x["code"], x["s"], x["out"]] if x else [".", "", ""]
+        w.writerow(row)
+lines = ["# Aider Polyglot-90: задача × модель", "",
+         "Коды: **1** — решено с 1-й попытки, **2** — со 2-й (после вывода упавших тестов), **x** — не решено, **.** — ещё не прогонялось. "
+         "В скобках — минуты на задачу.", "", "## Итог", "",
+         "| Прогон | Прогнано | С 1-й | Со 2-й | Минут на задачу (медиана) |", "|---|---|---|---|---|"]
+for n in names:
+    xs = [res[(k, n)] for k in tasks if (k, n) in res]
+    if not xs:
+        continue
+    p1 = sum(1 for x in xs if x["code"] == "1"); p2 = sum(1 for x in xs if x["code"] in "12")
+    med = sorted(x["s"] for x in xs)[len(xs) // 2] / 60.0
+    lines.append("| %s | %d | %d (%.0f %%) | %d (%.0f %%) | %.1f |" % (label(n), len(xs), p1, 100.0 * p1 / len(xs), p2, 100.0 * p2 / len(xs), med))
+lines += ["", "## По задачам", "", "| Язык | Задача | " + " | ".join(label(n) for n in names) + " |", "|---|---|" + "---|" * len(names)]
+for k in tasks:
+    lang, task = k.split("/", 1)
+    cells = []
+    for n in names:
+        x = res.get((k, n))
+        cells.append("." if not x else "%s (%.0f)" % (x["code"], x["s"] / 60.0))
+    lines.append("| %s | %s | %s |" % (lang, task, " | ".join(cells)))
+open(out + ".md", "w").write("\n".join(lines) + "\n")
+print("%d tasks x %d runs -> %s.csv, %s.md" % (len(tasks), len(names), out, out))

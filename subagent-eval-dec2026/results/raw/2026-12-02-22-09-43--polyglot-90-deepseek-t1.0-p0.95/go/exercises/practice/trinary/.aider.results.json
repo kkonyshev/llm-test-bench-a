@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-02-22-09-43--polyglot-90-deepseek-t1.0-p0.95/go/exercises/practice/trinary",
+    "testcase": "trinary",
+    "model": "openai/deepseek",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 263.36029052734375,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 5001,
+    "completion_tokens": 11601,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "47641975dd152008177b44aea4e470e87aacc6e0"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "c23834eb40c1eaa4ea2eb86dfb445ab7188bbfbe"
+        ]
+    ]
+}

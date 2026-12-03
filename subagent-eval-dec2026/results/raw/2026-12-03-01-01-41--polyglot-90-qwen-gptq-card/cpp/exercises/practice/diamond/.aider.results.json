@@ -1,0 +1,42 @@
+{
+    "testdir": "/benchmarks/2026-12-03-01-01-41--polyglot-90-qwen-gptq-card/cpp/exercises/practice/diamond",
+    "testcase": "diamond",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 736.3718912601471,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13619,
+    "completion_tokens": 47427,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "0ef0e2d804fbb946b5c72248b9cb5fc7693a7fa5"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "223f22bb9b10d3540023dff5c4cfc52d0cf2bc89"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "edd908c0df39f7cc98a3ef7d80b6cc3aa300fe9a"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "3fd94777d82461c38a58a3afb7edfc324686f8ed"
+        ]
+    ]
+}

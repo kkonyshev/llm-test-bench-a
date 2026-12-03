@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-03-01-01-41--polyglot-90-qwen-gptq-card/rust/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 979.5284538269043,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 27438,
+    "completion_tokens": 65592,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "c3f780fce38d8cbdfe15c3693f0d2ae094aa4da8"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "4d2813bbd416fdfbfa83aaa34914749c0a8cc460"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "c09ac21e42c525befc4f320951a16c90f9ec06d8"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "f9934c08a5ba89e8adbfca92b0e7f1cf6d7724e8"
+        ]
+    ]
+}

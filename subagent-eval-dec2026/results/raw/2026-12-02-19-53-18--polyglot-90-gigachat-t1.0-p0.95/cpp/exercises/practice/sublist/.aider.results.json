@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-02-19-53-18--polyglot-90-gigachat-t1.0-p0.95/cpp/exercises/practice/sublist",
+    "testcase": "sublist",
+    "model": "openai/gigachat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 222.74792981147766,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 54929,
+    "completion_tokens": 46113,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "3c4856dbd81f47ce9ad40be8551162ed26717420"
+        ],
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "26c3b0bd4748341c2b2f275b3d20f06c6ea865e3"
+        ],
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "32914aa224c11d9e89d73292893857b0ca1c203a"
+        ],
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "5dda0959828d212ea3d68f9877da96b5a240610d"
+        ],
+        [
+            "91d5fb8bf168708d69fc2b1213e16325d3978b2d",
+            "c8eda01cfcaa7e9130f08941fd717e9587effcaa"
+        ]
+    ]
+}

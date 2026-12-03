@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-02-22-09-43--polyglot-90-deepseek-t1.0-p0.95/cpp/exercises/practice/clock",
+    "testcase": "clock",
+    "model": "openai/deepseek",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 2817.549565076828,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 2,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 124352,
+    "completion_tokens": 68476,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "9604f3df2d9b193b942f3bf2e82ecb207b30045c"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "c3be0daf438bcf7c9fd6e79604d10289f4e55612"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "6aa7cf804ae600fae89c54c21512e368f71ae57d"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "8836fba0ecf719588b3c790c541d5319b68088f0"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "7ccd33e74c5a997bfe94cabc2aedf62dc344f672"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "24b804efa65fd84e7234989465db0a91ff8840e9"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "fd9dfc25e8a0603ef560265afef80f39467c9953"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "3c02ef4f526b6f406530e9b978568adab4c0cbe1"
+        ]
+    ]
+}

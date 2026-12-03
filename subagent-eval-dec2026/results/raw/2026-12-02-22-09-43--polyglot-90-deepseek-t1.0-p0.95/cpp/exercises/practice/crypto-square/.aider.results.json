@@ -1,0 +1,42 @@
+{
+    "testdir": "/benchmarks/2026-12-02-22-09-43--polyglot-90-deepseek-t1.0-p0.95/cpp/exercises/practice/crypto-square",
+    "testcase": "crypto-square",
+    "model": "openai/deepseek",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 1244.0387449264526,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16617,
+    "completion_tokens": 58659,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "5ee655e05a808dc3d92322d7990cf20ac47e3437"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "522a970e0d0e5ad3be3ffb3522c0cf2a9ec0dbc5"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "c73b40b885a2e8b03a370a411997fd714dd0c9b0"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "340a151c23ddf1b8bc1d8f7b35e2931bb521d6e5"
+        ]
+    ]
+}

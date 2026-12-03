@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-03--polyglot-90-qwen-gptq/cpp/exercises/practice/robot-name",
+    "testcase": "robot-name",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 991.3830907344818,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 19725,
+    "completion_tokens": 73269,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "d720d58175be8b05aba17aadd31813fd96a4f1b4"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "9ec00b5e140b0594869d0053cbb01399f640c0ec"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "3b0240b68b18cb66361de9e7a56a061d76ed4715"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "dae474d3d7dd6c11c2af4c732576f102b84e608d"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "d605eb06154695c62d07799d2b2af9e20cbc72d4"
+        ]
+    ]
+}

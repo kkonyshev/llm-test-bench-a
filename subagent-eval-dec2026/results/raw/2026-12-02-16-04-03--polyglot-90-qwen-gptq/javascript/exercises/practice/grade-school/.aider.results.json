@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-03--polyglot-90-qwen-gptq/javascript/exercises/practice/grade-school",
+    "testcase": "grade-school",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 89.81374001502991,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 5900,
+    "completion_tokens": 6022,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "928d22a1e936ed57b81a2d86ebbe8de2fad690d8"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "04070c68515bfd21e51027c42a8cd7fc247ccc1f"
+        ]
+    ]
+}

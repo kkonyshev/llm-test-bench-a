@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-03--polyglot-90-qwen-gptq/rust/exercises/practice/decimal",
+    "testcase": "decimal",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 676.8031857013702,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 11068,
+    "completion_tokens": 52183,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "a3a18182c6075160f68171e3665f0c72d75deef8"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "e30431d89853a298ed7b39945b442ad2488e5f5a"
+        ]
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-02-22-09-43--polyglot-90-deepseek-t1.0-p0.95/cpp/exercises/practice/spiral-matrix",
+    "testcase": "spiral-matrix",
+    "model": "openai/deepseek",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 1951.179851770401,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 654327,
+    "completion_tokens": 72529,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "7eb2e8288fac2e9853983001d981dbf5610bdf39"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "35cca76c4069da7b6a9b5584692eccc0301bc0fd"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "033c58a79c84e4c8bf053812374c69d9dd8a3b40"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "350db033ba81f9e93e1003ea71218745b8d57a03"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "25dc0cd07164dcec4c96756a621c0b650acb4888"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "c25cf54d5f6d629fc1ea44b0bd2d62fe3d704107"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "af228b4a250d924b65a938d098c5db9eadb74929"
+        ],
+        [
+            "df4abd866d9cb31fe6e6f9ff9a736526ab228369",
+            "a4c8f0096862d5220f7a43909447b1ecc9bc0225"
+        ]
+    ]
+}

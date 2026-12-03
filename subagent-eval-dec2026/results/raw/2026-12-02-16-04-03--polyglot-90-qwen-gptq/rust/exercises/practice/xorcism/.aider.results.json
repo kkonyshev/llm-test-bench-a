@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-03--polyglot-90-qwen-gptq/rust/exercises/practice/xorcism",
+    "testcase": "xorcism",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 487.1476562023163,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 10003,
+    "completion_tokens": 35976,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "2b5fe31b3826f23b05ac6e49d8b5f3b8e0fbd1ee"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "b56094adc783bb3ef51cd5d6813810ff60dfac8e"
+        ]
+    ]
+}

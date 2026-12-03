@@ -1,0 +1,55 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-03--polyglot-90-qwen-gptq/cpp/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 1503.7068383693695,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 6,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 47212,
+    "completion_tokens": 114932,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "c2ba9f11d5e09a8f437643f1e612dce2ac954cee"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "f626d87fe049272a7fce6405545092bdf4d139c9"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "0e183b910e9eba3b76d6b9ad2b4e2ec6e00e4ca5"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "ede54ace83c2a38da5e635f8714fc77c3f65387d"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "0af0e5b35e5c0265fb6f390de5089671b1cec497"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "f9bf3cef925c55a2a4fe8946082e52acf2987edc"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "5c306118218d7379c2eb49f0b2c0fc5198669959"
+        ]
+    ]
+}

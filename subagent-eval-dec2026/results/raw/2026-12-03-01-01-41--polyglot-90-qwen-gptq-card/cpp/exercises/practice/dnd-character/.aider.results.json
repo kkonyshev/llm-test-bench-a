@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-03-01-01-41--polyglot-90-qwen-gptq-card/cpp/exercises/practice/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 672.092915058136,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 12746,
+    "completion_tokens": 44349,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "fb146ec279d3a2b9163fe22acba686d9b229e8f1"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "58f52d0e2f205072de6011e75f5232bd3375bead"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "68d500b1104e434f5605b96be04b0d11ce18936d"
+        ]
+    ]
+}

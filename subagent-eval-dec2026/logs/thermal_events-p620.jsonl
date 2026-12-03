@@ -1,0 +1,4 @@
+{"ts": "2026-12-03T01:55:20", "event": "pause", "hot": ["cpu"], "containers": 1, "cpu": 89.0, "gpu": 60.0, "nvme": 37.9}
+{"ts": "2026-12-03T02:25:25", "event": "resume", "paused_min": 30, "cpu": 70.1, "gpu": 38.0, "nvme": 33.9}
+{"ts": "2026-12-03T02:43:59", "event": "pause", "hot": ["cpu"], "containers": 1, "cpu": 89.0, "gpu": 63.0, "nvme": 37.9}
+{"ts": "2026-12-03T03:14:05", "event": "resume", "paused_min": 30, "cpu": 69.0, "gpu": 37.0, "nvme": 32.9}

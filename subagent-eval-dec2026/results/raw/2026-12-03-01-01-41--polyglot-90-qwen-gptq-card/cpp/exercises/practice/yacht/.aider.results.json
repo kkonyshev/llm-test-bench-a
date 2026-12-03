@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-03-01-01-41--polyglot-90-qwen-gptq-card/cpp/exercises/practice/yacht",
+    "testcase": "yacht",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 2164.7284214496613,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 116245,
+    "completion_tokens": 137743,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "d03b393e77a7f8ad2daaf0b4920a6e67aec557a1"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "c7289a3b449391885a948af732d92988900606ca"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "d68cd078e29063bf2d4b54ccfe700ea3f6f0ad2c"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "3e14791fbbe2f9fb7f9bb08236bb79058f3ce532"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "362a7fba4e8bd5887ad1a37245d6222219c73139"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "86080538cabb2d31393e578368b3887226048c4f"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "bee0dbd1fdd9213b87e917620bc00d90d845b952"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "501cd7f0cdebeff8a518507ad587290c612ddfdd"
+        ]
+    ]
+}

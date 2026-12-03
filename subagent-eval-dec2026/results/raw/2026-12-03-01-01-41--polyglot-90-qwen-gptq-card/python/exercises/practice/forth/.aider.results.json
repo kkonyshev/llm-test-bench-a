@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-03-01-01-41--polyglot-90-qwen-gptq-card/python/exercises/practice/forth",
+    "testcase": "forth",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 317.6449873447418,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 7960,
+    "completion_tokens": 21215,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "3203af5fa7d60ceec3e3ca29fe5b50242208f173"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "f09ad2422aefe9d16aeb662813878d590909850d"
+        ]
+    ]
+}

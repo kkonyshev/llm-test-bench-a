@@ -1,0 +1,42 @@
+{
+    "testdir": "/benchmarks/2026-12-03-01-01-41--polyglot-90-qwen-gptq-card/cpp/exercises/practice/perfect-numbers",
+    "testcase": "perfect-numbers",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 531.9059216976166,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13147,
+    "completion_tokens": 36572,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "a728be01d6f389945b389e826634caf530394d19"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "7cc2121a6fb50782794578b69f84345396f9adb2"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "b219cb5378c6427ac5d178ff2120065782c19fe1"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "03725b37ace54f7c7adc41f138ffa8b96b42a19e"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-03-01-01-41--polyglot-90-qwen-gptq-card/java/exercises/practice/series",
+    "testcase": "series",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 35.47475552558899,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9947,
+    "completion_tokens": 2389,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "7f818b89b6043b8145bfdb37710779660101def0"
+        ],
+        [
+            "a05c9521062b4b208253aedb88e632dea39a051f",
+            "0b922a8298a766aaf1b01ce86d30b99962e8d230"
+        ]
+    ]
+}

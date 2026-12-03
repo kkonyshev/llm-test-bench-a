@@ -1,0 +1,42 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-03--polyglot-90-qwen-gptq/cpp/exercises/practice/clock",
+    "testcase": "clock",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 801.0633873939514,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 14303,
+    "completion_tokens": 69590,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "84f9fd335bfa2d51a82c5c5e145ab3d92f139e4c"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "d9499a6c1984da9874cddfc8dc645fdec44ef738"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "2cc8b6773eddd584dd05c9cc895c5fbdf7c7175e"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "0f8f9abd39fb718f6a4a181ea3e941881f599e67"
+        ]
+    ]
+}

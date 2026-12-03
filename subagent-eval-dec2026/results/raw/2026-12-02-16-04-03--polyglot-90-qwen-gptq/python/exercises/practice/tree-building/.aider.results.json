@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-03--polyglot-90-qwen-gptq/python/exercises/practice/tree-building",
+    "testcase": "tree-building",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 144.4176459312439,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 8057,
+    "completion_tokens": 10288,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "a1183c4b8ba3579efe10e24fcce62f7f0e79b4f0"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "8d9790061f5f7f0c657413903edf4e45493592a2"
+        ]
+    ]
+}

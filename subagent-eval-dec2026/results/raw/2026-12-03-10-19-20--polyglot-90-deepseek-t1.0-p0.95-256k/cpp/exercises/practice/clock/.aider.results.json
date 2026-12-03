@@ -1,0 +1,42 @@
+{
+    "testdir": "/benchmarks/2026-12-03-10-19-20--polyglot-90-deepseek-t1.0-p0.95-256k/cpp/exercises/practice/clock",
+    "testcase": "clock",
+    "model": "openai/deepseek",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 2000.5911123752594,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13879,
+    "completion_tokens": 102219,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "b78f258a61c92d23bcc0d5d60439e4f34357eb4d",
+            "2ca2a41fbfa7d398a13eb703948619dcad8391f5"
+        ],
+        [
+            "b78f258a61c92d23bcc0d5d60439e4f34357eb4d",
+            "0d6f1e94f365b92e1552750bb831151d763cc04b"
+        ],
+        [
+            "b78f258a61c92d23bcc0d5d60439e4f34357eb4d",
+            "385ec12fff67cf1ea5f2bdfb3fd6d8fbbeb5a51c"
+        ],
+        [
+            "b78f258a61c92d23bcc0d5d60439e4f34357eb4d",
+            "4e8e1bbc4ffdd04b4d6ed69b80f7ad5b737ca2fc"
+        ]
+    ]
+}

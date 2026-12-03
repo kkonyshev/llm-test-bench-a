@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-02-16-04-03--polyglot-90-qwen-gptq/javascript/exercises/practice/bowling",
+    "testcase": "bowling",
+    "model": "openai/qwen-gptq",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 518.5302395820618,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9850,
+    "completion_tokens": 43111,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "c8ca5b3f138b47aae09424f6ef89855af2ed35d1"
+        ],
+        [
+            "a9155168379024afd32b19118069eaa907cbe4b1",
+            "b94b8ca3a579b8faef092d906285f3d49e1a6468"
+        ]
+    ]
+}
