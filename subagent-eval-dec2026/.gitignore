@@ -1,4 +1,6 @@
 proxy/proxy.pid
 proxy/run_tag
 logs/proxy.out
+logs/*.out
+logs/*.pid
 __pycache__/

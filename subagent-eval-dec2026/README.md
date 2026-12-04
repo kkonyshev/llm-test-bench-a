@@ -21,6 +21,8 @@
 
 Эталоны (по возможности на тех же задачах): DeepSeek V4.1 Flash (P620), Hy4-Flash (Fedora).
 
+**Итоги этапа 1:** [results/SUMMARY.md](results/SUMMARY.md)
+
 ## Этапы
 
 1. **Отсев на готовых бенчмарках** (Fedora, по ночи на модель)
