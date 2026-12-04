@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-03-23-36-05--polyglot-90-qwen36-card/cpp/exercises/practice/parallel-letter-frequency",
+    "testcase": "parallel-letter-frequency",
+    "model": "openai/qwen36",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 3289.264696121216,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 5,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 37865,
+    "completion_tokens": 51969,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "75bf905e74bc511bc2d73ca3456a995ce1910337"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "4879334a3f0e9ff39790857d357d14b41c339f78"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "a66381a194dd54237becf1bc65e0bc9310dddeaa"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "d76392aa8916b9524f3436df8bba22cd30efe9b0"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "8201a709b76373ede830ba114a19fd1e29d1b998"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "bcf93f9fdcb0854963af092713ac64a1402a2d23"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-03-13-20-09--polyglot-90-qwen-iq3-card/python/exercises/practice/zipper",
+    "testcase": "zipper",
+    "model": "openai/qwen-iq3",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 201.17689967155457,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 7140,
+    "completion_tokens": 16843,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "1c599a5d3eb3027ac9f0c9a45e82f8ae366ed00c"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "989b5eaaa43dab4e4453c49bf2ec5a27b7508d99"
+        ]
+    ]
+}

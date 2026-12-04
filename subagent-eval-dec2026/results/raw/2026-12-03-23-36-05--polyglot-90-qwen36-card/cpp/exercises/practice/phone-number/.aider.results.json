@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-03-23-36-05--polyglot-90-qwen36-card/cpp/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/qwen36",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 922.1152238845825,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 5,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 43597,
+    "completion_tokens": 31358,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "2a44bc4360456eadd7dbcfeb2ad9b5da06d4cf97"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "30c8e4c5a94cc9febd463efff3ab64231bdf8d1a"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "5c79f46048585b65487b942b30b6cae3c1b38c97"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "d14f9ad1a351dfa794fc3e37f6a0b664dfbf344c"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "68af34d98821371c24be97c7901f0d443a479213"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "1ed85056b8954575eaf2afa601966d766418de0c"
+        ]
+    ]
+}

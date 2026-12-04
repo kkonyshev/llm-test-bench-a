@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-03-23-36-05--polyglot-90-qwen36-card/go/exercises/practice/pig-latin",
+    "testcase": "pig-latin",
+    "model": "openai/qwen36",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 352.28631067276,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6303,
+    "completion_tokens": 11853,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "722b7813ecc38dfd02cc0aa765af607b00feff3c"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "510e5a9445b4c7b9c04e7df5bfeb00c6867956be"
+        ]
+    ]
+}

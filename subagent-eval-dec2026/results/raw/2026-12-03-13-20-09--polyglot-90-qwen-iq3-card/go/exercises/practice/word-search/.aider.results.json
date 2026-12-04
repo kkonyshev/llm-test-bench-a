@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-03-13-20-09--polyglot-90-qwen-iq3-card/go/exercises/practice/word-search",
+    "testcase": "word-search",
+    "model": "openai/qwen-iq3",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 167.32402896881104,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 8511,
+    "completion_tokens": 15665,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "c4155154a86aa9a742082a972a76f8a409e1f4e4"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "b866a3b81c494289c9a45d611fe23c8bf13b51a5"
+        ]
+    ]
+}

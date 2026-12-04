@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-03-13-20-09--polyglot-90-qwen-iq3-card/java/exercises/practice/satellite",
+    "testcase": "satellite",
+    "model": "openai/qwen-iq3",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 243.1612148284912,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6087,
+    "completion_tokens": 20783,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "91cd6e51c756f9b9aedae267f4c11d7f70bc6f42"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "1995d4a151a43456a6df696ce6ea45be062c6428"
+        ]
+    ]
+}

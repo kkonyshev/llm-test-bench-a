@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-04-12-50-13--polyglot-90-inkling-card/cpp/exercises/practice/queen-attack",
+    "testcase": "queen-attack",
+    "model": "openai/inkling",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 54.09642553329468,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16799,
+    "completion_tokens": 1899,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "5b20c64e3544a7a0fa30c727b700255db34b2307"
+        ],
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "23be0d3c6663bb8f6a101504544ac373a0a362b1"
+        ],
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "eb5e2ee8253cabda854bcfe7992184a414ff5fd3"
+        ]
+    ]
+}

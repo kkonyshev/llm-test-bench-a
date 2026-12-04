@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-04-12-50-13--polyglot-90-inkling-card/javascript/exercises/practice/rational-numbers",
+    "testcase": "rational-numbers",
+    "model": "openai/inkling",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 61.71786570549011,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9560,
+    "completion_tokens": 3872,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "d71265d76ecb9bf4dd05699f6db4a5c3ce5f4124"
+        ],
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "79ccbcfdea377efe9073b3ff25bee05ce5e93ea4"
+        ]
+    ]
+}

@@ -18,7 +18,10 @@ def label(run):
     if not prof:
         return run
     rest = run[len(prof) + 1:] or "t0"
-    rest = rest.replace("card", "карточка").replace("t1.0-p0.95", "t1.0 p0.95")
+    # "card" = Strata applied the model card's sampling (MODEL_CARD_SAMPLING in its server); write the actual values
+    card = {"qwen-gptq": "t1.0 top_p0.95 top_k20", "qwen-iq3": "t1.0 top_p0.95 top_k20",
+            "qwen36": "t1.0 top_p0.95 top_k20 presence1.5", "inkling": "t1.0 (Strata default, no card entry)"}
+    rest = rest.replace("card", card.get(prof, "card")).replace("t1.0-p0.95", "t1.0 top_p0.95")
     return "%s, %s" % (QUANT[prof], rest)
 
 
@@ -40,36 +43,45 @@ for run, d in runs.items():
         t = r.get("tests_outcomes") or []
         code = "1" if t and t[0] else "2" if t and t[-1] else "x"
         res[(key, run)] = dict(code=code, s=round(r.get("duration", 0)), out=r.get("completion_tokens") or 0,
+                               inp=r.get("prompt_tokens") or 0,
                                malformed=r.get("num_malformed_responses", 0), loops=r.get("num_exhausted_context_windows", 0))
 tasks = sorted(tasks)
 names = list(runs)
 with open(out + ".csv", "w", newline="") as f:
     w = csv.writer(f)
-    w.writerow(["language", "task"] + [h for n in names for h in (label(n) + " result", label(n) + " seconds", label(n) + " output tokens")])
+    w.writerow(["language", "task"] + [h for n in names for h in (label(n) + " result", label(n) + " seconds",
+                                                                  label(n) + " prompt tokens", label(n) + " output tokens")])
     for k in tasks:
         row = k.split("/", 1)
         for n in names:
             x = res.get((k, n))
-            row += [x["code"], x["s"], x["out"]] if x else [".", "", ""]
+            row += [x["code"], x["s"], x["inp"], x["out"]] if x else [".", "", "", ""]
         w.writerow(row)
 lines = ["# Aider Polyglot-90: задача × модель", "",
          "Коды: **1** — решено с 1-й попытки, **2** — со 2-й (после вывода упавших тестов), **x** — не решено, **.** — ещё не прогонялось. "
-         "В скобках — минуты на задачу.", "", "## Итог", "",
-         "| Прогон | Прогнано | С 1-й | Со 2-й | Минут на задачу (медиана) |", "|---|---|---|---|---|"]
+         "В скобках — минуты на задачу и тысячи токенов прочитано / сгенерировано.", "", "## Итог", "",
+         "Токены — на одну задачу (обе попытки): **прочитано** — промпты, которые модель прочитала (включая повторы и кэш), "
+         "**сгенерировано** — её вывод вместе с размышлениями. «На решённую» — все токены прогона, делённые на число решённых задач.", "",
+         "| Прогон | Прогнано | С 1-й | Со 2-й | Минут на задачу (медиана) | Прочитано на задачу (медиана) | Сгенерировано на задачу (медиана) | Прочитано / сгенерировано на решённую |",
+         "|---|---|---|---|---|---|---|---|"]
 for n in names:
     xs = [res[(k, n)] for k in tasks if (k, n) in res]
     if not xs:
         continue
     p1 = sum(1 for x in xs if x["code"] == "1"); p2 = sum(1 for x in xs if x["code"] in "12")
-    med = sorted(x["s"] for x in xs)[len(xs) // 2] / 60.0
-    lines.append("| %s | %d | %d (%.0f %%) | %d (%.0f %%) | %.1f |" % (label(n), len(xs), p1, 100.0 * p1 / len(xs), p2, 100.0 * p2 / len(xs), med))
+    mid = lambda k: sorted(x[k] for x in xs)[len(xs) // 2]
+    med = mid("s") / 60.0
+    per = lambda k: "%.0fK" % (sum(x[k] for x in xs) / max(p2, 1) / 1000.0)
+    lines.append("| %s | %d | %d (%.0f %%) | %d (%.0f %%) | %.1f | %.1fK | %.1fK | %s / %s |" % (
+        label(n), len(xs), p1, 100.0 * p1 / len(xs), p2, 100.0 * p2 / len(xs), med, mid("inp") / 1000.0, mid("out") / 1000.0,
+        per("inp"), per("out")))
 lines += ["", "## По задачам", "", "| Язык | Задача | " + " | ".join(label(n) for n in names) + " |", "|---|---|" + "---|" * len(names)]
 for k in tasks:
     lang, task = k.split("/", 1)
     cells = []
     for n in names:
         x = res.get((k, n))
-        cells.append("." if not x else "%s (%.0f)" % (x["code"], x["s"] / 60.0))
+        cells.append("." if not x else "%s (%.0f мин, %.0fK/%.0fK)" % (x["code"], x["s"] / 60.0, x["inp"] / 1000.0, x["out"] / 1000.0))
     lines.append("| %s | %s | %s |" % (lang, task, " | ".join(cells)))
 open(out + ".md", "w").write("\n".join(lines) + "\n")
 print("%d tasks x %d runs -> %s.csv, %s.md" % (len(tasks), len(names), out, out))

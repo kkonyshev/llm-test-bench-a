@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-03-23-36-05--polyglot-90-qwen36-card/java/exercises/practice/series",
+    "testcase": "series",
+    "model": "openai/qwen36",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 260.5486385822296,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 14032,
+    "completion_tokens": 9407,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "ff26dae0f2e696c6ba3f97076223d35010a44a12"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "03e03b14d5fc7b0903c8f6759d8b2483614e8cb8"
+        ]
+    ]
+}

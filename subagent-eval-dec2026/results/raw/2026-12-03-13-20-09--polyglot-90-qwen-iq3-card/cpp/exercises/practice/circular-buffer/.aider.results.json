@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-03-13-20-09--polyglot-90-qwen-iq3-card/cpp/exercises/practice/circular-buffer",
+    "testcase": "circular-buffer",
+    "model": "openai/qwen-iq3",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 1820.4326734542847,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 81152,
+    "completion_tokens": 146762,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "2c3ba715b62e53ab1c998628b58123522a5d385c"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "e08de80c4bc2515c057a92ca24bfa2ff60c40c45"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "322c44d0b7a75c30964a77833f42024a11855e70"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "c39c279c35889dfd252e4e1d458c27928fe5c9ad"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "7979c0c07944937399d1faebf381635bdd18cad0"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "c36f2f19d5aca76898200ba591aee45e3ff48d30"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "dc404779801e377a4e5891d03c9a4f1e977eb75f"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "297aba3ee0c8c46325c5faa6646af94f1fe1ccde"
+        ]
+    ]
+}

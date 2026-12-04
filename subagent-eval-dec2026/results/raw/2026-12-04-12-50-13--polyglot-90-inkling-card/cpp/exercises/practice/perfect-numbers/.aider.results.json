@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-04-12-50-13--polyglot-90-inkling-card/cpp/exercises/practice/perfect-numbers",
+    "testcase": "perfect-numbers",
+    "model": "openai/inkling",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 77.22195100784302,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 26699,
+    "completion_tokens": 3815,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "2221a3669448550710f5dcacd504d168f400619e"
+        ],
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "252e5ac061201e19ea7cd411b5390a0c490ab29f"
+        ],
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "3d7373b16887e60f9d21de3ef97386a60a5639e1"
+        ],
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "e85c5b5f231003b7e04ef5619ac516bb38c3ae6e"
+        ],
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "defde2f99033f3a71b5f396a2f6485ac2e4373dc"
+        ]
+    ]
+}

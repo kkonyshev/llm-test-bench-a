@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-03-13-20-09--polyglot-90-qwen-iq3-card/rust/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/qwen-iq3",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 545.9085736274719,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 12932,
+    "completion_tokens": 48354,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "8faf7c88e0fc9f20560d3995e1f1d2ae4e205aa7"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "547e7c20ed327b969940e1813a3444d5efb63e3d"
+        ]
+    ]
+}

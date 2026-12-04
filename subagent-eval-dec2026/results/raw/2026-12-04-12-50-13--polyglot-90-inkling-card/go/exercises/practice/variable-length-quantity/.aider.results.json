@@ -1,0 +1,30 @@
+{
+    "testdir": "/benchmarks/2026-12-04-12-50-13--polyglot-90-inkling-card/go/exercises/practice/variable-length-quantity",
+    "testcase": "variable-length-quantity",
+    "model": "openai/inkling",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 40.081104040145874,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 2670,
+    "completion_tokens": 2734,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "c918395883eab4f9bb4eb87f19302e50686e3c99"
+        ]
+    ]
+}

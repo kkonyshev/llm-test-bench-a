@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-04-12-50-13--polyglot-90-inkling-card/java/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/inkling",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 20.66950488090515,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6636,
+    "completion_tokens": 1432,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "35d7fa16c35421a2817a479c9d9382a7b43d58c9"
+        ],
+        [
+            "e3c566f30fafaa90c78f77b5cd1de431d8240662",
+            "6e24c4e656482fef28b71def915b4a5d4812f94f"
+        ]
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-03-23-36-05--polyglot-90-qwen36-card/cpp/exercises/practice/zebra-puzzle",
+    "testcase": "zebra-puzzle",
+    "model": "openai/qwen36",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 3767.6807544231415,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 7,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 44967,
+    "completion_tokens": 62346,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "9becd5f8220fe93aebca66dea56368f74e29d882"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "d573630c8003f0d9079ecf0823ba8cbb504542b2"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "5be9ed172f058e813f4de4f39fbe03bee68ce627"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "b4466c4c88cad4ac7b09f9d0a82381a86f3ce2b8"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "1482d78ff33aa204264897a3f54a9e7155e945c6"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "0173af64838731bb6efa6c02aaf9ec0541a28c91"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "1482d78ff33aa204264897a3f54a9e7155e945c6"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "1482d78ff33aa204264897a3f54a9e7155e945c6"
+        ]
+    ]
+}

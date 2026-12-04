@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-03-13-20-09--polyglot-90-qwen-iq3-card/cpp/exercises/practice/spiral-matrix",
+    "testcase": "spiral-matrix",
+    "model": "openai/qwen-iq3",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 1404.465425491333,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 38880,
+    "completion_tokens": 108384,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "d62126a096505e14a87ce7c98a7fad4f5ca89e13"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "dccc1d59c729447caf1fafd9191c5e65f0199a73"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "c3c8b4389d5997401c7d76db8a0db322dd1edc9c"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "7cc1fde2676f2984c3daa42641c8411325fe4d2f"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "bc8b6953b02ca59d30909617562b156d9c3b8c28"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "cc5722d169dc8267d66d00c08f03d3afd6735adb"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "cc5722d169dc8267d66d00c08f03d3afd6735adb"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "1fb55fcecc8f1f5b4047084a3ff4e97aa70aad7a"
+        ]
+    ]
+}

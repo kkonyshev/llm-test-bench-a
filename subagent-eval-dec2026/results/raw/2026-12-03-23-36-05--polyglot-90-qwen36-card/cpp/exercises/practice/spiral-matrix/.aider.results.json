@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-03-23-36-05--polyglot-90-qwen36-card/cpp/exercises/practice/spiral-matrix",
+    "testcase": "spiral-matrix",
+    "model": "openai/qwen36",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 565.0305738449097,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13168,
+    "completion_tokens": 18054,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "967671f43943cc3bcb67d6214dd20cb8d108e6fa"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "c9bd99f5da56a62e729da1a14908a7da29974ac9"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "b3351f6d97c36b9a34f85d000e557dc822d478db"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "1d6cd1d0c53ed10d58ff9854b3a6e799ce8dc909"
+        ]
+    ]
+}

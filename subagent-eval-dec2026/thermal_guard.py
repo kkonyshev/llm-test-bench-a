@@ -5,10 +5,10 @@ Rules (2026-12-03, from the user): pause at once if CPU Tctl >= 89 C (85 until 0
 Pausing = `docker pause` of every running aider-benchmark container: the request already on the server finishes, no new one
 starts, so the load (and heat) drops within minutes; `docker unpause` continues exactly where it stopped.
 Every check is appended to logs/thermal.log; every pause/resume to logs/thermal_events.log (the watcher reads it).
-Usage: thermal_guard.py [--interval 30] [--min-pause 1800]"""
+Usage: thermal_guard.py [--interval 30] [--min-pause 1800] [--cpu 89] [--gpu 70] [--nvme 60]"""
 import argparse, json, os, re, subprocess, time
 
-LIMITS = {"cpu": 89.0, "gpu": 70.0, "nvme": 60.0}
+LIMITS = {"cpu": 89.0, "gpu": 70.0, "nvme": 60.0}   # P620 defaults; Fedora runs with --cpu 90 --gpu 75 --nvme 65
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -38,7 +38,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--interval", type=int, default=30)
     ap.add_argument("--min-pause", type=int, default=1800)
+    for k in LIMITS:
+        ap.add_argument("--" + k, type=float, default=LIMITS[k])
     a = ap.parse_args()
+    for k in LIMITS:
+        LIMITS[k] = getattr(a, k)
+    log("thermal_events.log", dict(ts=time.strftime("%Y-%m-%dT%H:%M:%S"), event="start", limits=LIMITS))
     paused_at = time.time() if containers("paused") else None   # a restarted guard keeps a pause it finds
     while True:
         t = temps()

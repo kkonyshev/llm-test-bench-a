@@ -4,7 +4,7 @@
 # Checks every 5 min: proxy log errors since the run's start, no proxy record for 20 min while the run is alive, run finished.
 STALL=${STALL:-1200}
 check() {  # host dir profile -> prints "OK ..." or "PROBLEM ..." / "DONE ..."
-    ssh -o BatchMode=yes -o ConnectTimeout=15 "$1" "cd $2 && STALL=$STALL python3 - $3" <<'PY'
+    ssh -o BatchMode=yes -o ConnectTimeout=15 "$1" "cd $2 && STALL=$STALL ERR_BASE=${ERR_BASE:-0} python3 - $3" <<'PY'
 import json, os, sys, time, glob, subprocess
 prof = sys.argv[1]
 log = "logs/aider-polyglot-90-%s.log" % prof
@@ -26,11 +26,14 @@ dirs = sorted(glob.glob(os.path.expanduser("~/bench/aider-bench/aider/tmp.benchm
               glob.glob("/data/remote-agent/aider-bench/aider/tmp.benchmarks/*--polyglot-90-%s" % prof))
 done = len(glob.glob(dirs[-1] + "/*/exercises/practice/*/.aider.results.json")) if dirs else 0  # the newest run only
 age = time.time() - os.path.getmtime("logs/requests.jsonl")
+if os.path.exists(log):  # a run that has just started (no request finished yet) writes its own log: not stalled
+    age = min(age, time.time() - os.path.getmtime(log))
 state = "%s: %d/90 done, %d requests, %d errors, %d capped replies, last record %.0f min ago" % (
     prof, done, len(recs), len(errs), len(long_), age / 60)
+errs = errs[int(os.environ.get("ERR_BASE", "0")):]   # errors already reviewed (ERR_BASE) do not wake again
 if errs:
     print("PROBLEM errors " + state + " | last: " + json.dumps(errs[-1])[:300])
-elif not alive:
+elif not alive or (done >= 90 and not running):  # a chain waiting for the next model must not hide a finished run
     print("DONE " + state)
 elif not running:
     print("OK waiting (chain) " + state)
@@ -53,13 +56,17 @@ temps() {  # host -> "TEMP cpu=.. gpu=.. gpu_margin=.. nvme=.." or "PROBLEM hot 
         print "TEMP " s }'
 }
 # the P620 thermal guard (thermal_guard.py) pauses/resumes on its own; a new line in its event log wakes the session
-events() { ssh -o BatchMode=yes -o ConnectTimeout=15 p620 'wc -l < bench/subagent-eval-dec2026/logs/thermal_events.log 2>/dev/null || echo 0'; }
+events() {  # pause/resume lines of both guards (the "start" lines are not events)
+    f=$(ssh -o BatchMode=yes -o ConnectTimeout=15 fedora-remote-agent 'grep -c "\"event\": \"\(pause\|resume\)\"" /data/remote-agent/local-llm-bench/subagent-eval-dec2026/logs/thermal_events.log 2>/dev/null | head -1; true')
+    p=0; [ -n "$P620_PROFILE" ] && p=$(ssh -o BatchMode=yes -o ConnectTimeout=15 p620 'grep -c "\"event\": \"\(pause\|resume\)\"" bench/subagent-eval-dec2026/logs/thermal_events.log 2>/dev/null | head -1; true')
+    echo $(( ${f:-0} + ${p:-0} ))
+}
 EV0=$(events)
 while :; do
     a=""; [ -n "$FEDORA_PROFILE" ] && a=$(check fedora-remote-agent /data/remote-agent/local-llm-bench/subagent-eval-dec2026 "$FEDORA_PROFILE" 2>&1)
     b=""; [ -n "$P620_PROFILE" ] && b=$(check p620 bench/subagent-eval-dec2026 "$P620_PROFILE" 2>&1)
-    t=""; [ -n "$P620_PROFILE" ] && t=$(temps p620)
-    ev=$(events); [ "${ev:-0}" -gt "${EV0:-0}" ] 2>/dev/null && t="$t THERMAL-EVENT $(ssh -o BatchMode=yes p620 'tail -1 bench/subagent-eval-dec2026/logs/thermal_events.log')"
+    t=""; [ -n "$P620_PROFILE" ] && t=$(temps p620); [ -n "$FEDORA_PROFILE" ] && t="$t $(temps fedora-remote-agent)"
+    ev=$(events); [ "${ev:-0}" -gt "${EV0:-0}" ] 2>/dev/null && t="$t THERMAL-EVENT fedora: $(ssh -o BatchMode=yes fedora-remote-agent 'tail -1 /data/remote-agent/local-llm-bench/subagent-eval-dec2026/logs/thermal_events.log')"
     [ -n "$a" ] && echo "$(date '+%H:%M') $a"; [ -n "$b" ] && echo "$(date '+%H:%M') $b"; [ -n "$t" ] && echo "$(date '+%H:%M') $t"
     case "$a$b$t" in *PROBLEM*|*DONE*|*THERMAL-EVENT*|*refused*|*Connection*|*Traceback*) exit 0 ;; esac
     sleep 60

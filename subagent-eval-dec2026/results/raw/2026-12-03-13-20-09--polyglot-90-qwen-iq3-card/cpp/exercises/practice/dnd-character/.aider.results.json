@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-03-13-20-09--polyglot-90-qwen-iq3-card/cpp/exercises/practice/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/qwen-iq3",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 912.4338841438293,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 43347,
+    "completion_tokens": 67487,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "a82539922e43292eedeee2aba4aa0bd5b83dbcb2"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "c38e9e45d2d5b93e127d3de37666ed0dd888dd40"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "98a8be850eeba62e373d53b54d6a0eefc500fcae"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "9f9b78fcb2e4adbd0cc969b4f76590c097df491e"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "79ee31c256e9df53bb80b10ab3aea0014547add8"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "3ce56af58f3d6f3a0d3b2d6858a0d61fa9e12737"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "6cdee9bb3064e5ec39b32162cf0f8af34ee50a10"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "d1dd6b13b2e0cb989e3f66c0c99037babe1d00a0"
+        ]
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-03-23-36-05--polyglot-90-qwen36-card/cpp/exercises/practice/crypto-square",
+    "testcase": "crypto-square",
+    "model": "openai/qwen36",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 1435.228255033493,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 42451,
+    "completion_tokens": 44055,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "d6911274c6605a8001cb98f43cb084a899da57d0"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "23528f36d044a91e3107b63ff3295a214f29ef78"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "c91fef9f3e2d0417f8e6b30988aabe4c90636806"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "a23d4d7796d2f63ba3fd897a0d4d9f97c02dcdd3"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "3187064302cdda8699535d7a6ecfe12e4a05759f"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "4ed54c3591235465a1d6604b096a45a2e2350d3d"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "ea47d5582381fbaabbde2a9290452340cbdb05dc"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "317314bd35d538f2f1a8520c3dac945948218ed9"
+        ]
+    ]
+}

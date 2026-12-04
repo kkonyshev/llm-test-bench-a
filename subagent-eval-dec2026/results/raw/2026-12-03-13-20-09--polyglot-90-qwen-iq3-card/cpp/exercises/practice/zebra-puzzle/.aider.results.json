@@ -1,0 +1,42 @@
+{
+    "testdir": "/benchmarks/2026-12-03-13-20-09--polyglot-90-qwen-iq3-card/cpp/exercises/practice/zebra-puzzle",
+    "testcase": "zebra-puzzle",
+    "model": "openai/qwen-iq3",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 210.74284291267395,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 12693,
+    "completion_tokens": 16123,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "412e59b4e22241c70f18e3cb7803db3330be4fb9"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "0998273834c6954dbcb74d5d04d540e57275df1e"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "df86e492ebc44aab9cf51e16254f34fd0b604fef"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "1903061f6e6aef9a4cb661485afa9651fa0dcc59"
+        ]
+    ]
+}

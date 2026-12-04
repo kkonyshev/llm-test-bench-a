@@ -1,0 +1,42 @@
+{
+    "testdir": "/benchmarks/2026-12-03-23-36-05--polyglot-90-qwen36-card/cpp/exercises/practice/circular-buffer",
+    "testcase": "circular-buffer",
+    "model": "openai/qwen36",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 754.4695286750793,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 18897,
+    "completion_tokens": 27360,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "38f21d3dd875cd6cbdf6dfaf044df3b8f005f160"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "975d67cf6407f1b30a8acd09a3620c8e8b0ba6c0"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "7d9ab3c95fa30ee3d406c94fa74bfb6a1221b0e8"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "c799140cc0dc7616beb436ed4961346385c91f20"
+        ]
+    ]
+}

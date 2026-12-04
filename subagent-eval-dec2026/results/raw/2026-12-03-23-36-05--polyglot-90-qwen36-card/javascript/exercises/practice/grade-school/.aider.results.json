@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-03-23-36-05--polyglot-90-qwen36-card/javascript/exercises/practice/grade-school",
+    "testcase": "grade-school",
+    "model": "openai/qwen36",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 239.7326111793518,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6922,
+    "completion_tokens": 8450,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "ba87c8c4137df16c267e3617ed0d409ce9de0f78"
+        ],
+        [
+            "247cd501f9f6b147394e4b88ce863fa12472487d",
+            "674502034586170962d44536d92268ff07abbd03"
+        ]
+    ]
+}

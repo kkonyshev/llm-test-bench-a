@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-03-13-20-09--polyglot-90-qwen-iq3-card/cpp/exercises/practice/diamond",
+    "testcase": "diamond",
+    "model": "openai/qwen-iq3",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 1065.617149591446,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 44573,
+    "completion_tokens": 82045,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "9c1773d6c56e846523c0d98f270f060bab07e22b"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "1669d421b389624a258cc331e5dbb533376d1ce2"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "57bbe8560e85291da9549ade1e904bcf6a7f7fac"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "9e1eed5fa85c52a5728aec5ee4977aac5edd8cba"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "f3f5fd9a8c764077c807f81c9b5f0f6402c90e29"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "04cbdb28f9a89d0722ccbd0015b5f4a25f9f93fe"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "6ccf7b0066e3b000469a59fcd5b45474a905f913"
+        ],
+        [
+            "a896798f0b2c843e4695909bf120761a09760df4",
+            "dd36a2c167f01e0151f6c19df6a8103a99593dfc"
+        ]
+    ]
+}
