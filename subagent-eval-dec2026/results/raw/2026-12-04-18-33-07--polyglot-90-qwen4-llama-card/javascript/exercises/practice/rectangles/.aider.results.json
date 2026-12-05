@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-04-18-33-07--polyglot-90-qwen4-llama-card/javascript/exercises/practice/rectangles",
+    "testcase": "rectangles",
+    "model": "openai/qwen4-llama",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 180.6091845035553,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6038,
+    "completion_tokens": 36392,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "60e5bc26bb886200431d7bb6311d00cefa5d1cb7"
+        ],
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "8c2e6b7a07f4079ba9e362cff1fe1e01110fc2c7"
+        ]
+    ]
+}

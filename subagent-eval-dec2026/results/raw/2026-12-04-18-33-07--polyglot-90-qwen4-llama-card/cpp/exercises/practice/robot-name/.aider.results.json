@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-04-18-33-07--polyglot-90-qwen4-llama-card/cpp/exercises/practice/robot-name",
+    "testcase": "robot-name",
+    "model": "openai/qwen4-llama",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 61.51280236244202,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 18510,
+    "completion_tokens": 9393,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "8c14a7be18a20c35ec2671e072c5a30dcbb60147"
+        ],
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "f7c6ca46f8ad915fe17210e6b2eb2829974f67d3"
+        ],
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "db627521800eaa48d6e27db3258883c0530c6ed7"
+        ],
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "0b2e3b3507ba696fff9c847a3e779c855391c30b"
+        ]
+    ]
+}

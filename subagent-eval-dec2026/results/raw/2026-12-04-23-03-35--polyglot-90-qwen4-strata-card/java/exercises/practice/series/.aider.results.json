@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-04-23-03-35--polyglot-90-qwen4-strata-card/java/exercises/practice/series",
+    "testcase": "series",
+    "model": "openai/qwen4-strata",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 6.473601579666138,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 5594,
+    "completion_tokens": 701,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "89afd8932aa04be0a3d06c7c77ed210b2651551f"
+        ],
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "b465baaa23129364ec185ff3aad745ea7e4641cd"
+        ]
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-04-23-03-35--polyglot-90-qwen4-strata-card/cpp/exercises/practice/circular-buffer",
+    "testcase": "circular-buffer",
+    "model": "openai/qwen4-strata",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 115.4547815322876,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 47010,
+    "completion_tokens": 21837,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "657aba478356d14e845120bd5363c3cc541e4c31"
+        ],
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "8479ff0f7fc2bb25e333fb556206abb06a03bf54"
+        ],
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "5845643b224c4a2bfd117547678c926f70436842"
+        ],
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "5197bc45cb2c6a02eadd7e5767ea4538a4c728c8"
+        ]
+    ]
+}

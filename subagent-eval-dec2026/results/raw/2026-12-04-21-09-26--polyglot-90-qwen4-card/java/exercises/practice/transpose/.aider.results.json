@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-04-21-09-26--polyglot-90-qwen4-card/java/exercises/practice/transpose",
+    "testcase": "transpose",
+    "model": "openai/qwen4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 1721.5101029872894,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 12597,
+    "completion_tokens": 39967,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aa697508342b24af89ae6413237f1dd8173265b8",
+            "1fd80a4b49898df802816aa4374d9726a0be5478"
+        ],
+        [
+            "aa697508342b24af89ae6413237f1dd8173265b8",
+            "246e4f652321ec6ec02ed7c917667ca0cacf27bc"
+        ],
+        [
+            "aa697508342b24af89ae6413237f1dd8173265b8",
+            "59497737eea3dbeea3c12678f03e2c48c4f93b6f"
+        ]
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-04-18-33-07--polyglot-90-qwen4-llama-card/cpp/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/qwen4-llama",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 101.70628118515015,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13606,
+    "completion_tokens": 18379,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "fc226b2c6d415c10d86789efbc8035f57c8bbd03"
+        ],
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "efeebffebae87910abdd205f24f10c8eb4d393e4"
+        ],
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "aa793e9db15d6668da54f652dd4b0ec7f6ce516f"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-04-18-33-07--polyglot-90-qwen4-llama-card/javascript/exercises/practice/bottle-song",
+    "testcase": "bottle-song",
+    "model": "openai/qwen4-llama",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 46.82900094985962,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9341,
+    "completion_tokens": 8987,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "ced9ba037d90fa6ea378c8d4587500c5a5df9f64"
+        ],
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "1467b7a389ea718359212a73c4fc70b77a55c9fa"
+        ]
+    ]
+}

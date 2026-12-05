@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-04-18-33-07--polyglot-90-qwen4-llama-card/cpp/exercises/practice/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/qwen4-llama",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 54.78668236732483,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 28945,
+    "completion_tokens": 8362,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "7718aa87f0d8ca72bc02a758f65783f9351dc16e"
+        ],
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "4c46af146fcd5720e465f6f9928b6e782887fb11"
+        ],
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "4b3665a3055ffb78087fdeadbb9b1ad26d63b9f6"
+        ],
+        [
+            "c8021bd55a4d4cceb398cbb861f5380d1310e6b7",
+            "f85c9578870012e25a0d64599ae8206c507a3c64"
+        ]
+    ]
+}

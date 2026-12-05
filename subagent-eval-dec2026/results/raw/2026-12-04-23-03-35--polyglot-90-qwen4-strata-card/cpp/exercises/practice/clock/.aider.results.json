@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-04-23-03-35--polyglot-90-qwen4-strata-card/cpp/exercises/practice/clock",
+    "testcase": "clock",
+    "model": "openai/qwen4-strata",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 75.16833782196045,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 24612,
+    "completion_tokens": 10335,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "23fa3f68a98b00d0e409b3466d9b80d771181aac"
+        ],
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "c40559a9f0f1d3d17969cbedafb0bfbfe741e2eb"
+        ],
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "22ca79f6b67fd58ff51ff88cef463c541dbc61ca"
+        ],
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "f01f09f89c8d5d004dfb99861c4b1eabf13a0a46"
+        ],
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "3761934740514395702be975b15680ade082e6dd"
+        ]
+    ]
+}

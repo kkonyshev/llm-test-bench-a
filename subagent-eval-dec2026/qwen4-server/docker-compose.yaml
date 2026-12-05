@@ -1,0 +1,61 @@
+services:
+  qwen4:
+    build:
+      context: .
+      args:
+        CUDA_VERSION: "${CUDA_VERSION:-13.1.0}"
+        BASE_OS: "${BASE_OS:-ubuntu24.04}"
+        LLAMA_CPP_TAG: "${LLAMA_CPP_TAG:-b12986}"
+        CUDA_ARCH: "${CUDA_ARCH:-120}"
+        BUILD_PARALLEL: "${BUILD_PARALLEL:-8}"
+    image: qwen4-llamacpp:${LLAMA_CPP_TAG:-b12986}
+    container_name: qwen4
+    restart: "${RESTART:-no}"
+
+    volumes:
+      - "${MODEL_DIR:?set MODEL_DIR in .env}:/models:ro"
+      - "${API_KEY_FILE:?set API_KEY_FILE in .env}:/run/secrets/api-key:ro"
+
+    ports:
+      - "${HOST_BIND:-0.0.0.0}:${HOST_PORT:-8080}:8080"
+
+    # every knob is interpolated (not env_file), so `.env` and one-off shell overrides both work:
+    #   CTX=65536 make up
+    environment:
+      MODEL_DIR: /models
+      MODEL_FILE: "${MODEL_FILE:?set MODEL_FILE in .env}"
+      MODEL_ALIAS: "${MODEL_ALIAS:-qwen4-35b-a3b}"
+      PORT: "8080"
+      CTX: "${CTX:-131072}"
+      NP: "${NP:-1}"
+      CTX_TOTAL: "${CTX_TOTAL:-}"
+      NGL: "${NGL:-99}"
+      N_CPU_MOE: "${N_CPU_MOE:-0}"
+      FLASH_ATTN: "${FLASH_ATTN:-on}"
+      KV_CACHE_TYPE: "${KV_CACHE_TYPE:-q8_0}"
+      MTP_FILE: "${MTP_FILE:-}"
+      MTP_ARGS: "${MTP_ARGS:-}"
+      REASONING_FORMAT: "${REASONING_FORMAT:-deepseek}"
+      TEMP: "${TEMP:-1.0}"
+      TOP_P: "${TOP_P:-0.95}"
+      TOP_K: "${TOP_K:-20}"
+      MIN_P: "${MIN_P:-0.0}"
+      PRESENCE_PENALTY: "${PRESENCE_PENALTY:-0.0}"
+      WEBUI: "${WEBUI:-off}"
+      API_KEY_FILE: /run/secrets/api-key
+      EXTRA_ARGS: "${EXTRA_ARGS:-}"
+
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/health"]
+      interval: 30s
+      timeout: 10s
+      start_period: 300s
+      retries: 3

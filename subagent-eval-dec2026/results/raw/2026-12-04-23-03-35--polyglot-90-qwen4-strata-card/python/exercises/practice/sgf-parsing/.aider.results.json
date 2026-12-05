@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-04-23-03-35--polyglot-90-qwen4-strata-card/python/exercises/practice/sgf-parsing",
+    "testcase": "sgf-parsing",
+    "model": "openai/qwen4-strata",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 149.10096549987793,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 17057,
+    "completion_tokens": 32050,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "392a2ee352a74cd4b9ae4471ed20828da26ed7b7"
+        ],
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "6c3a8e13c6f58987f960ad4ee55c5523e3e150d9"
+        ]
+    ]
+}

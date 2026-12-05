@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-04-23-03-35--polyglot-90-qwen4-strata-card/python/exercises/practice/zipper",
+    "testcase": "zipper",
+    "model": "openai/qwen4-strata",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 141.48640942573547,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16408,
+    "completion_tokens": 31530,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "b0cf0aa1fd617a5236a748f41cf12858a85fb0ad"
+        ],
+        [
+            "9ec9e9f16900ec676f2b9cc7a6581caa92fa3161",
+            "9e1c4f89d8cebf9e0dced3bc601904d175186532"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-04-21-09-26--polyglot-90-qwen4-card/rust/exercises/practice/wordy",
+    "testcase": "wordy",
+    "model": "openai/qwen4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 983.1111817359924,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9712,
+    "completion_tokens": 25545,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aa697508342b24af89ae6413237f1dd8173265b8",
+            "1e418c166979cb6a0fb0b0f21e72b8b29439b7ea"
+        ],
+        [
+            "aa697508342b24af89ae6413237f1dd8173265b8",
+            "e2b323a36e4e1e2510e9ba8c26e9e7cd0022ae06"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-04-21-09-26--polyglot-90-qwen4-card/rust/exercises/practice/alphametics",
+    "testcase": "alphametics",
+    "model": "openai/qwen4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 538.5160911083221,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 8367,
+    "completion_tokens": 12903,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aa697508342b24af89ae6413237f1dd8173265b8",
+            "d8fcabdfe4208fd6e6deab812e0545fa8a4e9f19"
+        ],
+        [
+            "aa697508342b24af89ae6413237f1dd8173265b8",
+            "adff153430993b1d0fec44435458f298145de01a"
+        ]
+    ]
+}

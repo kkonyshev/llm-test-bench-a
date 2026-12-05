@@ -10,7 +10,9 @@ from collections import OrderedDict
 # model and quantization for each profile (the run name adds the sampling: t0 = Aider's temperature 0)
 QUANT = {"qwen-gptq": "Qwen3.8-Flash-Next NVFP4-GPTQ", "qwen-iq3": "Qwen3.8-Flash-Next IQ3_S", "qwen36": "Qwen3.6-35B-A3B Q8_0",
          "inkling": "Inkling-2-Mini UD-Q4_K_XL", "gigachat": "GigaChat4-37B-A4B Q4_K_M",
-         "deepseek": "DeepSeek-V4.1-Flash IST-DAS 2.25bpw", "hy4": "Hy4-Flash SQ-128"}
+         "deepseek": "DeepSeek-V4.1-Flash IST-DAS 2.25bpw", "hy4": "Hy4-Flash SQ-128",
+         "qwen4": "Qwen4-35B-A3B .strata Balanced + PLE Q4 (Strata)", "qwen4-llama": "Qwen4-35B-A3B Q4_K_M (llama.cpp)",
+         "qwen4-strata": "Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090)"}
 
 
 def label(run):
@@ -20,7 +22,9 @@ def label(run):
     rest = run[len(prof) + 1:] or "t0"
     # "card" = Strata applied the model card's sampling (MODEL_CARD_SAMPLING in its server); write the actual values
     card = {"qwen-gptq": "t1.0 top_p0.95 top_k20", "qwen-iq3": "t1.0 top_p0.95 top_k20",
-            "qwen36": "t1.0 top_p0.95 top_k20 presence1.5", "inkling": "t1.0 (Strata default, no card entry)"}
+            "qwen36": "t1.0 top_p0.95 top_k20 presence1.5", "inkling": "t1.0 (Strata default, no card entry)",
+            "qwen4": "card sampling (Strata), effort high", "qwen4-llama": "t1.0 top_p0.95 top_k20 min_p0 (server defaults = card)",
+            "qwen4-strata": "card sampling (Strata), effort high"}
     rest = rest.replace("card", card.get(prof, "card")).replace("t1.0-p0.95", "t1.0 top_p0.95")
     return "%s, %s" % (QUANT[prof], rest)
 

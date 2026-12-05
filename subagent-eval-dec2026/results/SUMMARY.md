@@ -13,6 +13,8 @@
 | **DeepSeek-V4.1-Flash IST-DAS 2.25bpw** | t 1.0, top_p 0.95 | P620, RTX 5090 | 42,2 % | **90,0 %** | 3,3 | ~50 | 26K / 20K |
 | **Qwen3.8-Flash-Next IQ3_S** | t 1.0, top_p 0.95, top_k 20 | Fedora, RTX 5070 Ti | 45,6 % | **87,8 %** | 3,4 | ~89 | 19K / 35K |
 | Qwen3.6-35B-A3B Q8_0 | t 1.0, top_p 0.95, top_k 20, presence 1.5 | Fedora, RTX 5070 Ti | 33,3 % | 70,0 % | 5,5 | ~47 | 15K / 22K |
+| Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp b12986) | t 1.0, top_p 0.95, top_k 20, min_p 0 | P620, RTX 5090 | 27,8 % | 66,7 % | 1,1 | ~202 | — |
+| Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata 0.2.26) | карточка, effort high | P620, RTX 5090 | 21,1 % | 63,3 % | 1,1 | ~236 | — |
 | Inkling-2-Mini UD-Q4_K_XL | t ≈ 1.0 (умолчание Strata) | Fedora, RTX 5070 Ti | 15,6 % | 51,1 % | **1,0** | **~146** | 23K / 7K |
 | GigaChat4-37B-A4B Q4_K_M | t 1.0, top_p 0.95 | P620, RTX 5090 | 6,7 % | 28,9 % | 1,1 | ~253 | 43K / 55K |
 | GigaChat4-37B-A4B Q4_K_M | t 0 | P620, RTX 5090 | 6,7 % | 23,3 % | 1,1 | ~268 | 53K / 73K |
@@ -40,6 +42,14 @@ DeepSeek на старой Strata 0.2.8 с движком dsv41 0.1.56, GigaChat
    Это тот же режим, что у Claude Code (запрашивает 32 000), поэтому сравнение реалистично.
 
 **Рекомендуемая связка:** DeepSeek V4.1 Flash на P620 — главная модель; Qwen3.8-Flash-Next NVFP4 на Fedora — суб-агенты.
+
+## Qwen4-35B-A3B (2026-12-04 … 05)
+
+- Вышел 2026-12-04; в тот же день — поддержка в llama.cpp (`qwen4_moe`, b12986) и в Strata 0.2.26 (движок `strata-q4-lite`).
+- На RTX 5090 обе сборки быстрые: llama.cpp ~202 ток/с, Strata ~236 ток/с (вся модель в видеопамяти), ~1 мин на задачу.
+- **Качество правки кода — 63–67 %**: на уровне Qwen3.6-35B-A3B (70 %), заметно ниже Qwen3.8-Flash-Next (88–93 %).
+- На Fedora (RTX 5070 Ti 16 ГБ) сборка Balanced не влезает в видеопамять: ~27 ток/с, ~9 мин на задачу; прогон остановлен на 10 задачах.
+- Новая Strata на P620 стоит изолированно (`/data/apps/strata-q4`, свои HOME/XDG), DeepSeek на старой Strata 0.2.8 не затронут.
 
 ## Что дальше
 

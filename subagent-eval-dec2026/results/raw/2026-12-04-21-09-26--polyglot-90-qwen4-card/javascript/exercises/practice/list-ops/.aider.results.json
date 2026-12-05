@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-04-21-09-26--polyglot-90-qwen4-card/javascript/exercises/practice/list-ops",
+    "testcase": "list-ops",
+    "model": "openai/qwen4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 725.8233065605164,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 10342,
+    "completion_tokens": 17796,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aa697508342b24af89ae6413237f1dd8173265b8",
+            "c0f71258f368cc849dcb7956ba5d84d479c41d4c"
+        ],
+        [
+            "aa697508342b24af89ae6413237f1dd8173265b8",
+            "72be4a1638640f73f24767b439949c4c9fe3b572"
+        ]
+    ]
+}
