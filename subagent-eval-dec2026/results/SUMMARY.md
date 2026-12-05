@@ -6,19 +6,19 @@
 
 ## Итоговая таблица
 
-| Модель, квантование | Генерация | Машина | С 1-й | **Со 2-й** | Медиана, мин/задача | Ток/с | Прочитано / сгенерировано на решённую |
+| Модель, квантование | С 1-й | **Со 2-й** | Прочитано / сгенерировано на решённую | Генерация (температура и др.) | Машина | Ток/с | Медиана, мин/задача |
 |---|---|---|---|---|---|---|---|
-| **Qwen3.8-Flash-Next NVFP4-GPTQ** | t 0 | Fedora, RTX 5070 Ti | 51,1 % | **93,3 %** | 2,5 | ~85 | 21K / 30K |
-| **Qwen3.8-Flash-Next NVFP4-GPTQ** | t 1.0, top_p 0.95, top_k 20 | Fedora, RTX 5070 Ti | 52,2 % | **92,2 %** | 4,0 | ~71 | 23K / 33K |
-| **DeepSeek-V4.1-Flash IST-DAS 2.25bpw** | t 1.0, top_p 0.95 | P620, RTX 5090 | 42,2 % | **90,0 %** | 3,3 | ~50 | 26K / 20K |
-| **Qwen3.8-Flash-Next IQ3_S** | t 1.0, top_p 0.95, top_k 20 | Fedora, RTX 5070 Ti | 45,6 % | **87,8 %** | 3,4 | ~89 | 19K / 35K |
-| Qwen3.6-35B-A3B Q8_0 | t 1.0, top_p 0.95, top_k 20, presence 1.5 | Fedora, RTX 5070 Ti | 33,3 % | 70,0 % | 5,5 | ~47 | 15K / 22K |
-| Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp b12986) | t 1.0, top_p 0.95, top_k 20, min_p 0 | P620, RTX 5090 | 27,8 % | 66,7 % | 0,9 | ~202 | 15K / 17K |
-| Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata 0.2.26) | t 1.0, top_p 0.95, top_k 20 (карточка), effort high | P620, RTX 5090 | 21,1 % | 63,3 % | 0,9 | ~236 | 18K / 21K |
-| Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata 0.2.26), остановлен на 10/90 | то же | Fedora, RTX 5070 Ti | 20 % | 60 % | 9,0 | ~27 | 12K / 22K |
-| Inkling-2-Mini UD-Q4_K_XL | t ≈ 1.0 (умолчание Strata) | Fedora, RTX 5070 Ti | 15,6 % | 51,1 % | **1,0** | **~146** | 23K / 7K |
-| GigaChat4-37B-A4B Q4_K_M | t 1.0, top_p 0.95 | P620, RTX 5090 | 6,7 % | 28,9 % | 1,1 | ~253 | 43K / 55K |
-| GigaChat4-37B-A4B Q4_K_M | t 0 | P620, RTX 5090 | 6,7 % | 23,3 % | 1,1 | ~268 | 53K / 73K |
+| **Qwen3.8-Flash-Next NVFP4-GPTQ** | 51,1 % | **93,3 %** | 21K / 30K | t 0 | Fedora, RTX 5070 Ti | ~85 | 2,5 |
+| **Qwen3.8-Flash-Next NVFP4-GPTQ** | 52,2 % | **92,2 %** | 23K / 33K | t 1.0, top_p 0.95, top_k 20 | Fedora, RTX 5070 Ti | ~71 | 4,0 |
+| **DeepSeek-V4.1-Flash IST-DAS 2.25bpw** | 42,2 % | **90,0 %** | 26K / 20K | t 1.0, top_p 0.95 | P620, RTX 5090 | ~50 | 3,3 |
+| **Qwen3.8-Flash-Next IQ3_S** | 45,6 % | **87,8 %** | 19K / 35K | t 1.0, top_p 0.95, top_k 20 | Fedora, RTX 5070 Ti | ~89 | 3,4 |
+| Qwen3.6-35B-A3B Q8_0 | 33,3 % | 70,0 % | 15K / 22K | t 1.0, top_p 0.95, top_k 20, presence 1.5 | Fedora, RTX 5070 Ti | ~47 | 5,5 |
+| Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp b12986) | 27,8 % | 66,7 % | 15K / 17K | t 1.0, top_p 0.95, top_k 20, min_p 0 | P620, RTX 5090 | ~202 | 0,9 |
+| Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata 0.2.26) | 21,1 % | 63,3 % | 18K / 21K | t 1.0, top_p 0.95, top_k 20 (карточка), effort high | P620, RTX 5090 | ~236 | 0,9 |
+| Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata 0.2.26), остановлен на 10/90 | 20 % | 60 % | 12K / 22K | то же | Fedora, RTX 5070 Ti | ~27 | 9,0 |
+| Inkling-2-Mini UD-Q4_K_XL | 15,6 % | 51,1 % | 23K / 7K | t ≈ 1.0 (умолчание Strata) | Fedora, RTX 5070 Ti | **~146** | **1,0** |
+| GigaChat4-37B-A4B Q4_K_M | 6,7 % | 28,9 % | 43K / 55K | t 1.0, top_p 0.95 | P620, RTX 5090 | ~253 | 1,1 |
+| GigaChat4-37B-A4B Q4_K_M | 6,7 % | 23,3 % | 53K / 73K | t 0 | P620, RTX 5090 | ~268 | 1,1 |
 
 Fedora: Ryzen 7 9800X3D, 123 ГБ DDR5, Strata (control 0.1.68–0.1.70, engine 0.1.66–0.1.69). P620: Threadripper PRO, 256 ГБ DDR4;
 DeepSeek на старой Strata 0.2.8 с движком dsv41 0.1.56, GigaChat в llama.cpp (Docker). «t 1.0 …» у Qwen — параметры карточки, которые
