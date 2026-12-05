@@ -18,12 +18,12 @@
 | Qwen3.6-35B-A3B Q8_0, t1.0 top_p0.95 top_k20 presence1.5 | 90 | 30 (33 %) | 63 (70 %) | 5.5 | 7.3K | 11.9K | 15K / 22K |
 | Inkling-2-Mini UD-Q4_K_XL, t1.0 (Strata default, no card entry) | 90 | 14 (16 %) | 46 (51 %) | 1.0 | 9.2K | 3.2K | 23K / 7K |
 | Qwen4-35B-A3B Q4_K_M (llama.cpp), t1.0 top_p0.95 top_k20 min_p0 (server defaults = card) | 90 | 25 (28 %) | 60 (67 %) | 0.9 | 8.5K | 9.5K | 15K / 17K |
-| Qwen4-35B-A3B .strata Balanced + PLE Q4 (Strata), card sampling (Strata), effort high | 10 | 2 (20 %) | 6 (60 %) | 9.0 | 8.4K | 12.9K | 12K / 22K |
+| Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), card sampling (Strata), effort high | 10 | 2 (20 %) | 6 (60 %) | 9.0 | 8.4K | 12.9K | 12K / 22K |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090), card sampling (Strata), effort high | 90 | 19 (21 %) | 57 (63 %) | 0.9 | 8.6K | 12.0K | 18K / 21K |
 
 ## По задачам
 
-| Язык | Задача | Qwen3.8-Flash-Next NVFP4-GPTQ, t0 | GigaChat4-37B-A4B Q4_K_M, t0 | GigaChat4-37B-A4B Q4_K_M, t1.0 top_p0.95 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95 | Qwen3.8-Flash-Next NVFP4-GPTQ, t1.0 top_p0.95 top_k20 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95-256k | Qwen3.8-Flash-Next IQ3_S, t1.0 top_p0.95 top_k20 | Qwen3.6-35B-A3B Q8_0, t1.0 top_p0.95 top_k20 presence1.5 | Inkling-2-Mini UD-Q4_K_XL, t1.0 (Strata default, no card entry) | Qwen4-35B-A3B Q4_K_M (llama.cpp), t1.0 top_p0.95 top_k20 min_p0 (server defaults = card) | Qwen4-35B-A3B .strata Balanced + PLE Q4 (Strata), card sampling (Strata), effort high | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090), card sampling (Strata), effort high |
+| Язык | Задача | Qwen3.8-Flash-Next NVFP4-GPTQ, t0 | GigaChat4-37B-A4B Q4_K_M, t0 | GigaChat4-37B-A4B Q4_K_M, t1.0 top_p0.95 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95 | Qwen3.8-Flash-Next NVFP4-GPTQ, t1.0 top_p0.95 top_k20 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95-256k | Qwen3.8-Flash-Next IQ3_S, t1.0 top_p0.95 top_k20 | Qwen3.6-35B-A3B Q8_0, t1.0 top_p0.95 top_k20 presence1.5 | Inkling-2-Mini UD-Q4_K_XL, t1.0 (Strata default, no card entry) | Qwen4-35B-A3B Q4_K_M (llama.cpp), t1.0 top_p0.95 top_k20 min_p0 (server defaults = card) | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), card sampling (Strata), effort high | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090), card sampling (Strata), effort high |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | cpp | all-your-base | x (25 мин, 53K/165K) | x (4 мин, 38K/51K) | x (0 мин, 7K/3K) | x (72 мин, 41K/127K) | x (31 мин, 58K/120K) | . | x (17 мин, 49K/89K) | 2 (11 мин, 19K/19K) | x (1 мин, 26K/4K) | x (1 мин, 23K/13K) | . | x (2 мин, 22K/21K) |
 | cpp | circular-buffer | 1 (21 мин, 18K/99K) | x (2 мин, 38K/25K) | x (1 мин, 16K/13K) | 2 (56 мин, 467K/134K) | 1 (21 мин, 21K/85K) | . | 2 (30 мин, 81K/147K) | 1 (13 мин, 19K/27K) | 2 (2 мин, 32K/5K) | x (2 мин, 33K/23K) | . | x (2 мин, 47K/22K) |

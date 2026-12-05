@@ -11,7 +11,7 @@ from collections import OrderedDict
 QUANT = {"qwen-gptq": "Qwen3.8-Flash-Next NVFP4-GPTQ", "qwen-iq3": "Qwen3.8-Flash-Next IQ3_S", "qwen36": "Qwen3.6-35B-A3B Q8_0",
          "inkling": "Inkling-2-Mini UD-Q4_K_XL", "gigachat": "GigaChat4-37B-A4B Q4_K_M",
          "deepseek": "DeepSeek-V4.1-Flash IST-DAS 2.25bpw", "hy4": "Hy4-Flash SQ-128",
-         "qwen4": "Qwen4-35B-A3B .strata Balanced + PLE Q4 (Strata)", "qwen4-llama": "Qwen4-35B-A3B Q4_K_M (llama.cpp)",
+         "qwen4": "Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti)", "qwen4-llama": "Qwen4-35B-A3B Q4_K_M (llama.cpp)",
          "qwen4-strata": "Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090)"}
 
 

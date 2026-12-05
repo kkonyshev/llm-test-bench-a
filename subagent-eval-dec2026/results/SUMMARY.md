@@ -1,4 +1,4 @@
-# Этап 1: Aider Polyglot-90 — итоги (2026-12-02 … 12-04)
+# Этап 1: Aider Polyglot-90 — итоги (2026-12-02 … 12-05)
 
 Все модели решали **одни и те же 90 задач** Aider Polyglot (по 15 на C++, Go, Java, JavaScript, Python, Rust; seed 20261202).
 Формат правок `diff`, 2 попытки (вторая — после вывода упавших тестов), лимит ответа 32 768 токенов, тайм-аут 1 ч.
@@ -13,8 +13,9 @@
 | **DeepSeek-V4.1-Flash IST-DAS 2.25bpw** | t 1.0, top_p 0.95 | P620, RTX 5090 | 42,2 % | **90,0 %** | 3,3 | ~50 | 26K / 20K |
 | **Qwen3.8-Flash-Next IQ3_S** | t 1.0, top_p 0.95, top_k 20 | Fedora, RTX 5070 Ti | 45,6 % | **87,8 %** | 3,4 | ~89 | 19K / 35K |
 | Qwen3.6-35B-A3B Q8_0 | t 1.0, top_p 0.95, top_k 20, presence 1.5 | Fedora, RTX 5070 Ti | 33,3 % | 70,0 % | 5,5 | ~47 | 15K / 22K |
-| Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp b12986) | t 1.0, top_p 0.95, top_k 20, min_p 0 | P620, RTX 5090 | 27,8 % | 66,7 % | 1,1 | ~202 | — |
-| Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata 0.2.26) | карточка, effort high | P620, RTX 5090 | 21,1 % | 63,3 % | 1,1 | ~236 | — |
+| Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp b12986) | t 1.0, top_p 0.95, top_k 20, min_p 0 | P620, RTX 5090 | 27,8 % | 66,7 % | 0,9 | ~202 | 15K / 17K |
+| Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata 0.2.26) | t 1.0, top_p 0.95, top_k 20 (карточка), effort high | P620, RTX 5090 | 21,1 % | 63,3 % | 0,9 | ~236 | 18K / 21K |
+| Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata 0.2.26), остановлен на 10/90 | то же | Fedora, RTX 5070 Ti | 20 % | 60 % | 9,0 | ~27 | 12K / 22K |
 | Inkling-2-Mini UD-Q4_K_XL | t ≈ 1.0 (умолчание Strata) | Fedora, RTX 5070 Ti | 15,6 % | 51,1 % | **1,0** | **~146** | 23K / 7K |
 | GigaChat4-37B-A4B Q4_K_M | t 1.0, top_p 0.95 | P620, RTX 5090 | 6,7 % | 28,9 % | 1,1 | ~253 | 43K / 55K |
 | GigaChat4-37B-A4B Q4_K_M | t 0 | P620, RTX 5090 | 6,7 % | 23,3 % | 1,1 | ~268 | 53K / 73K |
@@ -53,7 +54,6 @@ DeepSeek на старой Strata 0.2.8 с движком dsv41 0.1.56, GigaChat
 
 ## Что дальше
 
-- Qwen4-35B-A3B (вышел 2026-12-04): llama.cpp уже поддерживает (`qwen4_moe`, b12986), Strata — в работе.
 - Этап 2: агентные задачи (SWE-bench Verified, 50 задач) для двух лучших моделей.
 - Этап 3: реальная связка «DeepSeek + суб-агенты Qwen» на своих репозиториях.
 
