@@ -1,66 +1,66 @@
 run,language,run_tasks,pass1,pass2,median_min,median_read,median_gen,read_per_solved,gen_per_solved
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t0",cpp,15,5,14,23.9,43905,103960,91518,101525
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t1.0 top_p0.95 top_k20",cpp,15,4,13,24.13,40665,89507,105374,108848
-"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95",cpp,15,5,11,23.35,26336,58659,144709,91642
-"Qwen3.8-Flash-Next IQ3_S, t1.0 top_p0.95 top_k20",cpp,15,3,12,19.8,49107,99682,80110,126029
-"Qwen3.6-35B-A3B Q8_0, t1.0 top_p0.95 top_k20 presence1.5",cpp,15,4,12,12.03,19313,23977,31379,37372
-"Qwen4-35B-A3B Q4_K_M (llama.cpp), t1.0 top_p0.95 top_k20 min_p0 (server defaults = card)",cpp,15,4,9,0.98,15368,10266,31491,19084
-"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090), card sampling (Strata), effort high",cpp,15,4,10,0.93,17556,10755,33676,18168
-"Inkling-2-Mini UD-Q4_K_XL, t1.0 (Strata default, no card entry)",cpp,15,0,5,1.38,23769,3169,73546,11840
-"GigaChat4-37B-A4B Q4_K_M, t1.0 top_p0.95",cpp,15,1,1,0.93,13440,12321,326143,250274
-"GigaChat4-37B-A4B Q4_K_M, t0",cpp,15,0,0,1.87,19652,17451,,
-"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95-256k",cpp,1,1,1,33.35,13879,102219,13879,102219
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t0",go,15,10,13,2.1,2779,9271,4648,12213
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t1.0 top_p0.95 top_k20",go,15,11,14,3.55,2779,14747,3894,18118
-"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95",go,15,7,13,3.03,4930,5593,6136,10421
-"Qwen3.8-Flash-Next IQ3_S, t1.0 top_p0.95 top_k20",go,15,11,13,2.58,2777,13232,4149,16768
-"Qwen3.6-35B-A3B Q8_0, t1.0 top_p0.95 top_k20 presence1.5",go,15,4,9,5.5,6107,11853,11456,25695
-"Qwen4-35B-A3B Q4_K_M (llama.cpp), t1.0 top_p0.95 top_k20 min_p0 (server defaults = card)",go,15,4,10,0.73,7114,8361,11375,17713
-"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090), card sampling (Strata), effort high",go,15,4,9,0.92,6548,12046,10624,21357
-"Inkling-2-Mini UD-Q4_K_XL, t1.0 (Strata default, no card entry)",go,15,4,8,0.83,6547,2734,16080,7964
-"GigaChat4-37B-A4B Q4_K_M, t1.0 top_p0.95",go,15,1,5,1.0,6173,10910,19918,45072
-"GigaChat4-37B-A4B Q4_K_M, t0",go,15,2,3,0.93,5540,9221,27228,69257
-"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), card sampling (Strata), effort high",go,3,1,2,4.05,2584,6561,6232,8802
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t0",java,15,9,13,2.35,2659,10547,8912,17431
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t1.0 top_p0.95 top_k20",java,15,7,12,3.43,6318,15177,10870,21205
-"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95",java,15,6,14,2.35,6177,4320,11108,5845
-"Qwen3.8-Flash-Next IQ3_S, t1.0 top_p0.95 top_k20",java,15,7,12,3.37,6087,16246,11374,19980
-"Qwen3.6-35B-A3B Q8_0, t1.0 top_p0.95 top_k20 presence1.5",java,15,5,10,4.35,6363,9407,13769,16356
-"Qwen4-35B-A3B Q4_K_M (llama.cpp), t1.0 top_p0.95 top_k20 min_p0 (server defaults = card)",java,15,4,10,0.45,8458,4745,16065,12220
-"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090), card sampling (Strata), effort high",java,15,1,9,0.55,8414,7115,23566,19078
-"Inkling-2-Mini UD-Q4_K_XL, t1.0 (Strata default, no card entry)",java,15,2,8,0.88,7703,2946,19563,5876
-"GigaChat4-37B-A4B Q4_K_M, t1.0 top_p0.95",java,15,0,1,1.17,7893,11772,128635,199221
-"GigaChat4-37B-A4B Q4_K_M, t0",java,15,0,2,1.03,7121,11935,68285,140750
-"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), card sampling (Strata), effort high",java,3,0,2,3.23,12398,3627,15228,22631
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t0",javascript,15,6,15,1.5,6244,6022,6567,13604
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t1.0 top_p0.95 top_k20",javascript,15,6,15,3.0,6323,12936,6876,16264
-"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95",javascript,15,4,15,2.22,7580,4374,6867,5668
-"Qwen3.8-Flash-Next IQ3_S, t1.0 top_p0.95 top_k20",javascript,15,6,13,2.65,7754,14583,7886,21867
-"Qwen3.6-35B-A3B Q8_0, t1.0 top_p0.95 top_k20 presence1.5",javascript,15,6,13,4.0,7484,8530,7787,11927
-"Qwen4-35B-A3B Q4_K_M (llama.cpp), t1.0 top_p0.95 top_k20 min_p0 (server defaults = card)",javascript,15,4,12,1.15,8554,12771,10432,17099
-"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090), card sampling (Strata), effort high",javascript,15,3,10,1.1,9206,15414,14047,20011
-"Inkling-2-Mini UD-Q4_K_XL, t1.0 (Strata default, no card entry)",javascript,15,2,7,0.77,8299,2743,21799,7628
-"GigaChat4-37B-A4B Q4_K_M, t1.0 top_p0.95",javascript,15,1,3,1.0,7657,11648,41344,66340
-"GigaChat4-37B-A4B Q4_K_M, t0",javascript,15,0,4,0.73,8165,9670,31865,65506
-"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), card sampling (Strata), effort high",javascript,2,1,1,12.1,10342,17796,13190,32973
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t0",python,15,7,15,2.22,6321,9383,6148,12865
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t1.0 top_p0.95 top_k20",python,15,8,15,3.8,3549,15932,5624,14461
-"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95",python,15,6,15,3.55,6162,8453,5747,8396
-"Qwen3.8-Flash-Next IQ3_S, t1.0 top_p0.95 top_k20",python,15,5,14,3.35,6796,16843,7288,18071
-"Qwen3.6-35B-A3B Q8_0, t1.0 top_p0.95 top_k20 presence1.5",python,15,7,10,3.55,6165,8200,10373,16464
-"Qwen4-35B-A3B Q4_K_M (llama.cpp), t1.0 top_p0.95 top_k20 min_p0 (server defaults = card)",python,15,3,10,0.98,8723,10519,14314,17774
-"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090), card sampling (Strata), effort high",python,15,2,12,0.95,8590,12390,12135,19568
-"Inkling-2-Mini UD-Q4_K_XL, t1.0 (Strata default, no card entry)",python,15,2,11,0.97,9440,3458,14364,5309
-"GigaChat4-37B-A4B Q4_K_M, t1.0 top_p0.95",python,15,1,11,1.48,7756,19232,16872,27115
-"GigaChat4-37B-A4B Q4_K_M, t0",python,15,1,6,1.27,7875,12275,33183,46123
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t0",rust,15,9,14,3.78,2786,24970,6254,24215
-"Qwen3.8-Flash-Next NVFP4-GPTQ, t1.0 top_p0.95 top_k20",rust,15,11,14,2.62,2786,12147,9273,25952
-"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95",rust,15,10,13,3.42,2983,9770,5556,16228
-"Qwen3.8-Flash-Next IQ3_S, t1.0 top_p0.95 top_k20",rust,15,9,15,2.97,5661,15500,7056,19470
-"Qwen3.6-35B-A3B Q8_0, t1.0 top_p0.95 top_k20 presence1.5",rust,15,4,9,4.95,6859,10424,12987,23572
-"Qwen4-35B-A3B Q4_K_M (llama.cpp), t1.0 top_p0.95 top_k20 min_p0 (server defaults = card)",rust,15,6,9,1.02,6079,10609,11470,20195
-"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090), card sampling (Strata), effort high",rust,15,5,7,0.87,7601,11176,17268,29925
-"Inkling-2-Mini UD-Q4_K_XL, t1.0 (Strata default, no card entry)",rust,15,4,7,1.15,7389,4227,15573,8607
-"GigaChat4-37B-A4B Q4_K_M, t1.0 top_p0.95",rust,15,2,5,1.13,6848,16632,50942,53498
-"GigaChat4-37B-A4B Q4_K_M, t0",rust,15,3,6,1.17,6296,10979,29179,29267
-"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), card sampling (Strata), effort high",rust,2,0,1,16.38,9712,25545,18079,38448
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 0",cpp,15,5,14,23.9,43905,103960,91518,101525
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20",cpp,15,4,13,24.13,40665,89507,105374,108848
+"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95",cpp,15,5,11,23.35,26336,58659,144709,91642
+"Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20",cpp,15,3,12,19.8,49107,99682,80110,126029
+"Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5",cpp,15,4,12,12.03,19313,23977,31379,37372
+"Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0",cpp,15,4,9,0.98,15368,10266,31491,19084
+"Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high",cpp,15,4,10,0.93,17556,10755,33676,18168
+"Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata)",cpp,15,0,5,1.38,23769,3169,73546,11840
+"GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95",cpp,15,1,1,0.93,13440,12321,326143,250274
+"GigaChat4-37B-A4B Q4_K_M, t 0",cpp,15,0,0,1.87,19652,17451,,
+"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95, лимит ответа 256K (только задачи, упёршиеся в 32K)",cpp,1,1,1,33.35,13879,102219,13879,102219
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 0",go,15,10,13,2.1,2779,9271,4648,12213
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20",go,15,11,14,3.55,2779,14747,3894,18118
+"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95",go,15,7,13,3.03,4930,5593,6136,10421
+"Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20",go,15,11,13,2.58,2777,13232,4149,16768
+"Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5",go,15,4,9,5.5,6107,11853,11456,25695
+"Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0",go,15,4,10,0.73,7114,8361,11375,17713
+"Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high",go,15,4,9,0.92,6548,12046,10624,21357
+"Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata)",go,15,4,8,0.83,6547,2734,16080,7964
+"GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95",go,15,1,5,1.0,6173,10910,19918,45072
+"GigaChat4-37B-A4B Q4_K_M, t 0",go,15,2,3,0.93,5540,9221,27228,69257
+"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90",go,3,1,2,4.05,2584,6561,6232,8802
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 0",java,15,9,13,2.35,2659,10547,8912,17431
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20",java,15,7,12,3.43,6318,15177,10870,21205
+"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95",java,15,6,14,2.35,6177,4320,11108,5845
+"Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20",java,15,7,12,3.37,6087,16246,11374,19980
+"Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5",java,15,5,10,4.35,6363,9407,13769,16356
+"Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0",java,15,4,10,0.45,8458,4745,16065,12220
+"Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high",java,15,1,9,0.55,8414,7115,23566,19078
+"Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata)",java,15,2,8,0.88,7703,2946,19563,5876
+"GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95",java,15,0,1,1.17,7893,11772,128635,199221
+"GigaChat4-37B-A4B Q4_K_M, t 0",java,15,0,2,1.03,7121,11935,68285,140750
+"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90",java,3,0,2,3.23,12398,3627,15228,22631
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 0",javascript,15,6,15,1.5,6244,6022,6567,13604
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20",javascript,15,6,15,3.0,6323,12936,6876,16264
+"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95",javascript,15,4,15,2.22,7580,4374,6867,5668
+"Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20",javascript,15,6,13,2.65,7754,14583,7886,21867
+"Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5",javascript,15,6,13,4.0,7484,8530,7787,11927
+"Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0",javascript,15,4,12,1.15,8554,12771,10432,17099
+"Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high",javascript,15,3,10,1.1,9206,15414,14047,20011
+"Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata)",javascript,15,2,7,0.77,8299,2743,21799,7628
+"GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95",javascript,15,1,3,1.0,7657,11648,41344,66340
+"GigaChat4-37B-A4B Q4_K_M, t 0",javascript,15,0,4,0.73,8165,9670,31865,65506
+"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90",javascript,2,1,1,12.1,10342,17796,13190,32973
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 0",python,15,7,15,2.22,6321,9383,6148,12865
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20",python,15,8,15,3.8,3549,15932,5624,14461
+"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95",python,15,6,15,3.55,6162,8453,5747,8396
+"Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20",python,15,5,14,3.35,6796,16843,7288,18071
+"Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5",python,15,7,10,3.55,6165,8200,10373,16464
+"Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0",python,15,3,10,0.98,8723,10519,14314,17774
+"Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high",python,15,2,12,0.95,8590,12390,12135,19568
+"Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata)",python,15,2,11,0.97,9440,3458,14364,5309
+"GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95",python,15,1,11,1.48,7756,19232,16872,27115
+"GigaChat4-37B-A4B Q4_K_M, t 0",python,15,1,6,1.27,7875,12275,33183,46123
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 0",rust,15,9,14,3.78,2786,24970,6254,24215
+"Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20",rust,15,11,14,2.62,2786,12147,9273,25952
+"DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95",rust,15,10,13,3.42,2983,9770,5556,16228
+"Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20",rust,15,9,15,2.97,5661,15500,7056,19470
+"Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5",rust,15,4,9,4.95,6859,10424,12987,23572
+"Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0",rust,15,6,9,1.02,6079,10609,11470,20195
+"Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high",rust,15,5,7,0.87,7601,11176,17268,29925
+"Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata)",rust,15,4,7,1.15,7389,4227,15573,8607
+"GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95",rust,15,2,5,1.13,6848,16632,50942,53498
+"GigaChat4-37B-A4B Q4_K_M, t 0",rust,15,3,6,1.17,6296,10979,29179,29267
+"Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90",rust,2,0,1,16.38,9712,25545,18079,38448

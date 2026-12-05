@@ -8,22 +8,22 @@
 
 | Прогон | Прогнано | С 1-й | Со 2-й | Минут на задачу (медиана) | Прочитано на задачу (медиана) | Сгенерировано на задачу (медиана) | Прочитано / сгенерировано на решённую |
 |---|---|---|---|---|---|---|---|
-| Qwen3.8-Flash-Next NVFP4-GPTQ, t0 | 90 | 46 (51 %) | 84 (93 %) | 2.5 | 5.9K | 12.0K | 21K / 30K |
-| GigaChat4-37B-A4B Q4_K_M, t0 | 90 | 6 (7 %) | 21 (23 %) | 1.1 | 7.7K | 12.2K | 53K / 73K |
-| GigaChat4-37B-A4B Q4_K_M, t1.0 top_p0.95 | 90 | 6 (7 %) | 26 (29 %) | 1.1 | 7.7K | 13.3K | 43K / 55K |
-| DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95 | 90 | 38 (42 %) | 81 (90 %) | 3.3 | 6.9K | 7.1K | 26K / 20K |
-| Qwen3.8-Flash-Next NVFP4-GPTQ, t1.0 top_p0.95 top_k20 | 90 | 47 (52 %) | 83 (92 %) | 4.0 | 5.9K | 16.9K | 23K / 33K |
-| DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95-256k | 1 | 1 (100 %) | 1 (100 %) | 33.4 | 13.9K | 102.2K | 14K / 102K |
-| Qwen3.8-Flash-Next IQ3_S, t1.0 top_p0.95 top_k20 | 90 | 41 (46 %) | 79 (88 %) | 3.4 | 6.4K | 16.7K | 19K / 35K |
-| Qwen3.6-35B-A3B Q8_0, t1.0 top_p0.95 top_k20 presence1.5 | 90 | 30 (33 %) | 63 (70 %) | 5.5 | 7.3K | 11.9K | 15K / 22K |
-| Inkling-2-Mini UD-Q4_K_XL, t1.0 (Strata default, no card entry) | 90 | 14 (16 %) | 46 (51 %) | 1.0 | 9.2K | 3.2K | 23K / 7K |
-| Qwen4-35B-A3B Q4_K_M (llama.cpp), t1.0 top_p0.95 top_k20 min_p0 (server defaults = card) | 90 | 25 (28 %) | 60 (67 %) | 0.9 | 8.5K | 9.5K | 15K / 17K |
-| Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), card sampling (Strata), effort high | 10 | 2 (20 %) | 6 (60 %) | 9.0 | 8.4K | 12.9K | 12K / 22K |
-| Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090), card sampling (Strata), effort high | 90 | 19 (21 %) | 57 (63 %) | 0.9 | 8.6K | 12.0K | 18K / 21K |
+| Qwen3.8-Flash-Next NVFP4-GPTQ, t 0 | 90 | 46 (51 %) | 84 (93 %) | 2.5 | 5.9K | 12.0K | 21K / 30K |
+| GigaChat4-37B-A4B Q4_K_M, t 0 | 90 | 6 (7 %) | 21 (23 %) | 1.1 | 7.7K | 12.2K | 53K / 73K |
+| GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95 | 90 | 6 (7 %) | 26 (29 %) | 1.1 | 7.7K | 13.3K | 43K / 55K |
+| DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95 | 90 | 38 (42 %) | 81 (90 %) | 3.3 | 6.9K | 7.1K | 26K / 20K |
+| Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20 | 90 | 47 (52 %) | 83 (92 %) | 4.0 | 5.9K | 16.9K | 23K / 33K |
+| DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95, лимит ответа 256K (только задачи, упёршиеся в 32K) | 1 | 1 (100 %) | 1 (100 %) | 33.4 | 13.9K | 102.2K | 14K / 102K |
+| Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20 | 90 | 41 (46 %) | 79 (88 %) | 3.4 | 6.4K | 16.7K | 19K / 35K |
+| Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5 | 90 | 30 (33 %) | 63 (70 %) | 5.5 | 7.3K | 11.9K | 15K / 22K |
+| Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata) | 90 | 14 (16 %) | 46 (51 %) | 1.0 | 9.2K | 3.2K | 23K / 7K |
+| Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0 | 90 | 25 (28 %) | 60 (67 %) | 0.9 | 8.5K | 9.5K | 15K / 17K |
+| Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90 | 10 | 2 (20 %) | 6 (60 %) | 9.0 | 8.4K | 12.9K | 12K / 22K |
+| Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high | 90 | 19 (21 %) | 57 (63 %) | 0.9 | 8.6K | 12.0K | 18K / 21K |
 
 ## По задачам
 
-| Язык | Задача | Qwen3.8-Flash-Next NVFP4-GPTQ, t0 | GigaChat4-37B-A4B Q4_K_M, t0 | GigaChat4-37B-A4B Q4_K_M, t1.0 top_p0.95 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95 | Qwen3.8-Flash-Next NVFP4-GPTQ, t1.0 top_p0.95 top_k20 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t1.0 top_p0.95-256k | Qwen3.8-Flash-Next IQ3_S, t1.0 top_p0.95 top_k20 | Qwen3.6-35B-A3B Q8_0, t1.0 top_p0.95 top_k20 presence1.5 | Inkling-2-Mini UD-Q4_K_XL, t1.0 (Strata default, no card entry) | Qwen4-35B-A3B Q4_K_M (llama.cpp), t1.0 top_p0.95 top_k20 min_p0 (server defaults = card) | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), card sampling (Strata), effort high | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090), card sampling (Strata), effort high |
+| Язык | Задача | Qwen3.8-Flash-Next NVFP4-GPTQ, t 0 | GigaChat4-37B-A4B Q4_K_M, t 0 | GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95 | Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95, лимит ответа 256K (только задачи, упёршиеся в 32K) | Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20 | Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5 | Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata) | Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0 | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90 | Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | cpp | all-your-base | x (25 мин, 53K/165K) | x (4 мин, 38K/51K) | x (0 мин, 7K/3K) | x (72 мин, 41K/127K) | x (31 мин, 58K/120K) | . | x (17 мин, 49K/89K) | 2 (11 мин, 19K/19K) | x (1 мин, 26K/4K) | x (1 мин, 23K/13K) | . | x (2 мин, 22K/21K) |
 | cpp | circular-buffer | 1 (21 мин, 18K/99K) | x (2 мин, 38K/25K) | x (1 мин, 16K/13K) | 2 (56 мин, 467K/134K) | 1 (21 мин, 21K/85K) | . | 2 (30 мин, 81K/147K) | 1 (13 мин, 19K/27K) | 2 (2 мин, 32K/5K) | x (2 мин, 33K/23K) | . | x (2 мин, 47K/22K) |

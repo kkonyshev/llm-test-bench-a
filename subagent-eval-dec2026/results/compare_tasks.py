@@ -11,8 +11,8 @@ from collections import OrderedDict
 QUANT = {"qwen-gptq": "Qwen3.8-Flash-Next NVFP4-GPTQ", "qwen-iq3": "Qwen3.8-Flash-Next IQ3_S", "qwen36": "Qwen3.6-35B-A3B Q8_0",
          "inkling": "Inkling-2-Mini UD-Q4_K_XL", "gigachat": "GigaChat4-37B-A4B Q4_K_M",
          "deepseek": "DeepSeek-V4.1-Flash IST-DAS 2.25bpw", "hy4": "Hy4-Flash SQ-128",
-         "qwen4": "Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti)", "qwen4-llama": "Qwen4-35B-A3B Q4_K_M (llama.cpp)",
-         "qwen4-strata": "Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5090)"}
+         "qwen4": "Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti)", "qwen4-llama": "Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp)",
+         "qwen4-strata": "Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090)"}
 
 
 def label(run):
@@ -21,11 +21,15 @@ def label(run):
         return run
     rest = run[len(prof) + 1:] or "t0"
     # "card" = Strata applied the model card's sampling (MODEL_CARD_SAMPLING in its server); write the actual values
-    card = {"qwen-gptq": "t1.0 top_p0.95 top_k20", "qwen-iq3": "t1.0 top_p0.95 top_k20",
-            "qwen36": "t1.0 top_p0.95 top_k20 presence1.5", "inkling": "t1.0 (Strata default, no card entry)",
-            "qwen4": "card sampling (Strata), effort high", "qwen4-llama": "t1.0 top_p0.95 top_k20 min_p0 (server defaults = card)",
-            "qwen4-strata": "card sampling (Strata), effort high"}
-    rest = rest.replace("card", card.get(prof, "card")).replace("t1.0-p0.95", "t1.0 top_p0.95")
+    card = {"qwen-gptq": "t 1.0, top_p 0.95, top_k 20", "qwen-iq3": "t 1.0, top_p 0.95, top_k 20",
+            "qwen36": "t 1.0, top_p 0.95, top_k 20, presence 1.5", "inkling": "t ≈ 1.0 (умолчание Strata)",
+            "qwen4": "t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90",
+            "qwen4-llama": "t 1.0, top_p 0.95, top_k 20, min_p 0",
+            "qwen4-strata": "t 1.0, top_p 0.95, top_k 20 (карточка), effort high"}
+    rest = rest.replace("card", card.get(prof, "card")).replace("t1.0-p0.95", "t 1.0, top_p 0.95")
+    rest = rest.replace("-256k", ", лимит ответа 256K (только задачи, упёршиеся в 32K)")
+    if rest == "t0":
+        rest = "t 0"
     return "%s, %s" % (QUANT[prof], rest)
 
 
@@ -90,13 +94,14 @@ for k in tasks:
 open(out + ".md", "w").write("\n".join(lines) + "\n")
 # ---- per language: solved / run, minutes and tokens per task (and per solved task) ----
 LANGS = sorted({k.split("/", 1)[0] for k in tasks})
+LANG_NAMES = {"cpp": "C++", "go": "Go", "java": "Java", "javascript": "JavaScript", "python": "Python", "rust": "Rust"}
 lang_lines = ["# Aider Polyglot-90: по языкам", "",
               "Для каждого прогона и языка: решено со 2-й (с 1-й) из прогнанных; медиана минут на задачу; "
               "медиана токенов на задачу (прочитано / сгенерировано); токены на одну решённую задачу (все токены языка / решённые).", ""]
 lang_csv = [["run", "language", "run_tasks", "pass1", "pass2", "median_min", "median_read", "median_gen", "read_per_solved", "gen_per_solved"]]
 order = sorted(names, key=lambda n: -sum(1 for k in tasks if (k, n) in res and res[(k, n)]["code"] in "12"))
 for lang in LANGS:
-    lang_lines += ["## " + lang, "",
+    lang_lines += ["## " + LANG_NAMES.get(lang, lang), "",
                    "| Модель, квантование, генерация | Решено со 2-й (с 1-й) | Медиана, мин/задача | Токенов на задачу (медиана): прочитано / сгенерировано | На решённую: прочитано / сгенерировано |",
                    "|---|---|---|---|---|"]
     for n in order:
@@ -113,13 +118,27 @@ for lang in LANGS:
                          round(per("inp") * 1000) if p2 else "", round(per("out") * 1000) if p2 else ""])
     lang_lines.append("")
 # overview: solved per language, one row per run
-lang_lines[4:4] = ["## Сводка: решено со 2-й попытки по языкам", "",
-                   "| Модель, квантование, генерация | " + " | ".join(LANGS) + " | Всего |",
-                   "|---|" + "---|" * (len(LANGS) + 1)] + [
-    "| %s | %s | **%d** |" % (label(n), " | ".join("%d/%d" % (
-        sum(1 for k in tasks if k.startswith(l + "/") and (k, n) in res and res[(k, n)]["code"] in "12"),
-        sum(1 for k in tasks if k.startswith(l + "/") and (k, n) in res)) for l in LANGS),
-        sum(1 for k in tasks if (k, n) in res and res[(k, n)]["code"] in "12")) for n in order] + [""]
+full = [n for n in order if sum(1 for k in tasks if (k, n) in res) == len(tasks)]
+part = [n for n in order if n not in full]
+solved = lambda n, l: sum(1 for k in tasks if k.startswith(l + "/") and (k, n) in res and res[(k, n)]["code"] in "12")
+ran = lambda n, l: sum(1 for k in tasks if k.startswith(l + "/") and (k, n) in res)
+best = {l: max([solved(n, l) for n in full] or [0]) for l in LANGS}
+def cell(n, l):
+    if not ran(n, l):
+        return "—"
+    c = "%d/%d" % (solved(n, l), ran(n, l))
+    return "**%s**" % c if n in full and solved(n, l) == best[l] else c
+overview = ["## Сводка: решено со 2-й попытки по языкам", "",
+            "Полные прогоны (90 задач, по 15 на язык); жирным — лучший результат по языку. Ниже — частичные прогоны.", "",
+            "| Модель, квантование, генерация | " + " | ".join(LANG_NAMES.get(l, l) for l in LANGS) + " | Всего |", "|---|" + "---|" * (len(LANGS) + 1)]
+overview += ["| %s | %s | **%d** |" % (label(n), " | ".join(cell(n, l) for l in LANGS),
+                                      sum(solved(n, l) for l in LANGS)) for n in full]
+if part:
+    overview += ["", "Частичные прогоны:", "", "| Модель, квантование, генерация | " + " | ".join(LANG_NAMES.get(l, l) for l in LANGS) + " | Всего |",
+                 "|---|" + "---|" * (len(LANGS) + 1)]
+    overview += ["| %s | %s | %d из %d |" % (label(n), " | ".join(cell(n, l) for l in LANGS),
+                                           sum(solved(n, l) for l in LANGS), sum(ran(n, l) for l in LANGS)) for n in part]
+lang_lines[4:4] = overview + [""]
 lang_out = os.path.join(os.path.dirname(out), "by-language")
 open(lang_out + ".md", "w").write("\n".join(lang_lines) + "\n")
 with open(lang_out + ".csv", "w", newline="") as f:
