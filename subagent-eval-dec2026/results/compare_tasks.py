@@ -88,4 +88,41 @@ for k in tasks:
         cells.append("." if not x else "%s (%.0f мин, %.0fK/%.0fK)" % (x["code"], x["s"] / 60.0, x["inp"] / 1000.0, x["out"] / 1000.0))
     lines.append("| %s | %s | %s |" % (lang, task, " | ".join(cells)))
 open(out + ".md", "w").write("\n".join(lines) + "\n")
+# ---- per language: solved / run, minutes and tokens per task (and per solved task) ----
+LANGS = sorted({k.split("/", 1)[0] for k in tasks})
+lang_lines = ["# Aider Polyglot-90: по языкам", "",
+              "Для каждого прогона и языка: решено со 2-й (с 1-й) из прогнанных; медиана минут на задачу; "
+              "медиана токенов на задачу (прочитано / сгенерировано); токены на одну решённую задачу (все токены языка / решённые).", ""]
+lang_csv = [["run", "language", "run_tasks", "pass1", "pass2", "median_min", "median_read", "median_gen", "read_per_solved", "gen_per_solved"]]
+order = sorted(names, key=lambda n: -sum(1 for k in tasks if (k, n) in res and res[(k, n)]["code"] in "12"))
+for lang in LANGS:
+    lang_lines += ["## " + lang, "",
+                   "| Модель, квантование, генерация | Решено со 2-й (с 1-й) | Медиана, мин/задача | Токенов на задачу (медиана): прочитано / сгенерировано | На решённую: прочитано / сгенерировано |",
+                   "|---|---|---|---|---|"]
+    for n in order:
+        xs = [res[(k, n)] for k in tasks if k.startswith(lang + "/") and (k, n) in res]
+        if not xs:
+            continue
+        p1 = sum(1 for x in xs if x["code"] == "1"); p2 = sum(1 for x in xs if x["code"] in "12")
+        md = lambda key: sorted(x[key] for x in xs)[len(xs) // 2]
+        per = lambda key: (sum(x[key] for x in xs) / p2 / 1000.0) if p2 else None
+        lang_lines.append("| %s | **%d / %d** (%d) | %.1f | %.1fK / %.1fK | %s |" % (
+            label(n), p2, len(xs), p1, md("s") / 60.0, md("inp") / 1000.0, md("out") / 1000.0,
+            "%.0fK / %.0fK" % (per("inp"), per("out")) if p2 else "— (не решено)"))
+        lang_csv.append([label(n), lang, len(xs), p1, p2, round(md("s") / 60.0, 2), md("inp"), md("out"),
+                         round(per("inp") * 1000) if p2 else "", round(per("out") * 1000) if p2 else ""])
+    lang_lines.append("")
+# overview: solved per language, one row per run
+lang_lines[4:4] = ["## Сводка: решено со 2-й попытки по языкам", "",
+                   "| Модель, квантование, генерация | " + " | ".join(LANGS) + " | Всего |",
+                   "|---|" + "---|" * (len(LANGS) + 1)] + [
+    "| %s | %s | **%d** |" % (label(n), " | ".join("%d/%d" % (
+        sum(1 for k in tasks if k.startswith(l + "/") and (k, n) in res and res[(k, n)]["code"] in "12"),
+        sum(1 for k in tasks if k.startswith(l + "/") and (k, n) in res)) for l in LANGS),
+        sum(1 for k in tasks if (k, n) in res and res[(k, n)]["code"] in "12")) for n in order] + [""]
+lang_out = os.path.join(os.path.dirname(out), "by-language")
+open(lang_out + ".md", "w").write("\n".join(lang_lines) + "\n")
+with open(lang_out + ".csv", "w", newline="") as f:
+    csv.writer(f).writerows(lang_csv)
+
 print("%d tasks x %d runs -> %s.csv, %s.md" % (len(tasks), len(names), out, out))

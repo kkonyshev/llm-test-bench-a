@@ -2,7 +2,7 @@
 
 Все модели решали **одни и те же 90 задач** Aider Polyglot (по 15 на C++, Go, Java, JavaScript, Python, Rust; seed 20261202).
 Формат правок `diff`, 2 попытки (вторая — после вывода упавших тестов), лимит ответа 32 768 токенов, тайм-аут 1 ч.
-Подробно по каждой задаче: [tasks-matrix.md](tasks-matrix.md), [tasks-matrix.csv](tasks-matrix.csv); истории диалогов — `raw/`.
+Подробно по каждой задаче: [tasks-matrix.md](tasks-matrix.md), [tasks-matrix.csv](tasks-matrix.csv); **по языкам** (решено, время, токены): [by-language.md](by-language.md), [by-language.csv](by-language.csv); истории диалогов — `raw/`.
 
 ## Итоговая таблица
 
