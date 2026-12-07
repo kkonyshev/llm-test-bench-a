@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-05-17-26-53--polyglot-90-hy4-card/go/exercises/practice/matrix",
+    "testcase": "matrix",
+    "model": "openai/hy4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 703.0150055885315,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6145,
+    "completion_tokens": 5250,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bb9337ff4243318fb55405dba36438b0e5f26c5b",
+            "009e16c7b5c5944b113c86c5c4dfaa75532e9490"
+        ],
+        [
+            "bb9337ff4243318fb55405dba36438b0e5f26c5b",
+            "106fb8292634d26f045fa31e281ca3fe243376db"
+        ]
+    ]
+}

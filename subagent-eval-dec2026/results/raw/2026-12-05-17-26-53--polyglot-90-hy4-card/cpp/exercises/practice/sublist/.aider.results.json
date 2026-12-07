@@ -1,0 +1,42 @@
+{
+    "testdir": "/benchmarks/2026-12-05-17-26-53--polyglot-90-hy4-card/cpp/exercises/practice/sublist",
+    "testcase": "sublist",
+    "model": "openai/hy4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 6990.8480656147,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 22563,
+    "completion_tokens": 35926,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bb9337ff4243318fb55405dba36438b0e5f26c5b",
+            "a269f431da2ac12526ecbaa477e55720281dc4a3"
+        ],
+        [
+            "bb9337ff4243318fb55405dba36438b0e5f26c5b",
+            "8160da02a35642c7865f9433278662d95ec27a0d"
+        ],
+        [
+            "bb9337ff4243318fb55405dba36438b0e5f26c5b",
+            "b9766f810361c38f4e73462e74709183f1dffa6b"
+        ],
+        [
+            "bb9337ff4243318fb55405dba36438b0e5f26c5b",
+            "08fc0d02a44483b9506f1bc50b52c6d616b307e9"
+        ]
+    ]
+}

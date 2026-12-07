@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-05-17-26-53--polyglot-90-hy4-card/javascript/exercises/practice/bottle-song",
+    "testcase": "bottle-song",
+    "model": "openai/hy4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 429.4609179496765,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 7867,
+    "completion_tokens": 2878,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bb9337ff4243318fb55405dba36438b0e5f26c5b",
+            "41bfdc3e5ae697ff34c4d9bf76e65858deb190ab"
+        ],
+        [
+            "bb9337ff4243318fb55405dba36438b0e5f26c5b",
+            "a7eefef6a1c5c828caece11250968cd82699020d"
+        ]
+    ]
+}

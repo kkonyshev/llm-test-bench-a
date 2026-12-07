@@ -12,6 +12,7 @@
 | Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20 | 13/15 | **14/15** | 12/15 | **15/15** | **15/15** | 14/15 | **83** |
 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95 | 11/15 | 13/15 | **14/15** | **15/15** | **15/15** | 13/15 | **81** |
 | Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20 | 12/15 | 13/15 | 12/15 | 13/15 | 14/15 | **15/15** | **79** |
+| Hy4-Flash SQ-128 (Strata), t 0.9, top_p 1.0 (карточка) | 10/15 | 12/15 | 11/15 | 10/15 | 13/15 | 11/15 | **67** |
 | Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5 | 12/15 | 9/15 | 10/15 | 13/15 | 10/15 | 9/15 | **63** |
 | Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0 | 9/15 | 10/15 | 10/15 | 12/15 | 10/15 | 9/15 | **60** |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high | 10/15 | 9/15 | 9/15 | 10/15 | 12/15 | 7/15 | **57** |
@@ -34,6 +35,7 @@
 | Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20 | **13 / 15** (4) | 24.1 | 40.7K / 89.5K | 105K / 109K |
 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95 | **11 / 15** (5) | 23.4 | 26.3K / 58.7K | 145K / 92K |
 | Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20 | **12 / 15** (3) | 19.8 | 49.1K / 99.7K | 80K / 126K |
+| Hy4-Flash SQ-128 (Strata), t 0.9, top_p 1.0 (карточка) | **10 / 15** (7) | 37.6 | 14.1K / 18.4K | 98K / 33K |
 | Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5 | **12 / 15** (4) | 12.0 | 19.3K / 24.0K | 31K / 37K |
 | Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0 | **9 / 15** (4) | 1.0 | 15.4K / 10.3K | 31K / 19K |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **10 / 15** (4) | 0.9 | 17.6K / 10.8K | 34K / 18K |
@@ -50,6 +52,7 @@
 | Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20 | **14 / 15** (11) | 3.5 | 2.8K / 14.7K | 4K / 18K |
 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95 | **13 / 15** (7) | 3.0 | 4.9K / 5.6K | 6K / 10K |
 | Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20 | **13 / 15** (11) | 2.6 | 2.8K / 13.2K | 4K / 17K |
+| Hy4-Flash SQ-128 (Strata), t 0.9, top_p 1.0 (карточка) | **12 / 15** (6) | 11.7 | 5.3K / 6.8K | 7K / 8K |
 | Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5 | **9 / 15** (4) | 5.5 | 6.1K / 11.9K | 11K / 26K |
 | Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0 | **10 / 15** (4) | 0.7 | 7.1K / 8.4K | 11K / 18K |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **9 / 15** (4) | 0.9 | 6.5K / 12.0K | 11K / 21K |
@@ -66,6 +69,7 @@
 | Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20 | **12 / 15** (7) | 3.4 | 6.3K / 15.2K | 11K / 21K |
 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95 | **14 / 15** (6) | 2.4 | 6.2K / 4.3K | 11K / 6K |
 | Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20 | **12 / 15** (7) | 3.4 | 6.1K / 16.2K | 11K / 20K |
+| Hy4-Flash SQ-128 (Strata), t 0.9, top_p 1.0 (карточка) | **11 / 15** (6) | 15.5 | 5.8K / 7.2K | 14K / 12K |
 | Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5 | **10 / 15** (5) | 4.3 | 6.4K / 9.4K | 14K / 16K |
 | Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0 | **10 / 15** (4) | 0.5 | 8.5K / 4.7K | 16K / 12K |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **9 / 15** (1) | 0.6 | 8.4K / 7.1K | 24K / 19K |
@@ -82,6 +86,7 @@
 | Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20 | **15 / 15** (6) | 3.0 | 6.3K / 12.9K | 7K / 16K |
 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95 | **15 / 15** (4) | 2.2 | 7.6K / 4.4K | 7K / 6K |
 | Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20 | **13 / 15** (6) | 2.6 | 7.8K / 14.6K | 8K / 22K |
+| Hy4-Flash SQ-128 (Strata), t 0.9, top_p 1.0 (карточка) | **10 / 15** (1) | 13.7 | 7.5K / 5.6K | 12K / 10K |
 | Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5 | **13 / 15** (6) | 4.0 | 7.5K / 8.5K | 8K / 12K |
 | Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0 | **12 / 15** (4) | 1.1 | 8.6K / 12.8K | 10K / 17K |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **10 / 15** (3) | 1.1 | 9.2K / 15.4K | 14K / 20K |
@@ -98,6 +103,7 @@
 | Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20 | **15 / 15** (8) | 3.8 | 3.5K / 15.9K | 6K / 14K |
 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95 | **15 / 15** (6) | 3.5 | 6.2K / 8.5K | 6K / 8K |
 | Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20 | **14 / 15** (5) | 3.4 | 6.8K / 16.8K | 7K / 18K |
+| Hy4-Flash SQ-128 (Strata), t 0.9, top_p 1.0 (карточка) | **13 / 15** (6) | 10.5 | 6.1K / 3.7K | 7K / 6K |
 | Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5 | **10 / 15** (7) | 3.5 | 6.2K / 8.2K | 10K / 16K |
 | Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0 | **10 / 15** (3) | 1.0 | 8.7K / 10.5K | 14K / 18K |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **12 / 15** (2) | 0.9 | 8.6K / 12.4K | 12K / 20K |
@@ -113,6 +119,7 @@
 | Qwen3.8-Flash-Next NVFP4-GPTQ, t 1.0, top_p 0.95, top_k 20 | **14 / 15** (11) | 2.6 | 2.8K / 12.1K | 9K / 26K |
 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95 | **13 / 15** (10) | 3.4 | 3.0K / 9.8K | 6K / 16K |
 | Qwen3.8-Flash-Next IQ3_S, t 1.0, top_p 0.95, top_k 20 | **15 / 15** (9) | 3.0 | 5.7K / 15.5K | 7K / 19K |
+| Hy4-Flash SQ-128 (Strata), t 0.9, top_p 1.0 (карточка) | **11 / 15** (7) | 14.4 | 7.1K / 5.4K | 12K / 16K |
 | Qwen3.6-35B-A3B Q8_0, t 1.0, top_p 0.95, top_k 20, presence 1.5 | **9 / 15** (4) | 5.0 | 6.9K / 10.4K | 13K / 24K |
 | Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp), t 1.0, top_p 0.95, top_k 20, min_p 0 | **9 / 15** (6) | 1.0 | 6.1K / 10.6K | 11K / 20K |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090), t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **7 / 15** (5) | 0.9 | 7.6K / 11.2K | 17K / 30K |
