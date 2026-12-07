@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-07-12-13-37--polyglot-90-qwen4-compact-card/cpp/exercises/practice/robot-name",
+    "testcase": "robot-name",
+    "model": "openai/qwen4-compact",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 146.88691306114197,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16318,
+    "completion_tokens": 7433,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d5456c0c88d6e8a7b119f711e21bf77244e860b2",
+            "b202e318776212f3b176a7502a5433c794459024"
+        ],
+        [
+            "d5456c0c88d6e8a7b119f711e21bf77244e860b2",
+            "4be50b2272e7c92f1b49f0328c0e5292ec2969d4"
+        ],
+        [
+            "d5456c0c88d6e8a7b119f711e21bf77244e860b2",
+            "b9ee24c6d9c661a5e63f57a52ef4b934c65745e8"
+        ],
+        [
+            "d5456c0c88d6e8a7b119f711e21bf77244e860b2",
+            "8423b87850d0b217b9a76d84ce39876cfebdad78"
+        ]
+    ]
+}

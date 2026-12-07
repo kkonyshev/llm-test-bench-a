@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-07-12-13-37--polyglot-90-qwen4-compact-card/python/exercises/practice/zebra-puzzle",
+    "testcase": "zebra-puzzle",
+    "model": "openai/qwen4-compact",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 621.3720149993896,
+    "test_timeouts": 1,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 7570,
+    "completion_tokens": 46973,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d5456c0c88d6e8a7b119f711e21bf77244e860b2",
+            "c0c652de2f4ddc62b865da63bfa4b0d70abe8dde"
+        ],
+        [
+            "d5456c0c88d6e8a7b119f711e21bf77244e860b2",
+            "e2637bccec3837a020552b9b627105f4c27c3663"
+        ]
+    ]
+}

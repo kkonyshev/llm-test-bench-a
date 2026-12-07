@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-07-12-13-37--polyglot-90-qwen4-compact-card/go/exercises/practice/pov",
+    "testcase": "pov",
+    "model": "openai/qwen4-compact",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 1219.551841020584,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16859,
+    "completion_tokens": 59481,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d5456c0c88d6e8a7b119f711e21bf77244e860b2",
+            "170bb8a4a718bdbb8fc1ff0230706ee680fbc16f"
+        ],
+        [
+            "d5456c0c88d6e8a7b119f711e21bf77244e860b2",
+            "4eee00c89b08ba4da26c258d368199838f6cf567"
+        ],
+        [
+            "d5456c0c88d6e8a7b119f711e21bf77244e860b2",
+            "c6c755830f252c861943fe0c38f7e8f9a39d244b"
+        ]
+    ]
+}

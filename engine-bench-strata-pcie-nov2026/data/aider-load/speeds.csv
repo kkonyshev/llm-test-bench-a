@@ -8,6 +8,7 @@ hy4-card,Hy4-Flash SQ-128,Strata shapes,Fedora 5070 Ti Gen5 x16,t 0.9 top_p 1.0,
 qwen4-card,Qwen4-35B-A3B .strata Balanced + PLE Q8,Strata 0.2.26 (q4-lite 0.1.74),Fedora 5070 Ti Gen5 x16,"t 1.0 top_p 0.95 top_k 20, effort high",45,32.6,27.5,34.7,,601,34,582,10,,0,,0
 deepseek-t1.0-p0.95,DeepSeek V4.1 Flash IST-DAS-2.25bpw,Strata 0.2.8 + dsv41 0.1.56,P620 5090 Gen4 x16,t 1.0 top_p 0.95,384,48.3,46.5,50.4,,310,280,747,52,1617,11,2339,10
 qwen4-strata-card,Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP,Strata 0.2.26 (q4-lite 0.1.74),P620 5090 Gen4 x16,"t 1.0 top_p 0.95 top_k 20, effort high",347,243.9,234.8,251.8,,3068,242,3083,91,3051,13,,0
+qwen4-compact-card,Qwen4-35B-A3B .strata Compact + PLE Q8 + MTP,Strata 0.2.26 (q4-lite 0.1.75),P620 RTX PRO 2000 Gen4 x8,"t 1.0 top_p 0.95 top_k 20, effort high",152,78.7,70.9,82.9,51,1361,107,1342,39,1331,4,,1
 qwen4-llama-card,Qwen4-35B-A3B Q4_K_M + MTP,llama.cpp b12986,P620 5090 Gen4 x16,t 1.0 top_p 0.95 top_k 20,309,209.9,200.6,219.0,45,5343,204,7155,78,7851,6,,0
 gigachat-t1.0-p0.95,GigaChat4-37B-A4B Q4_K_M,llama.cpp (Docker),P620 5090 Gen4 x16,t 1.0 top_p 0.95,329,251.6,238.3,267.8,67,5124,224,6198,60,5721,9,,0
 gigachat,GigaChat4-37B-A4B Q4_K_M,llama.cpp (Docker),P620 5090 Gen4 x16,t 0,349,263.9,249.5,278.0,73,5078,235,6183,69,5696,6,,0

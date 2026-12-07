@@ -18,6 +18,7 @@ RUNS = [  # tag, log, model, engine, machine, sampling
     ("qwen4-card", "requests.jsonl", "Qwen4-35B-A3B .strata Balanced + PLE Q8", "Strata 0.2.26 (q4-lite 0.1.74)", "Fedora 5070 Ti Gen5 x16", "t 1.0 top_p 0.95 top_k 20, effort high"),
     ("deepseek-t1.0-p0.95", "requests-p620.jsonl", "DeepSeek V4.1 Flash IST-DAS-2.25bpw", "Strata 0.2.8 + dsv41 0.1.56", "P620 5090 Gen4 x16", "t 1.0 top_p 0.95"),
     ("qwen4-strata-card", "requests-p620.jsonl", "Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP", "Strata 0.2.26 (q4-lite 0.1.74)", "P620 5090 Gen4 x16", "t 1.0 top_p 0.95 top_k 20, effort high"),
+    ("qwen4-compact-card", "requests-p620.jsonl", "Qwen4-35B-A3B .strata Compact + PLE Q8 + MTP", "Strata 0.2.26 (q4-lite 0.1.75)", "P620 RTX PRO 2000 Gen4 x8", "t 1.0 top_p 0.95 top_k 20, effort high"),
     ("qwen4-llama-card", "requests-p620.jsonl", "Qwen4-35B-A3B Q4_K_M + MTP", "llama.cpp b12986", "P620 5090 Gen4 x16", "t 1.0 top_p 0.95 top_k 20"),
     ("gigachat-t1.0-p0.95", "requests-p620.jsonl", "GigaChat4-37B-A4B Q4_K_M", "llama.cpp (Docker)", "P620 5090 Gen4 x16", "t 1.0 top_p 0.95"),
     ("gigachat", "requests-p620.jsonl", "GigaChat4-37B-A4B Q4_K_M", "llama.cpp (Docker)", "P620 5090 Gen4 x16", "t 0"),

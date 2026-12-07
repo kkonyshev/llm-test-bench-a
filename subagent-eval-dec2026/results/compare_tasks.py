@@ -12,7 +12,8 @@ QUANT = {"qwen-gptq": "Qwen3.8-Flash-Next NVFP4-GPTQ", "qwen-iq3": "Qwen3.8-Flas
          "inkling": "Inkling-2-Mini UD-Q4_K_XL", "gigachat": "GigaChat4-37B-A4B Q4_K_M",
          "deepseek": "DeepSeek-V4.1-Flash IST-DAS 2.25bpw", "hy4": "Hy4-Flash SQ-128 (Strata)",
          "qwen4": "Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti)", "qwen4-llama": "Qwen4-35B-A3B Q4_K_M + MTP (llama.cpp)",
-         "qwen4-strata": "Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090)"}
+         "qwen4-strata": "Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP (Strata, RTX 5090)",
+         "qwen4-compact": "Qwen4-35B-A3B .strata Compact + PLE Q8 + MTP (Strata, RTX PRO 2000), остановлен на 31/90"}
 
 
 def label(run):
@@ -26,6 +27,7 @@ def label(run):
             "qwen4": "t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90",
             "qwen4-llama": "t 1.0, top_p 0.95, top_k 20, min_p 0",
             "qwen4-strata": "t 1.0, top_p 0.95, top_k 20 (карточка), effort high",
+            "qwen4-compact": "t 1.0, top_p 0.95, top_k 20 (карточка), effort high",
             "hy4": "t 0.9, top_p 1.0 (карточка)"}
     rest = rest.replace("card", card.get(prof, "card")).replace("t1.0-p0.95", "t 1.0, top_p 0.95")
     rest = rest.replace("-256k", ", лимит ответа 256K (только задачи, упёршиеся в 32K)")

@@ -24,6 +24,7 @@
 
 | Модель, квантование, генерация | C++ | Go | Java | JavaScript | Python | Rust | Всего |
 |---|---|---|---|---|---|---|---|
+| Qwen4-35B-A3B .strata Compact + PLE Q8 + MTP (Strata, RTX PRO 2000), остановлен на 31/90, t 1.0, top_p 0.95, top_k 20 (карточка), effort high | 4/8 | 1/4 | 1/5 | 1/4 | 3/6 | 1/4 | 11 из 31 |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90 | — | 2/3 | 2/3 | 1/2 | — | 1/2 | 6 из 10 |
 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95, лимит ответа 256K (только задачи, упёршиеся в 32K) | 1/1 | — | — | — | — | — | 1 из 1 |
 
@@ -42,6 +43,7 @@
 | Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata) | **5 / 15** (0) | 1.4 | 23.8K / 3.2K | 74K / 12K |
 | GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95 | **1 / 15** (1) | 0.9 | 13.4K / 12.3K | 326K / 250K |
 | GigaChat4-37B-A4B Q4_K_M, t 0 | **0 / 15** (0) | 1.9 | 19.7K / 17.5K | — (не решено) |
+| Qwen4-35B-A3B .strata Compact + PLE Q8 + MTP (Strata, RTX PRO 2000), остановлен на 31/90, t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **4 / 8** (0) | 2.6 | 24.4K / 9.7K | 54K / 48K |
 | DeepSeek-V4.1-Flash IST-DAS 2.25bpw, t 1.0, top_p 0.95, лимит ответа 256K (только задачи, упёршиеся в 32K) | **1 / 1** (1) | 33.4 | 13.9K / 102.2K | 14K / 102K |
 
 ## Go
@@ -59,6 +61,7 @@
 | Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata) | **8 / 15** (4) | 0.8 | 6.5K / 2.7K | 16K / 8K |
 | GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95 | **5 / 15** (1) | 1.0 | 6.2K / 10.9K | 20K / 45K |
 | GigaChat4-37B-A4B Q4_K_M, t 0 | **3 / 15** (2) | 0.9 | 5.5K / 9.2K | 27K / 69K |
+| Qwen4-35B-A3B .strata Compact + PLE Q8 + MTP (Strata, RTX PRO 2000), остановлен на 31/90, t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **1 / 4** (0) | 10.3 | 9.3K / 34.7K | 40K / 125K |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90 | **2 / 3** (1) | 4.0 | 2.6K / 6.6K | 6K / 9K |
 
 ## Java
@@ -76,6 +79,7 @@
 | Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata) | **8 / 15** (2) | 0.9 | 7.7K / 2.9K | 20K / 6K |
 | GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95 | **1 / 15** (0) | 1.2 | 7.9K / 11.8K | 129K / 199K |
 | GigaChat4-37B-A4B Q4_K_M, t 0 | **2 / 15** (0) | 1.0 | 7.1K / 11.9K | 68K / 141K |
+| Qwen4-35B-A3B .strata Compact + PLE Q8 + MTP (Strata, RTX PRO 2000), остановлен на 31/90, t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **1 / 5** (0) | 0.8 | 7.0K / 3.0K | 40K / 42K |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90 | **2 / 3** (0) | 3.2 | 12.4K / 3.6K | 15K / 23K |
 
 ## JavaScript
@@ -93,6 +97,7 @@
 | Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata) | **7 / 15** (2) | 0.8 | 8.3K / 2.7K | 22K / 8K |
 | GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95 | **3 / 15** (1) | 1.0 | 7.7K / 11.6K | 41K / 66K |
 | GigaChat4-37B-A4B Q4_K_M, t 0 | **4 / 15** (0) | 0.7 | 8.2K / 9.7K | 32K / 66K |
+| Qwen4-35B-A3B .strata Compact + PLE Q8 + MTP (Strata, RTX PRO 2000), остановлен на 31/90, t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **1 / 4** (1) | 9.7 | 21.7K / 44.3K | 110K / 120K |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90 | **1 / 2** (1) | 12.1 | 10.3K / 17.8K | 13K / 33K |
 
 ## Python
@@ -110,6 +115,7 @@
 | Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata) | **11 / 15** (2) | 1.0 | 9.4K / 3.5K | 14K / 5K |
 | GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95 | **11 / 15** (1) | 1.5 | 7.8K / 19.2K | 17K / 27K |
 | GigaChat4-37B-A4B Q4_K_M, t 0 | **6 / 15** (1) | 1.3 | 7.9K / 12.3K | 33K / 46K |
+| Qwen4-35B-A3B .strata Compact + PLE Q8 + MTP (Strata, RTX PRO 2000), остановлен на 31/90, t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **3 / 6** (0) | 9.6 | 10.4K / 31.7K | 22K / 62K |
 
 ## Rust
 
@@ -126,5 +132,6 @@
 | Inkling-2-Mini UD-Q4_K_XL, t ≈ 1.0 (умолчание Strata) | **7 / 15** (4) | 1.1 | 7.4K / 4.2K | 16K / 9K |
 | GigaChat4-37B-A4B Q4_K_M, t 1.0, top_p 0.95 | **5 / 15** (2) | 1.1 | 6.8K / 16.6K | 51K / 53K |
 | GigaChat4-37B-A4B Q4_K_M, t 0 | **6 / 15** (3) | 1.2 | 6.3K / 11.0K | 29K / 29K |
+| Qwen4-35B-A3B .strata Compact + PLE Q8 + MTP (Strata, RTX PRO 2000), остановлен на 31/90, t 1.0, top_p 0.95, top_k 20 (карточка), effort high | **1 / 4** (0) | 8.1 | 12.9K / 27.1K | 54K / 122K |
 | Qwen4-35B-A3B .strata Balanced + PLE Q8 (Strata, RTX 5070 Ti), t 1.0, top_p 0.95, top_k 20 (карточка), effort high, остановлен на 10/90 | **1 / 2** (0) | 16.4 | 9.7K / 25.5K | 18K / 38K |
 
