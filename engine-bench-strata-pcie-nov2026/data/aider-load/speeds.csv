@@ -1,0 +1,13 @@
+run,model,engine,machine,sampling,requests,decode_median,decode_p25,decode_p75,draft_accept_pct,prefill_2K,n_2K,prefill_8K,n_8K,prefill_32K,n_32K,prefill_64K+,n_64K+
+qwen-gptq,Qwen3.8-Flash-Next NVFP4-GPTQ,Strata 0.1.66-0.1.69,Fedora 5070 Ti Gen5 x16,t 0,366,76.3,72.9,81.1,81,1598,240,3144,83,3894,7,3791,4
+qwen-gptq-card,Qwen3.8-Flash-Next NVFP4-GPTQ,Strata 0.1.66-0.1.69,Fedora 5070 Ti Gen5 x16,t 1.0 top_p 0.95 top_k 20,387,69.7,67.6,72.5,66,1622,247,3180,82,3698,15,3826,4
+qwen-iq3-card,Qwen3.8-Flash-Next IQ3_S,Strata 0.1.66-0.1.69,Fedora 5070 Ti Gen5 x16,t 1.0 top_p 0.95 top_k 20,412,86.5,82.6,90.6,79,1978,246,3655,103,4136,15,,0
+qwen36-card,Qwen3.6-35B-A3B Q8_0,Strata strata-q36,Fedora 5070 Ti Gen5 x16,card + presence 1.5,369,48.7,47.4,49.5,83,2164,278,2795,83,3016,4,,0
+inkling-card,Inkling-2-Mini UD-Q4_K_XL,Strata shapes,Fedora 5070 Ti Gen5 x16,t ~1.0,336,82.7,81.0,83.8,,2090,211,2263,113,2133,8,,0
+hy4-card,Hy4-Flash SQ-128,Strata shapes,Fedora 5070 Ti Gen5 x16,t 0.9 top_p 1.0,336,9.9,9.4,10.6,,188,221,239,39,286,5,156,3
+qwen4-card,Qwen4-35B-A3B .strata Balanced + PLE Q8,Strata 0.2.26 (q4-lite 0.1.74),Fedora 5070 Ti Gen5 x16,"t 1.0 top_p 0.95 top_k 20, effort high",45,32.6,27.5,34.7,,601,34,582,10,,0,,0
+deepseek-t1.0-p0.95,DeepSeek V4.1 Flash IST-DAS-2.25bpw,Strata 0.2.8 + dsv41 0.1.56,P620 5090 Gen4 x16,t 1.0 top_p 0.95,384,48.3,46.5,50.4,,310,280,747,52,1617,11,2339,10
+qwen4-strata-card,Qwen4-35B-A3B .strata Balanced + PLE Q8 + MTP,Strata 0.2.26 (q4-lite 0.1.74),P620 5090 Gen4 x16,"t 1.0 top_p 0.95 top_k 20, effort high",347,243.9,234.8,251.8,,3068,242,3083,91,3051,13,,0
+qwen4-llama-card,Qwen4-35B-A3B Q4_K_M + MTP,llama.cpp b12986,P620 5090 Gen4 x16,t 1.0 top_p 0.95 top_k 20,309,209.9,200.6,219.0,45,5343,204,7155,78,7851,6,,0
+gigachat-t1.0-p0.95,GigaChat4-37B-A4B Q4_K_M,llama.cpp (Docker),P620 5090 Gen4 x16,t 1.0 top_p 0.95,329,251.6,238.3,267.8,67,5124,224,6198,60,5721,9,,0
+gigachat,GigaChat4-37B-A4B Q4_K_M,llama.cpp (Docker),P620 5090 Gen4 x16,t 0,349,263.9,249.5,278.0,73,5078,235,6183,69,5696,6,,0
