@@ -3,7 +3,7 @@
 # Suites: gsm8k ifeval mgsm_ru mmlu_pro ruler  (default: all, in that order). Greedy, chat template, thinking off (server side).
 L=$1; shift; SUITES=${*:-gsm8k ifeval mgsm_ru mmlu_pro ruler}
 D=/data/apps/quant-eval; OUT=$D/results/lm-eval/$L; mkdir -p $OUT
-MA="model=qwen35-9b-$L,base_url=http://127.0.0.1:8084/v1/chat/completions,num_concurrent=4,max_retries=3,tokenized_requests=False,timeout=1800,tokenizer_backend=huggingface,tokenizer=/models/qwen35-9b-nvfp4"
+MA="model=qwen35-9b-$L,base_url=http://127.0.0.1:${PORT:-8084}/v1/chat/completions,num_concurrent=4,max_retries=3,tokenized_requests=False,timeout=1800,tokenizer_backend=huggingface,tokenizer=/models/qwen35-9b-nvfp4"
 for s in $SUITES; do
   case $s in
     gsm8k)    T=gsm8k;               X="--num_fewshot 5 --fewshot_as_multiturn" ;;

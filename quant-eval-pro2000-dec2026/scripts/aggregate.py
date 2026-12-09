@@ -2,8 +2,8 @@
 """Collect every quant-eval result into results/summary.json and results/summary.md (no chat text, only numbers)."""
 import csv, glob, json, os, re, statistics as st
 os.chdir("/data/apps/quant-eval")
-V = ["q8", "q4", "nvfp4"]
-NAME = {"q8": "Q8_0 (llama.cpp)", "q4": "Q4_K_M (llama.cpp)", "nvfp4": "NVFP4 (vLLM, ModelOpt W4A4)"}
+V = ["bf16", "q8", "q4", "w4a16", "nvfp4"]
+NAME = {"bf16": "BF16 (llama.cpp, RTX 5090)", "q8": "Q8_0 (llama.cpp)", "q4": "Q4_K_M (llama.cpp)", "w4a16": "NVFP4 W4A16 (vLLM, Marlin)", "nvfp4": "NVFP4 W4A4 (vLLM, ModelOpt)"}
 S = {v: {} for v in V}
 
 
@@ -55,26 +55,26 @@ for v in V:
         lat = sorted(r["latency_s"] for r in rs if r["task"] == task)
         s["owui_%s_lat_med" % task] = st.median(lat)
         s["owui_%s_lat_p90" % task] = lat[int(0.9 * len(lat))]
-for r in map(json.loads, open("results/agreement/summary.jsonl")):
+for r in map(json.loads, open("results/agreement/vs-bf16.jsonl")):   # token agreement against the BF16 reference
     if r["label"] in S:
-        S[r["label"]].update({"top1_agreement": r["top1_agreement"], "kl_topk": r["kl_topk"], "ppl_ref_text": r["ppl_of_reference_text"]})
-S["q8"].update({"top1_agreement": 1.0, "kl_topk": 0.0})
+        S[r["label"]].update({"top1_agreement": r["top1_agreement"], "kl_topk": r["kl_topk"]})
+S["bf16"].update({"top1_agreement": 1.0, "kl_topk": 0.0})
 J = [json.loads(l) for l in open("private/owui-judge.jsonl")]
 for v in V:
     for task in ("title", "tags", "queries", "follow_ups", None):
         sc = [j["scores"][v] for j in J if j["scores"] and (task is None or j["task"] == task) and isinstance(j["scores"].get(v), (int, float))]
         S[v]["judge_%s" % (task or "all")] = st.mean(sc)
 # pairwise: how often each variant scored below Q8 on the same item
-for v in ("q4", "nvfp4"):
-    pairs = [(j["scores"]["q8"], j["scores"][v]) for j in J if j["scores"]]
-    S[v]["judge_worse_than_q8"] = sum(b < a for a, b in pairs) / len(pairs)
-    S[v]["judge_better_than_q8"] = sum(b > a for a, b in pairs) / len(pairs)
+for v in ("q8", "q4", "w4a16", "nvfp4"):
+    pairs = [(j["scores"]["bf16"], j["scores"][v]) for j in J if j["scores"] and isinstance(j["scores"].get("bf16"), (int, float)) and isinstance(j["scores"].get(v), (int, float))]
+    S[v]["judge_worse_than_bf16"] = sum(b < a for a, b in pairs) / len(pairs)
+    S[v]["judge_better_than_bf16"] = sum(b > a for a, b in pairs) / len(pairs)
 json.dump(S, open("results/summary.json", "w"), indent=1)
 p = lambda x: "%.1f %%" % (100 * x) if isinstance(x, float) else "—"
 rows = [("Скорость генерации, ток/с", lambda s: "%.1f" % s["decode_tps"]),
         ("Промпт 2K / 8K / 32K, ток/с", lambda s: " / ".join("%.0f" % s["prefill"].get(k, 0) for k in ("2048", "8192", "32768"))),
-        ("Совпадение первого токена с Q8", lambda s: p(s["top1_agreement"])),
-        ("KL-расхождение с Q8 (top-20)", lambda s: "%.3f" % s["kl_topk"]),
+        ("Совпадение первого токена с BF16", lambda s: p(s["top1_agreement"])),
+        ("KL-расхождение с BF16 (top-20)", lambda s: "%.3f" % s["kl_topk"]),
         ("GSM8K (1 319)", lambda s: p(s.get("gsm8k:exact_match"))),
         ("IFEval: запросы строго / инструкции", lambda s: p(s.get("ifeval:prompt_level_strict_acc")) + " / " + p(s.get("ifeval:inst_level_loose_acc"))),
         ("MGSM-ru (250)", lambda s: p(s.get("mgsm_ru"))),
@@ -90,7 +90,8 @@ with open("results/summary.md", "w") as f:
     f.write("| | " + " | ".join(NAME[v] for v in V) + " |\n|---|" + "---|" * len(V) + "\n")
     for name, fn in rows:
         f.write("| %s | %s |\n" % (name, " | ".join(fn(S[v]) for v in V)))
-    for v in ("q4", "nvfp4"):
-        f.write("\nОценка DeepSeek, %s против Q8 на тех же ответах: хуже в %s, лучше в %s случаев.\n" % (
-            NAME[v], p(S[v]["judge_worse_than_q8"]), p(S[v]["judge_better_than_q8"])))
+    f.write("\n")
+    for v in ("q8", "q4", "w4a16", "nvfp4"):
+        f.write("Оценка DeepSeek, %s против BF16 на тех же чатах: хуже в %s, лучше в %s случаев.\n" % (
+            NAME[v], p(S[v]["judge_worse_than_bf16"]), p(S[v]["judge_better_than_bf16"])))
 print(open("results/summary.md").read())

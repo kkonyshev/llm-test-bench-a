@@ -1,2 +1,4 @@
 {"label": "q4", "positions": 8096, "top1_agreement": 0.9657, "kl_topk": 0.01677, "ppl_of_reference_text": 1.3911}
 {"label": "nvfp4", "positions": 8096, "top1_agreement": 0.9265, "kl_topk": 0.06852, "ppl_of_reference_text": 1.4522}
+{"label": "w4a16", "positions": 8096, "top1_agreement": 0.9444, "kl_topk": 0.04236, "ppl_of_reference_text": 1.4182}
+{"label": "bf16", "positions": 8096, "top1_agreement": 0.9941, "kl_topk": 0.00243, "ppl_of_reference_text": 1.3731}

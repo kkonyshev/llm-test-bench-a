@@ -4,11 +4,11 @@
 # Same prompting handler for every variant (Qwen FC handler, Hermes-style <tool_call>), tokenizer from the local model dir.
 L=$1; D=/data/apps/quant-eval; OUT=/work/results/bfcl/$L; mkdir -p $D/results/bfcl/$L
 P=~/bench/subagent-eval-dec2026/proxy/strata_log_proxy.py
-python3 $P --listen 127.0.0.1:8091 --upstream http://127.0.0.1:8084 --key-file /data/apps/bin/api-key \
+python3 $P --listen 127.0.0.1:${PXPORT:-8091} --upstream http://127.0.0.1:${PORT:-8084} --key-file /data/apps/bin/api-key \
   --log $D/results/bfcl/$L/requests.jsonl --timeout 1800 > $D/results/bfcl/$L/proxy.out 2>&1 &
 PX=$!; sleep 2
 docker run --rm --name qe-$L-bfcl --network host -e HF_HOME=/work/hf \
-  -e REMOTE_OPENAI_BASE_URL=http://127.0.0.1:8091/v1 -e REMOTE_OPENAI_API_KEY=none \
+  -e REMOTE_OPENAI_BASE_URL=http://127.0.0.1:${PXPORT:-8091}/v1 -e REMOTE_OPENAI_API_KEY=none \
   -e REMOTE_OPENAI_TOKENIZER_PATH=/models/qwen35-9b-nvfp4 \
   -v $D:/work -v $D/models:/models:ro -w /work/results/bfcl/$L quant-eval-tools:1 sh -c "
     /opt/bfcl/bin/bfcl generate --model Qwen/Qwen3-8B-FC --test-category non_live --skip-server-setup \

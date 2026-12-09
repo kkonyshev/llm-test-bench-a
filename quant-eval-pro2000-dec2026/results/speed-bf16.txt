@@ -1,0 +1,1 @@
+qwen35-9b-bf16: decode mean 91.7 tok/s; prefill 2048=5665.0, 8192=8491.0, 32768=8493.0

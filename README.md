@@ -42,8 +42,8 @@ local-llm-bench/
   Lenovo P620 (RTX 5090, PCIe 4.0 x16, 8-channel DDR4) and on Fedora's RTX 5070 Ti at Gen5 x8 vs Gen5 x16:
   Qwen3.8-Flash-Next (NVFP4 GPTQ, IQ3_S), Qwen3.6-35B-A3B, Inkling-2-Mini, Hy4-Flash and DeepSeek-V4.1-Flash,
   with CPU/GPU temperatures, power, RAM and disk read speed (Russian).
-- [`quant-eval-pro2000-dec2026/`](quant-eval-pro2000-dec2026/): Qwen3.5-9B as Q8_0, Q4_K_M (llama.cpp) and NVFP4
-  (vLLM, ModelOpt W4A4) on an RTX PRO 2000 16 GB: token agreement with Q8, GSM8K, IFEval, MGSM-ru, MMLU-Pro,
+- [`quant-eval-pro2000-dec2026/`](quant-eval-pro2000-dec2026/): Qwen3.5-9B as BF16, Q8_0, Q4_K_M (llama.cpp), NVFP4 W4A16 and W4A4
+  (vLLM) on an RTX PRO 2000 16 GB: token agreement with BF16, GSM8K, IFEval, MGSM-ru, MMLU-Pro,
   RULER 4K-32K, BFCL and Open WebUI background tasks judged by DeepSeek, plus speed (Russian).
 - `HARDWARE.md` also has estimates for the planned Lenovo P620 (Threadripper PRO 3995WX,
   8-channel DDR4).
