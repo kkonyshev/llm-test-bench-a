@@ -1,0 +1,12 @@
+card,slot,model,build,engine,decode_tps,prefill_2k,prefill_8k,prefill_32k,prefill_124k,note
+RTX PRO 2000,P620 Gen4 x8,Qwen3.8-Flash-Next,IQ3_S,Strata 0.2.26 (engine 0.1.73) + DFlash2,83.1,1060,1418,1478,,experts cache 8.3 GB in VRAM + RAM; weights read from Fedora over sshfs
+RTX PRO 2000,P620 Gen4 x8,Qwen3.8-Flash-Next,NVFP4-GPTQ,Strata 0.2.26 (engine 0.1.73),61.6,1008,1466,1517,1513,context 512K
+RTX PRO 2000,P620 Gen4 x8,Qwen4-35B-A3B,Compact .strata + PLE Q8,Strata 0.2.26 (q4-lite 0.1.75),90.2,1457,1468,1455,1375,all in VRAM
+RTX PRO 2000,P620 Gen4 x8,Inkling-2-Mini,SQ-15 .strata,Strata 0.2.26,35.5,1314,1245,974,,all in VRAM; 4 slots x 48K with KV in host RAM
+RTX PRO 2000,P620 Gen4 x8,Inkling-2-Mini,NVFP4 GGUF (WhiskyAKM),llama.cpp b12986,55.9,1174,1245,,,1 slot x 32K (48K does not fit)
+RTX PRO 2000,P620 Gen4 x8,Qwen3.5-9B,Q8_0,llama.cpp b12986,31.0,2253,2517,2358,,
+RTX PRO 2000,P620 Gen4 x8,Qwen3.5-9B,Q4_K_M,llama.cpp b12986,48.6,2138,2405,2238,,
+RTX PRO 2000,P620 Gen4 x8,Qwen3.5-9B,NVFP4 W4A4 (ModelOpt),vLLM 0.34.0,43.7,8882,8542,6772,,FP4 tensor cores
+RTX PRO 2000,P620 Gen4 x8,Qwen3.5-9B,NVFP4 W4A16 (Marlin),vLLM 0.34.0,42.6,3089,3045,2771,,BF16 compute
+RTX 5090,P620 Gen4 x16,Qwen3.5-9B,BF16,llama.cpp b12986,91.7,5665,8491,8493,,reference only (not comparable to PRO 2000)
+RTX 5090,P620 Gen4 x16,Inkling-2-Mini,original NVFP4+MXFP8,vLLM 0.35.0,80.2,1564,5262,9326,,measured while other requests ran on the same model: decode unreliable
