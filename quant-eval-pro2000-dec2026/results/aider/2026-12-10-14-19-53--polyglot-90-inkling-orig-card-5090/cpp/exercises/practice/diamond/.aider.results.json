@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-10-14-19-53--polyglot-90-inkling-orig-card-5090/cpp/exercises/practice/diamond",
+    "testcase": "diamond",
+    "model": "openai/inkling-orig",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 47.0790376663208,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 11727,
+    "completion_tokens": 4473,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "c28a965b499b29a7219ac320051ebc38cb6517fb"
+        ],
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "0fe5d71aac4c75b5154a515adf95b2f30075fe8a"
+        ],
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "511a03c93dbe2ea60b9114ecd822d7ad0fa35ad6"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/go/exercises/practice/paasio",
+    "testcase": "paasio",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 82.04995799064636,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6120,
+    "completion_tokens": 14234,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "654127a7011c43427c3f844f7a4b34b24007b451"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "9e199f501f8caff7a1d50548f79317485ace5153"
+        ]
+    ]
+}

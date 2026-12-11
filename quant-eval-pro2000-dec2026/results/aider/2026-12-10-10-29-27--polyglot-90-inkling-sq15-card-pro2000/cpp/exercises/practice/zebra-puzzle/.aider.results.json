@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-10-10-29-27--polyglot-90-inkling-sq15-card-pro2000/cpp/exercises/practice/zebra-puzzle",
+    "testcase": "zebra-puzzle",
+    "model": "openai/inkling-sq15",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 281.95975732803345,
+    "test_timeouts": 1,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 27231,
+    "completion_tokens": 6050,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "5e045120b50c8a5a56e93814792c16005607dc4c"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "f56348b5ffd63f4069924ac3bfa2c9db7f7efb08"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "aaa222056a1d625a2d11efff37a50390fe47d6cc"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "4fb93ef1a86d66ba8f3e35979cf79aab7684326d"
+        ]
+    ]
+}

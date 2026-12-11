@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-10-14-19-53--polyglot-90-inkling-orig-card-5090/python/exercises/practice/two-bucket",
+    "testcase": "two-bucket",
+    "model": "openai/inkling-orig",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 61.35842847824097,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 8723,
+    "completion_tokens": 8795,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "76b5eb48d2d1dd6e30e34ba76d08a4be482ba5ca"
+        ],
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "63984fa040e1e3646cc60b9ea6bc0c29f30ff2d7"
+        ]
+    ]
+}

@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-10-10-29-27--polyglot-90-inkling-sq15-card-pro2000/cpp/exercises/practice/robot-name",
+    "testcase": "robot-name",
+    "model": "openai/inkling-sq15",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 193.06402802467346,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 23190,
+    "completion_tokens": 4136,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "436c047d4e76a4c7289723917bb0b07d013938e0"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "e3a88650a0871cda7d27162367f3650cb04e68f6"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "419e33a2f3c1fb6fe6005ef58969140cee3c6035"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "cb4db50f52311fb068911af1b9b97361e505bb9a"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "846e2fbc2bc3f183badb0c12cd5e6d0ccca92cd4"
+        ]
+    ]
+}

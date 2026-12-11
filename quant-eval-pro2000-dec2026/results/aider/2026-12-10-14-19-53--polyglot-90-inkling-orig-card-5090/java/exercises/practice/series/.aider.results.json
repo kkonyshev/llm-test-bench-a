@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-10-14-19-53--polyglot-90-inkling-orig-card-5090/java/exercises/practice/series",
+    "testcase": "series",
+    "model": "openai/inkling-orig",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 8.89136791229248,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 5822,
+    "completion_tokens": 1370,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "4f814eeea3e87b1e7c0839488eacc8285992cb3d"
+        ],
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "d22bca245a76a652af1a26acb587be08f2e2349a"
+        ]
+    ]
+}

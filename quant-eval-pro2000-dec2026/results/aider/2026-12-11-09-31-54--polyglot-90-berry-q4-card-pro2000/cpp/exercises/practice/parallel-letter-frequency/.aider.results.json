@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/cpp/exercises/practice/parallel-letter-frequency",
+    "testcase": "parallel-letter-frequency",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 376.9198441505432,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 6,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 37614,
+    "completion_tokens": 68848,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "c0183af97105f1603c355e604df5c7eedd5c7ac9"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "160841ffca5e1b779447ab1f7d89621256d8dc6e"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "eac1c6fa568492ed4265645873a512d49bebd189"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "5620e9a1a13d904be5969f74e002f8b9006c0fe8"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "7ac3681afba54ae9b4ec17e7ae1510253c0e6226"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "24b8c260b124eca33ca29cf4e76eeb562ebe79ed"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "7bd2312dc1d59ff5ffefd45938a882076169d484"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "bed15108a8cdc8da8913008de915182d712cfa48"
+        ]
+    ]
+}

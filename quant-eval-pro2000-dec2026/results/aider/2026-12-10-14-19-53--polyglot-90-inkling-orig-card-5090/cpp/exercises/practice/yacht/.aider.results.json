@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-10-14-19-53--polyglot-90-inkling-orig-card-5090/cpp/exercises/practice/yacht",
+    "testcase": "yacht",
+    "model": "openai/inkling-orig",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 86.0823962688446,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 61389,
+    "completion_tokens": 10615,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "7227ee668a9ea28d78e1ad1cb5f7acbc4a3cd55d"
+        ],
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "aeba6299435faf286e5b8f93c49bd558dbe3b248"
+        ],
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "03c1761e882f4b0add555e6a1dec72631263b669"
+        ],
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "00b374d68a818dd44fe6176c2ca863d9e3aa15df"
+        ]
+    ]
+}

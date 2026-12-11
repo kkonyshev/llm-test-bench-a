@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/cpp/exercises/practice/zebra-puzzle",
+    "testcase": "zebra-puzzle",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 189.98333644866943,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13333,
+    "completion_tokens": 37406,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "c28f640e9f35cd737d3dcd26b9255f40ae7ad0f9"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "2fbb9ae044ed39d3c8483c70b718fcabf6e6543c"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "cd9b8863b5457c9b66b2204a9d7e661054d6ac76"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "e18ab1d5cde80b65bdca4ff69a233433463b423a"
+        ]
+    ]
+}

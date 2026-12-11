@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/go/exercises/practice/bowling",
+    "testcase": "bowling",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 173.5672013759613,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 12048,
+    "completion_tokens": 36995,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "abccfb198f236cccc1d947174bad66effc205121"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "2c194263f3aa66c82a9b7579fec61547ed8331f3"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "5419cc7c3f9c32d14f9384621c7e9c80f1bf1e31"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-10-10-29-27--polyglot-90-inkling-sq15-card-pro2000/rust/exercises/practice/decimal",
+    "testcase": "decimal",
+    "model": "openai/inkling-sq15",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 606.4079065322876,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 24726,
+    "completion_tokens": 11618,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "41d9af0bdcaa2456dfd5b32e1bc212bee36080bb"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "f944e03289fdcb156e1e9ca99a08edb1a5cc4dca"
+        ]
+    ]
+}

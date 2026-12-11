@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/python/exercises/practice/zipper",
+    "testcase": "zipper",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 172.6728744506836,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 10728,
+    "completion_tokens": 10756,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "dd9d93f97a8e11d6a791941ddd8267a75e2ea001"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "276b1843aeea3e6cbb199d34ab3e001375eb2dae"
+        ]
+    ]
+}

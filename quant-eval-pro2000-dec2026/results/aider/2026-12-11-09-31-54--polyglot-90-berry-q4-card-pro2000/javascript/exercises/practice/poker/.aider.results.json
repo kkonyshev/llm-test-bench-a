@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/javascript/exercises/practice/poker",
+    "testcase": "poker",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 137.18007826805115,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 7927,
+    "completion_tokens": 28679,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "1ba69c99f6a6269cb0ce9dae3a8a00c91e36b2a6"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "2da5ad09e7216533581b2bd1bc2f8575143e297e"
+        ]
+    ]
+}

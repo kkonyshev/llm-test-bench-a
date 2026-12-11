@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/cpp/exercises/practice/spiral-matrix",
+    "testcase": "spiral-matrix",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 786.2985889911652,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16867,
+    "completion_tokens": 4598,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "556ee38d516ad80961210a2632f8c29524571f19"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "c8e916c0d480695ce64837005cd9c9ddb0092268"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "13b8f043a804f8834650321018e9c7b7ae4c62fa"
+        ]
+    ]
+}

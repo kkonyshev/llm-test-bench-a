@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/cpp/exercises/practice/perfect-numbers",
+    "testcase": "perfect-numbers",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 207.04641318321228,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 25097,
+    "completion_tokens": 40078,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "e08712a9a8ebdaa821fc87d0190fac996be9f3db"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "9d50565ac8fbee99124c0784bf80cc0e84a021bf"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "39d8e94307670a7d4459873db6ceaa8d2eb31ceb"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "539e712b45738b93eacd298b9d756cefb078865c"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "14a7539cc413718fd791e727a0c7dadc0e94497e"
+        ]
+    ]
+}

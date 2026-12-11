@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-10-10-29-27--polyglot-90-inkling-sq15-card-pro2000/cpp/exercises/practice/circular-buffer",
+    "testcase": "circular-buffer",
+    "model": "openai/inkling-sq15",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 429.77385783195496,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 38428,
+    "completion_tokens": 6952,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "8e7cc25ea4852efb2f11e3a0b9bc0a73fc2a20c4"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "42043b797c1749cdc90a6352ffe9b98d2e7f3944"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "d20be26658edc42f1db4d417c244f17c3845532c"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "9963f361a6bf530cc88e4c3bf76e90543da22930"
+        ]
+    ]
+}

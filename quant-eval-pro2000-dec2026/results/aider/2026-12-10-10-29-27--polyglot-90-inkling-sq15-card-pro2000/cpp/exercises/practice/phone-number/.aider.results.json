@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-10-10-29-27--polyglot-90-inkling-sq15-card-pro2000/cpp/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/inkling-sq15",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 184.6687879562378,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 20527,
+    "completion_tokens": 3402,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "5582be70d8bbd764d713d35e7a2e51bdb8bebad2"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "0d5898f5377233f927729b358d7a1f37dabf4f7f"
+        ],
+        [
+            "91bc4cd8e3cf4a733c1b907d686e7e95a3774f8f",
+            "232759dfa90cfb5d5c79b540459d78327cd1f085"
+        ]
+    ]
+}

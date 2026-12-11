@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/javascript/exercises/practice/house",
+    "testcase": "house",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 532.760089635849,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 14045,
+    "completion_tokens": 24375,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "09c1438da2a3e8ad69ef190e44fbc3deb8f06787"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "7c7c4723cefb95e2e3d74a6d31823a3c118ca1a4"
+        ]
+    ]
+}

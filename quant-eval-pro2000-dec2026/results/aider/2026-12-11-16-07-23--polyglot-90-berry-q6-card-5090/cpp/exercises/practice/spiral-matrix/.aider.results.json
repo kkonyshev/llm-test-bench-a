@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/cpp/exercises/practice/spiral-matrix",
+    "testcase": "spiral-matrix",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 139.70771026611328,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13162,
+    "completion_tokens": 24562,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "1810b027d72ad4c7b4571b197e15cfa2e7b4cc76"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "0a80a02dc1278f521aeb740a8faaf49969bb8ab2"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "72d43e23e83a42093eb72ebde164bf7b9601aef2"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "b5cb146d5d2cf16053980148fd222061a1414fd2"
+        ]
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/rust/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 164.55250930786133,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 23209,
+    "completion_tokens": 31557,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "74dff94f152f2888bcf59325dad6d85bbdba7837"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "04a377bc6d58a31432a059c21de5ebbdc8e9889f"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "fe58d84c413caab9bda68e4413b263807ae4bcef"
+        ]
+    ]
+}

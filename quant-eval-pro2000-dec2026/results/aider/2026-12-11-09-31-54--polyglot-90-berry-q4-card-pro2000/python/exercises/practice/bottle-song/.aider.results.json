@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/python/exercises/practice/bottle-song",
+    "testcase": "bottle-song",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 42.78791046142578,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 7604,
+    "completion_tokens": 7004,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "754a9204b7ab2beea20a84cb1eceaba5baca6413"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "211d07759c3785c8c101a7895e17c919b338246b"
+        ]
+    ]
+}

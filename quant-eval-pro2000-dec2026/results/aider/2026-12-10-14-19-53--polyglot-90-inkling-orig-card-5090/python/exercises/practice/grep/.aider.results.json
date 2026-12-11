@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-10-14-19-53--polyglot-90-inkling-orig-card-5090/python/exercises/practice/grep",
+    "testcase": "grep",
+    "model": "openai/inkling-orig",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 45.182220458984375,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 15886,
+    "completion_tokens": 6466,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "cff9b11ed41c0c826bac6e78a8f9219b3216350e"
+        ],
+        [
+            "e1095001ebf41d2524fe6e5e4d34547830dd4fb0",
+            "f95593fce5a4032aa97ec956824f922fcd1bc3b5"
+        ]
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/cpp/exercises/practice/circular-buffer",
+    "testcase": "circular-buffer",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 326.0477674007416,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 6,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 77771,
+    "completion_tokens": 62197,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "d79bb94519bd37b66ca9e276d8513ef8ef63c92c"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "e14ff16c7b57782f170146de2a353e07738248c2"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "ba37911417b7983c1e3b1b945334d10aa78171af"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "72fd16bab10c88a3472c6d46b49a5aeef0515b0b"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "fe2a4bad66b5c8854a773c7fe0ee2b919260b5e8"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "8ecf12c8f302d7fb43ec12c2954f66fb0519bf0c"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "abb723dd8fcda7f7ca92e825ce2a0a8aae0bd4e9"
+        ]
+    ]
+}

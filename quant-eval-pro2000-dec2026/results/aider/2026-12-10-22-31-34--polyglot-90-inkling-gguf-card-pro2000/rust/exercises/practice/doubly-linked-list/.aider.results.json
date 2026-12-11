@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/rust/exercises/practice/doubly-linked-list",
+    "testcase": "doubly-linked-list",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 1232.6505913734436,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 2,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

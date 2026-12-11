@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/cpp/exercises/practice/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 257.8904056549072,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 32878,
+    "completion_tokens": 44263,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "4d6c3628b74a952c7b3777a950de214d97103893"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "8a532826846ce48a639058c0f2ef309f9afb7350"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "ca4bb7d620d70642468e7e87ef0d258152c8df89"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "077be407080d6ff7053edb343489bc6b50038878"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "75aa41a3f3a708b9d4a723bbe8d7ff27115959c1"
+        ]
+    ]
+}

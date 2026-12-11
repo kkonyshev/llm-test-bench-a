@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/python/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 147.40699529647827,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 12842,
+    "completion_tokens": 28695,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "221fbd938302bf05000bb25019064df1f09e6fe1"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "20858ba49c699e6febb5a7903b70852a22cb22de"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "ba9acb6bc87d4f979042656f5bf9041746c4b0df"
+        ]
+    ]
+}

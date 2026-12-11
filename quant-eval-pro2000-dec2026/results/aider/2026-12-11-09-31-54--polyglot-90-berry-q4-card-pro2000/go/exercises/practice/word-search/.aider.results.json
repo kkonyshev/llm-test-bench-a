@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/go/exercises/practice/word-search",
+    "testcase": "word-search",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 203.6708948612213,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 23506,
+    "completion_tokens": 39207,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "348484b776a4360beace32bcbf0a56f4cef17c89"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "0b1a2f582609d260ab6781a099e57d2d463bead7"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "59bf42b01951f77b32c04e79bc9fdaabef34be6e"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "e50bb2d31b21956671d2850f5fe2e91c0006f447"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "36e4d00a5e8af1da1bb1bbad1cec5d5a1bb39518"
+        ]
+    ]
+}

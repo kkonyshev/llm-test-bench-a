@@ -3,7 +3,7 @@
 # Suites: gsm8k ifeval mgsm_ru mmlu_pro ruler  (default: all, in that order). Greedy, chat template, thinking off (server side).
 L=$1; shift; SUITES=${*:-gsm8k ifeval mgsm_ru mmlu_pro ruler}
 D=/data/apps/quant-eval; OUT=$D/results/lm-eval/$L; mkdir -p $OUT
-MA="model=qwen35-9b-$L,base_url=http://127.0.0.1:${PORT:-8084}/v1/chat/completions,num_concurrent=4,max_retries=3,tokenized_requests=False,timeout=1800,tokenizer_backend=huggingface,tokenizer=/models/qwen35-9b-nvfp4"
+MA="model=${MODEL:-qwen35-9b-$L},base_url=http://127.0.0.1:${PORT:-8084}/v1/chat/completions,num_concurrent=4,max_retries=3,tokenized_requests=False,timeout=1800,tokenizer_backend=huggingface,tokenizer=${TOK:-/models/qwen35-9b-nvfp4}"
 for s in $SUITES; do
   case $s in
     gsm8k)    T=gsm8k;               X="--num_fewshot 5 --fewshot_as_multiturn" ;;
@@ -13,8 +13,11 @@ for s in $SUITES; do
     ruler)    T=niah_single_1,niah_single_2,niah_single_3,niah_multikey_1,niah_multikey_2,niah_multivalue,niah_multiquery,ruler_vt,ruler_cwe,ruler_fwe,ruler_qa_squad,ruler_qa_hotpot
               X="" ;;   # 30 per length via --samples: --limit would take only the first (4K) block
   esac
-  SAMP=""; [ $s = ruler ] && SAMP="$(cat $D/results/ruler_samples.json)"
-  META=""; [ $s = ruler ] && META='{"max_seq_lengths":[4096,16384,32768],"pretrained":"/models/qwen35-9b-nvfp4","tokenizer":"/models/qwen35-9b-nvfp4"}'
+  SAMP=""; [ $s = ruler ] && SAMP="$(cat $D/results/ruler_samples${RULER_LENS:+-2}.json)"
+  META=""; [ $s = ruler ] && META="{\"max_seq_lengths\":${RULER_LENS:-[4096,16384,32768]},\"pretrained\":\"${TOK:-/models/qwen35-9b-nvfp4}\",\"tokenizer\":\"${TOK:-/models/qwen35-9b-nvfp4}\"}"
+  if [ -n "$GEN" ]; then
+    case "$X" in *--gen_kwargs*) X=$(echo "$X" | sed "s|--gen_kwargs |--gen_kwargs $GEN,|") ;; *) X="$X --gen_kwargs $GEN" ;; esac
+  fi
   echo "$(date "+%F %T") start $L $s"
   docker run --rm --name qe-$L-$s --network host -e OPENAI_API_KEY="$(head -1 /data/apps/bin/api-key)" -e HF_HOME=/work/hf \
     -v $D:/work -v $D/models:/models:ro quant-eval-tools:1 \

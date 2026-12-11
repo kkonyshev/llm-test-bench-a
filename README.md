@@ -44,7 +44,7 @@ local-llm-bench/
   with CPU/GPU temperatures, power, RAM and disk read speed (Russian).
 - [`quant-eval-pro2000-dec2026/`](quant-eval-pro2000-dec2026/): Qwen3.5-9B as BF16, Q8_0, Q4_K_M (llama.cpp), NVFP4 W4A16 and W4A4
   (vLLM) on an RTX PRO 2000 16 GB: token agreement with BF16, GSM8K, IFEval, MGSM-ru, MMLU-Pro,
-  RULER 4K-32K, BFCL and Open WebUI background tasks judged by DeepSeek, plus speed (Russian).
+  RULER 4K-32K, BFCL and Open WebUI background tasks judged by DeepSeek, plus speed (Russian); plus Inkling-2-Mini (original NVFP4/MXFP8, Strata SQ-15, NVFP4 GGUF) and BerryLM-OS (Q4_K_M, Q6_K) with PRO 2000 speed in fit and 48K configs.
 - `HARDWARE.md` also has estimates for the planned Lenovo P620 (Threadripper PRO 3995WX,
   8-channel DDR4).
 

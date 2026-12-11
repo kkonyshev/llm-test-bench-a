@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/cpp/exercises/practice/parallel-letter-frequency",
+    "testcase": "parallel-letter-frequency",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 348.7360780239105,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 25254,
+    "completion_tokens": 11486,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "a90c44d9382c6875c8adb1ebfc959cf246719426"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "22820f946fe7c0ceba9b119095f88df7c0071e82"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "c3968f3219edb54e6b27c41af476803604bf107c"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "7bd2312dc1d59ff5ffefd45938a882076169d484"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "3c5a3f31c703013b759a27431e964afcc22732ae"
+        ]
+    ]
+}

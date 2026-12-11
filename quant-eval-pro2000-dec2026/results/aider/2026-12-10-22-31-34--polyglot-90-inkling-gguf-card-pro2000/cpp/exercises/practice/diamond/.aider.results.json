@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/cpp/exercises/practice/diamond",
+    "testcase": "diamond",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 572.4296197891235,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16287,
+    "completion_tokens": 24480,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "052f1d609074df29caf46a80abf77f13708b20d9"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "3e483ad5029a87c4262432ad3be79b5c182470a0"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "21fec734b772fa17324041b8c702dd547ad2d185"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "95bb691c585c44de66436642c240212c1bbc9234"
+        ]
+    ]
+}

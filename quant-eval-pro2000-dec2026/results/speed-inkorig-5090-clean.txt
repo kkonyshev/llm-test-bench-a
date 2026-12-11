@@ -1,0 +1,1 @@
+inkling-orig-5090-clean: decode mean 1729.2 tok/s; prefill 2048=176.0, 8192=1388.0, 32768=5699.0

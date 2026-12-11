@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/cpp/exercises/practice/robot-name",
+    "testcase": "robot-name",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 806.046719789505,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 8317,
+    "completion_tokens": 5950,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "32fd4fd2f371e545dfe276e9bce47c84430d67fc"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "cafde424f34b08b69c6f1eba3c821d5812c88ce7"
+        ]
+    ]
+}

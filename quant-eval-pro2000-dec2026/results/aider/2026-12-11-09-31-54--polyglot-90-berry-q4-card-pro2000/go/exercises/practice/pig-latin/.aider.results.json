@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/go/exercises/practice/pig-latin",
+    "testcase": "pig-latin",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 111.15491008758545,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 10762,
+    "completion_tokens": 23296,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "8cc018fb03cf7fc4cc22a6c2e75f8803401cf9b5"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "ac01511514aa7dd8dade58507d6d7a6785882bc9"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "6a91230766c14745bd7c93afbdac89efc219a569"
+        ]
+    ]
+}

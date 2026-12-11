@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/python/exercises/practice/tree-building",
+    "testcase": "tree-building",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 117.13529133796692,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13215,
+    "completion_tokens": 23801,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "77c0f5884fa3489898b9ce4985ee96a797b92bf6"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "30be052c969ebf09f1bebfa2bb9550ad1df758b8"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "651aaa1f761754de5c9c21f5c4ae3ea7c40badc3"
+        ]
+    ]
+}

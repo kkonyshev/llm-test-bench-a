@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/go/exercises/practice/ledger",
+    "testcase": "ledger",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 513.6943080425262,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 30182,
+    "completion_tokens": 34969,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "a9eb1f41261ec7e5e23af7b6d78ab56e64e2d5a3"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "2bac9385b8d18ce7e8817dfb04953ba776fabc79"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "52fad1734b2ef58e1afecbb5e6388d2e57d19778"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "3c42e5255af7d9b1088e99417c4d0b54ebe055be"
+        ]
+    ]
+}

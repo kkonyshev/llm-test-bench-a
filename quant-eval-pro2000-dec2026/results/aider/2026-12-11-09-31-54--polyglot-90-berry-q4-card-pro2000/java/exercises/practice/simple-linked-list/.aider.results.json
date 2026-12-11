@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/java/exercises/practice/simple-linked-list",
+    "testcase": "simple-linked-list",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 374.9476947784424,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 10936,
+    "completion_tokens": 25112,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "2177e9d34e5674b810155a96490be8dda07effb1"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "af02d640bc87f22f9ada020e202cff40d09598ca"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "ece7030e1db89db487b403155ad3183a5aa9897c"
+        ]
+    ]
+}

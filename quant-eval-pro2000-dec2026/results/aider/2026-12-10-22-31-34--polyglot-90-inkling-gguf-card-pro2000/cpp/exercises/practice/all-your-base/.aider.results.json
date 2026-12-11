@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/cpp/exercises/practice/all-your-base",
+    "testcase": "all-your-base",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 255.45499444007874,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 28565,
+    "completion_tokens": 5889,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "56b97ef8f5761dd157be558810d82a6c3436da19"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "1069c2ebd8b139038cb0bea55ae94f895ffeae54"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "990c9e7fc3a01314d6f4f4ad4c99042a9815ed03"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "cd1c02968358d4ec1b8c3977392464f8d3a22ca3"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "c78d388044613267bb7d60ea206511c7b2085f02"
+        ]
+    ]
+}

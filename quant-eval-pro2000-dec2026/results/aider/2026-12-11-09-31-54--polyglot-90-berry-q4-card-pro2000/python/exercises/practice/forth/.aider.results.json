@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/python/exercises/practice/forth",
+    "testcase": "forth",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 68.07155847549438,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 19354,
+    "completion_tokens": 11669,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "1646779ca0e9944e81f226e386bac8bb53c67d19"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "c2c9c691d337b82008d36673d61cc216424c0132"
+        ]
+    ]
+}

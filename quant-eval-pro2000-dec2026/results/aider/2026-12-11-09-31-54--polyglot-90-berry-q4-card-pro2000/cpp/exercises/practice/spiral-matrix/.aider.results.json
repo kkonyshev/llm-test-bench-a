@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/cpp/exercises/practice/spiral-matrix",
+    "testcase": "spiral-matrix",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 296.44587087631226,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 43058,
+    "completion_tokens": 54236,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "e87b10b8bfbfabcbafb78980ad8fc6e71d991719"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "8158582b7f4ec94aba07d0738ebe71ec34396596"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "ec655bba108ab24907c72f03059579110a5e4c8b"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "0e3570020905e80460bab61473a6864492371879"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "07f9776230a150eb3ff7db9d31a15a8f74f93b4a"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "88597e8b9db53610b70aa49a20feea246bd6bb8f"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "07f9776230a150eb3ff7db9d31a15a8f74f93b4a"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "ecdbe1a09d6da81f2e47416eeac0d2657184001f"
+        ]
+    ]
+}

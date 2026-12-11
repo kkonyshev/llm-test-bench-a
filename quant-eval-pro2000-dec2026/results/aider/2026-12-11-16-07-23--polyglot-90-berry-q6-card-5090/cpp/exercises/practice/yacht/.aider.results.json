@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/cpp/exercises/practice/yacht",
+    "testcase": "yacht",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 220.6804323196411,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 23598,
+    "completion_tokens": 39860,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "71c3cff3a5d2da437d3334f720fd044c0c6fcc19"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "629c998799ead9b7ed3d8870f0927471d1c9f68d"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "b91b9c6a3a9aca54413cd00f24b8c9779c79e0d3"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "1dd461be2b176e177ee830348e391e493370a1ea"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "a93bbe361bc13f06c46f34569b2e84ea2a78a45d"
+        ]
+    ]
+}

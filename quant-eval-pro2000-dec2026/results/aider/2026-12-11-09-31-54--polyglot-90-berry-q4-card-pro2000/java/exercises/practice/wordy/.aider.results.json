@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/java/exercises/practice/wordy",
+    "testcase": "wordy",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 132.83382177352905,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 55705,
+    "completion_tokens": 26078,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "17887653a17803f6439b01d0ab523e53864534c8"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "90edb6d657f12793f540510282ea2cfb0eea4e4f"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "b5e29ec34e6bcec1a1bc36fcb6681c9104629bbe"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "985e191958efeb2aabcf128e7ebc2c405b887c96"
+        ]
+    ]
+}

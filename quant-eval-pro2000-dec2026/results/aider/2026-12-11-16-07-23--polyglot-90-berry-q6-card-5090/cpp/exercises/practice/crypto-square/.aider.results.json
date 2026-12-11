@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/cpp/exercises/practice/crypto-square",
+    "testcase": "crypto-square",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 285.6305272579193,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 49269,
+    "completion_tokens": 45713,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "3d025a7b5c48c47f45e91e9b0fb7742122d8b123"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "ee45a70b13cf6a5a72709f0a27b9b6246d4fb8fc"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "6433bccf1b6125c54a7604bdf8de97192f8307db"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "8917c3103cd11abdfaf8e98bf37e29ed7ddd347b"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "c97642a89dc2cd9e93cc4b65cdbc1a89ede44594"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "8ee4a4709fe2cfb1b813fe4cc860d97d8dd3e0cd"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "ae1dbfbebff41be41a7608d740217f26a0e2a890"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "c23c084d722572ffc9a6e082b0c01524ae48c61e"
+        ]
+    ]
+}

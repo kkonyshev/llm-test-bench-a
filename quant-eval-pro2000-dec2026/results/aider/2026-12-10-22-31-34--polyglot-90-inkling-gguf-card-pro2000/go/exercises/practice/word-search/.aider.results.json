@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/go/exercises/practice/word-search",
+    "testcase": "word-search",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 313.8698799610138,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13707,
+    "completion_tokens": 13116,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "1fb1e0fcd82e558b22e55dd782a6644fdf5e8ae3"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "af514037b67fa8de6ffbcb5a60fb0ece4de7584d"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "2134080dba9da95c68ea0de107efc1ad1cf52afd"
+        ]
+    ]
+}

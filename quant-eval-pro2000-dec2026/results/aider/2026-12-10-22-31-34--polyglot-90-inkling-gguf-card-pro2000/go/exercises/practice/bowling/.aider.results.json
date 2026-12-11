@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/go/exercises/practice/bowling",
+    "testcase": "bowling",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 690.4957542419434,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 8567,
+    "completion_tokens": 32230,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "8a07bd4656a03644279fc0ef07600ff698a7574c"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "c83d3f57157317cecddd9501a2f4537315737371"
+        ]
+    ]
+}

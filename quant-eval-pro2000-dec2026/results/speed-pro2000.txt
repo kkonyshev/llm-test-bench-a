@@ -1,0 +1,47 @@
+inkling-nvfp4-gguf fit ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-nvfp4-gguf fit ctx=40960 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+== inkling-nvfp4-gguf fit ctx=32768 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto | VRAM 15823 MiB
+inkling-nvfp4-gguf fit: decode mean 56.2 tok/s; prefill 2048=1193.0, 8192=1248.0
+inkling-nvfp4-gguf fit long n=8000: prompt 6027 tok 1316 tok/s, decode 256 tok 50.7 tok/s
+inkling-nvfp4-gguf fit long n=31268: prompt 23466 tok 1127 tok/s, decode 256 tok 45.5 tok/s
+inkling-nvfp4-gguf test48K ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto --n-cpu-moe 0: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-nvfp4-gguf test48K ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto --n-cpu-moe 1: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+== inkling-nvfp4-gguf test48K ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto --n-cpu-moe 2 | VRAM 15411 MiB
+inkling-nvfp4-gguf test48K: decode mean 54.3 tok/s; prefill 2048=992.0, 8192=1035.0, 32768=793.0
+inkling-nvfp4-gguf test48K long n=8000: prompt 6027 tok 1075 tok/s, decode 256 tok 49.0 tok/s
+inkling-nvfp4-gguf test48K long n=30000: prompt 22515 tok 961 tok/s, decode 256 tok 43.8 tok/s
+inkling-ud-q4_k_xl fit ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-ud-q4_k_xl fit ctx=40960 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-ud-q4_k_xl fit ctx=32768 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-ud-q4_k_xl fit ctx=24576 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-ud-q4_k_xl fit ctx=16384 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-ud-q4_k_xl fit ctx=8192 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-ud-q4_k_xl test48K ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto --n-cpu-moe 0: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-ud-q4_k_xl test48K ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto --n-cpu-moe 1: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-ud-q4_k_xl test48K ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto --n-cpu-moe 2: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-ud-q4_k_xl test48K ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto --n-cpu-moe 3: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+inkling-ud-q4_k_xl test48K ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto --n-cpu-moe 4: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+== inkling-ud-q4_k_xl test48K ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto --n-cpu-moe 6 | VRAM 15847 MiB
+inkling-ud-q4_k_xl test48K: decode mean 43.7 tok/s; prefill 2048=714.0, 8192=751.0, 32768=619.0
+inkling-ud-q4_k_xl test48K long n=8000: prompt 6027 tok 791 tok/s, decode 256 tok 40.2 tok/s
+inkling-ud-q4_k_xl test48K long n=30000: prompt 22515 tok 721 tok/s, decode 256 tok 37.4 tok/s
+== berrylm-q4_k_m fit ctx=49152 --chat-template-kwargs {"enable_thinking":false} --reasoning-format auto | VRAM 12061 MiB
+berrylm-q4_k_m fit: decode mean 86.9 tok/s; prefill 2048=2016.0, 8192=2252.0, 32768=2108.0
+berrylm-q4_k_m fit long n=8000: prompt 6028 tok 2337 tok/s, decode 256 tok 86.1 tok/s
+berrylm-q4_k_m fit long n=30000: prompt 22528 tok 2248 tok/s, decode 256 tok 77.9 tok/s
+== berrylm-q4_k_m test48K ctx=49152 --chat-template-kwargs {"enable_thinking":false} --reasoning-format auto --n-cpu-moe 0 | VRAM 12061 MiB
+berrylm-q4_k_m test48K: decode mean 86.3 tok/s; prefill 2048=2011.0, 8192=2250.0, 32768=2112.0
+berrylm-q4_k_m test48K long n=8000: prompt 6028 tok 2350 tok/s, decode 256 tok 86.5 tok/s
+berrylm-q4_k_m test48K long n=30000: prompt 22528 tok 2255 tok/s, decode 256 tok 78.0 tok/s
+== berrylm-q6_k fit ctx=49152 --chat-template-kwargs {"enable_thinking":false} --reasoning-format auto | VRAM 15643 MiB
+berrylm-q6_k fit: decode mean 74.6 tok/s; prefill 2048=1848.0, 8192=2052.0, 32768=1929.0
+berrylm-q6_k fit long n=8000: prompt 6028 tok 2136 tok/s, decode 256 tok 74.4 tok/s
+berrylm-q6_k fit long n=30000: prompt 22528 tok 2056 tok/s, decode 256 tok 68.1 tok/s
+== berrylm-q6_k test48K ctx=49152 --chat-template-kwargs {"enable_thinking":false} --reasoning-format auto --n-cpu-moe 0 | VRAM 15643 MiB
+berrylm-q6_k test48K: decode mean 73.4 tok/s; prefill 2048=1832.0, 8192=2039.0, 32768=1925.0
+berrylm-q6_k test48K long n=8000: prompt 6028 tok 2124 tok/s, decode 256 tok 74.2 tok/s
+berrylm-q6_k test48K long n=30000: prompt 22528 tok 2055 tok/s, decode 256 tok 68.0 tok/s
+== inkling-nvfp4-gguf same-offload ctx=49152 --chat-template-file /models/inkling-nothink.jinja --reasoning-format auto --n-cpu-moe 6 | VRAM 13529 MiB
+inkling-nvfp4-gguf same-offload: decode mean 49.8 tok/s; prefill 2048=738.0, 8192=769.0, 32768=631.0
+inkling-nvfp4-gguf same-offload long n=8000: prompt 6027 tok 791 tok/s, decode 256 tok 46.5 tok/s
+inkling-nvfp4-gguf same-offload long n=30000: prompt 22515 tok 734 tok/s, decode 256 tok 42.2 tok/s

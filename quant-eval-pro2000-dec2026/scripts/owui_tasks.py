@@ -22,6 +22,7 @@ CAP = 4000   # characters per message in the rendered history (very long code an
 def chat(url, model, prompt, max_tokens=512, extra=None):
     body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": max_tokens, "temperature": 0}
     body.update(extra or {})
+    body.update(json.loads(os.environ.get("OWUI_EXTRA", "{}")))   # e.g. {"reasoning_effort": "none"}: what Open WebUI sends for tasks
     r = urllib.request.Request(url + "/v1/chat/completions", json.dumps(body).encode(),
                                {"Content-Type": "application/json", "Authorization": "Bearer " + KEY})
     t0 = time.time()

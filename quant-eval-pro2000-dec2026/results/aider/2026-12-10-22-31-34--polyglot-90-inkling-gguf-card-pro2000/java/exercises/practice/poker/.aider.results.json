@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/java/exercises/practice/poker",
+    "testcase": "poker",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 453.7259523868561,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13570,
+    "completion_tokens": 17264,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "7c650b001fd4917303449d67caf486c12ed59b6a"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "3d73b64be413f9ca7120293d9b0b802dcdf757b8"
+        ]
+    ]
+}

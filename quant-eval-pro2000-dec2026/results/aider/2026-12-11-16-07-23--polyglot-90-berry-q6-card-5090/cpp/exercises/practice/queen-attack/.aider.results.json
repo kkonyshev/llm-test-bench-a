@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/cpp/exercises/practice/queen-attack",
+    "testcase": "queen-attack",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 256.748450756073,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 26734,
+    "completion_tokens": 49891,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "6f7dcc51475589a4e1e57f3f9025bd63c0c45185"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "7e4ca3d61f63a82abe62e2bc76d74f00c1610185"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "b98caab3d79052ff281d406ac0014a910b725993"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "da1460bff368ff13de818e6711756034d1ac78f5"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "c42d5b261c479e127637c6840ae6a4b007c0cb95"
+        ]
+    ]
+}

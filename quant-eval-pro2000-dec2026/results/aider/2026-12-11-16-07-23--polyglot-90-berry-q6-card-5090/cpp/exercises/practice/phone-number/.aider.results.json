@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/cpp/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 340.3781397342682,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 7,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 44169,
+    "completion_tokens": 55623,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "babb154219b702127c9399c96d19fc27f8966375"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "3a3778d2eeb334c15451db791fbffb8fb96e0004"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "85289a2689fd11a22efcfed3c80d746b96cb4a06"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "17bf3acc260877ab0544a653090f799b5d0fffe3"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "6a3127e79bf0a602c99c2cfbb95b1791c8bdb58c"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "b51ba97692ec8c25d850841a13c0b7ae9c94e5af"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "db47e9f1701a469a58cf2f941dbae7dabda69e80"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "aa4bde6d86cf85fa06da549c0e07ec31d735883a"
+        ]
+    ]
+}

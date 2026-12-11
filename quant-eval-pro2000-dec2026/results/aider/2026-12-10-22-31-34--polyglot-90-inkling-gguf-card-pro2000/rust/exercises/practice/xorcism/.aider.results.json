@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/rust/exercises/practice/xorcism",
+    "testcase": "xorcism",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 442.3254818916321,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 10003,
+    "completion_tokens": 18216,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "152beb093f70f9ab6b78c4e9209d413565be80e7"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "d82f343ac327e4c4ae6cac8a9b29c82b047b43d4"
+        ]
+    ]
+}

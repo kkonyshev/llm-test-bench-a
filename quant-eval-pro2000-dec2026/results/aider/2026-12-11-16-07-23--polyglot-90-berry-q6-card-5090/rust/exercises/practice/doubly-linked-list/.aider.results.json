@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/rust/exercises/practice/doubly-linked-list",
+    "testcase": "doubly-linked-list",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 235.6553876399994,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 29878,
+    "completion_tokens": 40634,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "c8c36d3683c9433c6616db5383dd70dc6c2b7333"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "03b0fad4479f94d5370afd0764fa55ea00a648c0"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "dbf7ae273bdf7cd411c23dd78e093883530805f0"
+        ]
+    ]
+}

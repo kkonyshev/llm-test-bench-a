@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/go/exercises/practice/pov",
+    "testcase": "pov",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 116.09068703651428,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 7484,
+    "completion_tokens": 22605,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "5009d23e00de68d79f0c2a15a4e0a2d15221651e"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "afb26fa83295cf9230ba8b4dc37131dfbb0fda23"
+        ]
+    ]
+}

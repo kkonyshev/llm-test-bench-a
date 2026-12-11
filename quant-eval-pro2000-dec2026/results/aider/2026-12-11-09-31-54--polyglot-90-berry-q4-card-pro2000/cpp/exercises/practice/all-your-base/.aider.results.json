@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/cpp/exercises/practice/all-your-base",
+    "testcase": "all-your-base",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 192.45282411575317,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 26714,
+    "completion_tokens": 36706,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "94531e41f274023b68e93a847872f8e4ed44efc3"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "dccf9d94e06525c03dc9e6517688d46f74788505"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "d80070534c9ac966b0b8ac3976ee068294a28494"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "ec21caf8c10b74a5555203a8ecebe459aec2d6de"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "c6503b6871921ea13e21f27f8aa9f1170f169365"
+        ]
+    ]
+}

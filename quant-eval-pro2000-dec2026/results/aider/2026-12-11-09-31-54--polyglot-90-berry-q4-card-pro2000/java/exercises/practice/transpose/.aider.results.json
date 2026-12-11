@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/java/exercises/practice/transpose",
+    "testcase": "transpose",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 450.4830090999603,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9552,
+    "completion_tokens": 33567,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "23370847852e6dce169cdd2fdf556054e7ad7d94"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "3dd9ddd4be6d2a37c81ecc869ec46cf6b2b1111c"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "cfc4b106b43e8795d89f52bee02b626df6e239ee"
+        ]
+    ]
+}

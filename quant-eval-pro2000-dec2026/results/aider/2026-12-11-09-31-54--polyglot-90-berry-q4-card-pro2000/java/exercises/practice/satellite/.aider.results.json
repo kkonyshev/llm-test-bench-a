@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/java/exercises/practice/satellite",
+    "testcase": "satellite",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 186.71891713142395,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 5464,
+    "completion_tokens": 13592,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "f7584069087155940c14edc2ca1eaec2f35ed311"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "5708b1f7b4f3c8ac9de10473b8ff43dd562f8bc7"
+        ]
+    ]
+}

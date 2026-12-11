@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-11-09-31-54--polyglot-90-berry-q4-card-pro2000/rust/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/berry-q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 784.6043517589569,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 35837,
+    "completion_tokens": 41641,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "1af5836041cf6a680a54b676ed7a6df914a1b8c9"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "dc563907ae60bbcf827c0171367df4ee02cae256"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "01d26c6c98c354beb0bab5be448a69c4afa8080e"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "2fb51a3e5c9dd66b7a86a714173f228faf31cae6"
+        ],
+        [
+            "7677dcddc220d430d9a670211aae84b3b30efa9c",
+            "7dc70ac0d34c5264824bde8fdfd1ab142d80722a"
+        ]
+    ]
+}

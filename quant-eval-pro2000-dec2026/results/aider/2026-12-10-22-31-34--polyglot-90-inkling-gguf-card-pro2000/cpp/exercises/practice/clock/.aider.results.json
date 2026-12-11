@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-10-22-31-34--polyglot-90-inkling-gguf-card-pro2000/cpp/exercises/practice/clock",
+    "testcase": "clock",
+    "model": "openai/inkling-gguf",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 360.273864030838,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16157,
+    "completion_tokens": 16236,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "12668e2ec8469e330d8b76b061471c00fb717244"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "b3119375d549857c1fbcf8dbf929a85939a1afec"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "486b8ee0b92ddf1917fb4566ae7cfd295f1fab8b"
+        ],
+        [
+            "92badab67a90389fd29eea3306d3492e45bdbce3",
+            "eb35677f7ed93d43ef633d97f5a58dbb87362e91"
+        ]
+    ]
+}

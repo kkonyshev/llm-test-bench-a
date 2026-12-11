@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/go/exercises/practice/word-search",
+    "testcase": "word-search",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 195.19168901443481,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 18211,
+    "completion_tokens": 34859,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "c7d7a0ca38e196b53a3ee180c8e1d321f386c28a"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "0b60cfbc1bade6f2591ac17c022174f58216d9e1"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "f694a6f637405f1cf4bd3d06be65e453283b9af4"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "a2a8b1fd7a73cb046c53b2dcdb3525067ded2d36"
+        ]
+    ]
+}

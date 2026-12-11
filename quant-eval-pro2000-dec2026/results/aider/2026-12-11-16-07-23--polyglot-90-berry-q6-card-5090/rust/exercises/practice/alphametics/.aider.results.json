@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-16-07-23--polyglot-90-berry-q6-card-5090/rust/exercises/practice/alphametics",
+    "testcase": "alphametics",
+    "model": "openai/berry-q6",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 113.74281811714172,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 11334,
+    "completion_tokens": 21867,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "36d248dde97e86b8b53638447582c1dae34bfe34"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "41b86861bc6c45de2f61687000304953a3bb66dc"
+        ],
+        [
+            "d1b13648f6885a06768bd6ed900a7f39e8078851",
+            "812896b00f5d7ecb4f8b5adcc55b32805a95f437"
+        ]
+    ]
+}
