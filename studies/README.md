@@ -1,0 +1,14 @@
+# Исследования (исходные отчёты и данные)
+
+[← главная](../README.md)
+
+Полные отчёты в том виде, как они писались по ходу работы, с сырыми данными и скриптами. Сводные выводы — на страницах
+[моделей](../models/) и [карт](../hardware/).
+
+| Папка | Даты | Что |
+|---|---|---|
+| [`engine-bench-maya/`](engine-bench-maya/) | октябрь — ноябрь | движок Maya: DeepSeek и GLM-5.3-Flash на одной и двух картах, контекст, скорость памяти, PCIe (англ.) |
+| [`engine-bench-strata-nov2026/`](engine-bench-strata-nov2026/) | 2–19 ноября | Strata против Maya на DeepSeek; кванты Qwen3.8-Flash-Next; P620 против Fedora |
+| [`engine-bench-strata-pcie-nov2026/`](engine-bench-strata-pcie-nov2026/) | 25 ноября — декабрь | Strata на P620 (5090) и Fedora (5070 Ti, Gen 5 x8 / x16); скорость под нагрузкой Aider; RTX PRO 2000 |
+| [`subagent-eval-dec2026/`](subagent-eval-dec2026/) | 2–7 декабря | Aider Polyglot-90 для ~12 моделей — выбор суб-агентов для кода |
+| [`quant-eval-pro2000-dec2026/`](quant-eval-pro2000-dec2026/) | 7–12 декабря | форматы квантования Qwen3.5-9B; Inkling-2-Mini и BerryLM-OS; скорость RTX PRO 2000 |

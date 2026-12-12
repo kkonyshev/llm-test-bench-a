@@ -1,7 +1,7 @@
 # Strata vs Maya: DeepSeek V4.1 Flash и кванты Qwen3.8-Flash-Next (2–3 ноября 2026)
 
 Машина: RTX 5090 32 ГБ (GPU 0) + RTX 5070 Ti 16 ГБ (GPU 1), Ryzen 7 9800X3D, 123 ГБ DDR5-6400 (2 канала), Fedora 44,
-драйвер 615.71, CUDA 13.4 ([`../HARDWARE.md`](../HARDWARE.md)). Strata 0.1.55 (`strata-dsv41` 0.1.55 для DeepSeek),
+драйвер 615.71, CUDA 13.4 ([`../HARDWARE.md`](../../archive/2026-10-ollama/HARDWARE.md)). Strata 0.1.55 (`strata-dsv41` 0.1.55 для DeepSeek),
 Maya (`maya-ds4`) v1.1.37.
 
 ## Тесты

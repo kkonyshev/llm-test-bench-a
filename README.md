@@ -1,114 +1,112 @@
-# Local LLM Bench
+# Локальные LLM: качество и скорость на своём железе
 
-A small, self-contained harness for comparing local (Ollama-served) LLMs on
-two axes: **coding ability** (build a small REST API to spec, graded by a
-fixed pytest suite) and **general reasoning** (12 self-authored logic/math
-puzzles, graded by exact-answer matching). Built to let you compare the
-*same* models under the *same* tests across different hardware.
+Тесты локальных моделей на двух домашних машинах: что лучше справляется с кодом, знаниями, математикой, русским языком
+и служебными задачами, и с какой скоростью это работает на конкретных видеокартах.
 
-## What's in here
+- **Машины:** Fedora (Ryzen 7 9800X3D, 123 ГБ DDR5, **RTX 5070 Ti 16 ГБ**) и Lenovo P620 (Threadripper PRO 3995WX,
+  256 ГБ DDR4 8 каналов, **RTX 5090 32 ГБ** + **RTX PRO 2000 Blackwell 16 ГБ**) — [`hardware/`](hardware/).
+- **Движки:** Strata, llama.cpp, vLLM (версии указаны в каждой строке).
+- **Тесты** — что именно проверяется и откуда задачи — [`methods/`](methods/).
+- **Подробно по каждой модели** (все варианты, все тесты, выводы) — [`models/`](models/).
 
-```
-local-llm-bench/
-├── README.md               (this file)
-├── HARDWARE.md             (spec of the machine the baseline was measured on)
-├── MODELS.md               (exact HF repo/file/size for every model tested)
-├── RESULTS.md              (full results, per-model bugs found, methodology notes)
-├── setup.sh                (one-time: installs deps, creates shared venv)
-├── pull_and_build.sh       (download a GGUF from HF + register it in Ollama)
-├── run_detached.sh         (run a benchmark, resilient to session kills)
-├── coding-benchmark/
-│   ├── spec.md             (the exact task given to the model)
-│   ├── test_tasks.py       (23 pytest cases graded against the model's output)
-│   └── run_bench.sh        (calls Ollama, extracts code, runs pytest)
-└── reasoning-benchmark/
-    ├── puzzles.md          (12 puzzles given to the model, answer format spec)
-    ├── grade.py            (extracts + grades each puzzle answer)
-    └── run_bench.sh        (calls Ollama, runs the grader)
-```
+Даты: ноябрь — декабрь 2026. Октябрьские тесты под Ollama (свой тест на код, 12 задач на рассуждение, ~30 моделей) —
+в [архиве](archive/2026-10-ollama/), раздел [ниже](#ранние-тесты-октябрь-2026-ollama).
 
-## Beyond the two benchmarks
+## Качество
 
-- [`prism-runner/`](prism-runner/): a long **agentic** task. Ten local models each get one prompt
-  in Open WebUI with a terminal attached and must build, save and verify a single-file Three.js
-  game. Recorded: wall time, tokens, resources, tool behaviour, and whether the game actually runs.
-- [`engine-bench-maya/`](engine-bench-maya/): Project Maya's built-in benchmark for
-  DeepSeek-V4.1-Flash and GLM-5.3-Flash on one or two GPUs, at several context sizes and RAM
-  speeds, plus the PCIe finding.
-- [`engine-bench-strata-nov2026/`](engine-bench-strata-nov2026/): the same speed and reasoning test on
-  Strata and Maya for DeepSeek-V4.1-Flash (5090, 5070 Ti, both), and Qwen3.8-Flash-Next quants in Strata
-  (NVFP4 GPTQ, NVFP4-NVIDIA, IQ3_S), with Strata's standard benchmark reports.
-- [`engine-bench-strata-pcie-nov2026/`](engine-bench-strata-pcie-nov2026/): the same Strata engines on the
-  Lenovo P620 (RTX 5090, PCIe 4.0 x16, 8-channel DDR4) and on Fedora's RTX 5070 Ti at Gen5 x8 vs Gen5 x16:
-  Qwen3.8-Flash-Next (NVFP4 GPTQ, IQ3_S), Qwen3.6-35B-A3B, Inkling-2-Mini, Hy4-Flash and DeepSeek-V4.1-Flash,
-  with CPU/GPU temperatures, power, RAM and disk read speed (Russian).
-- [`quant-eval-pro2000-dec2026/`](quant-eval-pro2000-dec2026/): Qwen3.5-9B as BF16, Q8_0, Q4_K_M (llama.cpp), NVFP4 W4A16 and W4A4
-  (vLLM) on an RTX PRO 2000 16 GB: token agreement with BF16, GSM8K, IFEval, MGSM-ru, MMLU-Pro,
-  RULER 4K-32K, BFCL and Open WebUI background tasks judged by DeepSeek, plus speed (Russian); plus Inkling-2-Mini (original NVFP4/MXFP8, Strata SQ-15, NVFP4 GGUF) and BerryLM-OS (Q4_K_M, Q6_K) with PRO 2000 speed in fit and 48K configs.
-- `HARDWARE.md` also has estimates for the planned Lenovo P620 (Threadripper PRO 3995WX,
-  8-channel DDR4).
+Одна строка — один вариант модели; остальные варианты — на страницах моделей. «—» — тест для этой модели не запускали
+(список пробелов — [ниже](#чего-не-хватает)). Качество от видеокарты не зависит (те же веса и движок), поэтому карта здесь не указана.
 
-## Quick start (reproducing on new hardware)
+| Модель, вариант | Движок | [Aider-90](methods/aider.md) | [GSM8K](methods/lm-eval.md#gsm8k) | [IFEval](methods/lm-eval.md#ifeval) | [MMLU-Pro](methods/lm-eval.md#mmlu-pro) | [MGSM-ru](methods/lm-eval.md#mgsm-ru) | [RULER 16K](methods/lm-eval.md#ruler): поиск / вопросы | [Open WebUI](methods/openwebui-tasks.md): JSON |
+|---|---|---|---|---|---|---|---|---|
+| [Qwen3.8-Flash-Next](models/qwen3.8-flash-next.md) NVFP4-GPTQ | Strata 0.2.x (0.1.66–0.1.69) | **93,3 %** | — | — | — | — | — | — |
+| [DeepSeek V4.1 Flash](models/deepseek-v4.1-flash.md) IST-DAS 2.25 бит | Strata 0.2.8 (dsv41 0.1.56) | **90,0 %** | — | — | — | — | — | — |
+| [Qwen3.8-Flash-Next](models/qwen3.8-flash-next.md) IQ3_S | Strata 0.2.x | 87,8 % | — | — | — | — | — | — |
+| [Hy4-Flash](models/hy4-flash.md) SQ-128 | Strata 0.2.x | 74,4 % | — | — | — | — | — | — |
+| [Qwen3.6-35B-A3B](models/qwen3.6-35b-a3b.md) Q8_0 | Strata (strata-q36) | 70,0 % | — | — | — | — | — | — |
+| [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) Q4_K_M | llama.cpp b12986 | 66,7 % | — | — | — | — | — | — |
+| [Inkling-2-Mini](models/inkling-2-mini.md) NVFP4 GGUF | llama.cpp b12986 | 64,4 % ¹ | 90,0 % | 65,4 % | 69,6 % | 72,0 % ² | 100 / 73 % | 96,9 % |
+| [Inkling-2-Mini](models/inkling-2-mini.md) оригинал NVFP4+MXFP8 | vLLM 0.35 | 62,2 % | 92,0 % | 71,0 % | 68,1 % | 84,8 % | 100 / 70 % | 99,2 % |
+| [BerryLM-OS](models/berrylm-os.md) Q6_K | llama.cpp (PR #30234) | 45,6 % | **95,1 %** | 82,8 % | **74,6 %** | 84,0 % | 100 / 71 % | 97,7 % |
+| [Qwen3.5-9B](models/qwen3.5-9b.md) Q4_K_M | llama.cpp b12986 | — | 86,5 % | 83,4 % | 71,9 % | **84,8 %** | 100 / 70 % | **100 %** |
+| [Qwen3.5-9B](models/qwen3.5-9b.md) BF16 (эталон) | llama.cpp b12986 | — | 84,7 % | **84,1 %** | 71,8 % | 83,2 % | 100 / 71 % | 100 % |
+| [GigaChat4-37B-A4B](models/gigachat4.md) Q4_K_M | llama.cpp (Docker) | 28,9 % | — | — | — | — | — | — |
 
-```bash
-cd local-llm-bench
-./setup.sh                                     # installs hf CLI + python venv
+Aider-90 — доля решённых задач со 2-й попытки (с размышлениями, генерация по карточке модели); остальные тесты — без
+размышлений, жадная генерация. ¹ контекст 32K (48K не помещается в 16 ГБ). ² занижено способом отключения размышлений в
+llama.cpp, см. [страницу модели](models/inkling-2-mini.md#оговорки).
 
-# Pull + register a model in Ollama (repeat per model — see MODELS.md)
-./pull_and_build.sh unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF \
-    Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf qwen3-coder-30b-a3b
+## Скорость
 
-# Run both benchmarks against it
-./run_detached.sh coding-benchmark qwen3-coder-30b-a3b
-./run_detached.sh reasoning-benchmark qwen3-coder-30b-a3b
-```
+Генерация, ток/с · чтение промпта при 8K / 32K / ~124K токенов, ток/с; по одному запросу («—» в 124K — не мерили или контекст меньше). **Ц** — модель целиком в видеопамяти,
+**П** — часть весов в оперативной памяти (подкачка экспертов или выгрузка слоёв на CPU). † — медиана под реальной
+нагрузкой Aider, а не синтетический замер. Подробно, с промптом 2K и ~124K и генерацией после длинного промпта —
+на страницах [карт](hardware/).
 
-Each run prints a live token count, then a final summary (timing + pass
-count) to the terminal, and writes everything to
-`<benchmark-dir>/runs/<model-tag>/`:
+| Модель, вариант | Движок | [RTX PRO 2000](hardware/rtx-pro-2000.md) 16 ГБ, PCIe 4.0 x8 | [RTX 5070 Ti](hardware/rtx-5070ti.md) 16 ГБ, PCIe 5.0 x16 | [RTX 5090](hardware/rtx-5090.md) 32 ГБ, PCIe 4.0 x16 |
+|---|---|---|---|---|
+| Qwen3.8-Flash-Next IQ3_S | Strata | 83,1 · 1 418 / 1 478 / — П | 87,6 · 4 063 / 4 318 / — П | 210,6 · 5 756 / 7 603 / — П |
+| Qwen3.8-Flash-Next NVFP4-GPTQ | Strata | 61,6 · 1 466 / 1 517 / 1 513 П | 82,3 · 4 231 / 4 281 / 4 008 П | 112,4 · 3 042 / 7 159 / **8 174** П |
+| DeepSeek V4.1 Flash IST-DAS 2.25 бит | Strata 0.2.8 | — | 16,9 · 879 / 1 334 / 1 306 П ³ | 46,9 · 778 / 1 532 / 2 209 П |
+| Hy4-Flash SQ-128 | Strata | — | 12,6 · 397 / 409 / 309 П | 10,6 · 748 / 867 / 919 П |
+| Qwen3.6-35B-A3B Q8_0 | Strata | — | 53,6 · 3 064 / 2 909 / 1 287 П | 202,3 · 1 505 / 1 542 / 1 339 Ц |
+| Qwen4-35B-A3B Compact | Strata 0.2.26 | 90,2 · 1 468 / 1 455 / 1 375 Ц | — | — |
+| Qwen4-35B-A3B Balanced | Strata 0.2.26 | — | 32,6 · ~580 / — П † | 243,9 · 3 083 / 3 051 Ц † |
+| Qwen4-35B-A3B Q4_K_M | llama.cpp b12986 | — | — | 209,9 · 7 155 / 7 851 Ц † |
+| Inkling-2-Mini NVFP4 GGUF | llama.cpp b12986 | 56,2 · 1 248 / — Ц (32K) | — | — |
+| Inkling-2-Mini SQ-15 | Strata 0.2.26 | 35,5 · 1 245 / 974 Ц | — | — |
+| Inkling-2-Mini UD-Q4_K_XL | Strata / llama.cpp | 43,7 · 751 / 619 П (llama.cpp) | 83,9 · 1 820 / — П (Strata) | 195,7 · 6 452 / — Ц (Strata) |
+| Inkling-2-Mini оригинал | vLLM 0.35 | — | — | ~80 ⁴ · 5 262 / 9 326 Ц |
+| BerryLM-OS Q4_K_M | llama.cpp (PR #30234) | **86,9 · 2 252 / 2 108 Ц** | — | — |
+| BerryLM-OS Q6_K | llama.cpp (PR #30234) | 74,6 · 2 052 / 1 929 Ц | — | — |
+| Qwen3.5-9B Q4_K_M | llama.cpp b12986 | 48,6 · 2 405 / 2 238 Ц | — | — |
+| Qwen3.5-9B Q8_0 | llama.cpp b12986 | 31,0 · 2 517 / 2 358 Ц | — | — |
+| Qwen3.5-9B NVFP4 W4A4 | vLLM 0.34 | 43,7 · **8 542 / 6 772** Ц | — | — |
+| Qwen3.5-9B BF16 | llama.cpp b12986 | — | — | 91,7 · 8 491 / 8 493 Ц |
+| GigaChat4-37B-A4B Q4_K_M | llama.cpp (Docker) | — | — | 251,6 · 6 198 / 5 721 Ц † |
 
-| File | Contents |
+³ на Fedora не хватает оперативной памяти: Strata включает облегчённый режим (5 из 6 экспертов), часть читается с диска.
+⁴ замер шёл одновременно с другими запросами к той же модели — генерация неточная.
+
+## Что выбрать
+
+| Роль | Модель и где | Почему |
+|---|---|---|
+| **Главный агент** (Claude Code и т. п.) | [DeepSeek V4.1 Flash](models/deepseek-v4.1-flash.md), P620 + RTX 5090 | 90 % в Aider, думает коротко (~7K токенов на задачу), контекст 1M; ~47 ток/с |
+| **Суб-агенты для кода** | [Qwen3.8-Flash-Next NVFP4-GPTQ](models/qwen3.8-flash-next.md), Fedora + RTX 5070 Ti | 92–93 % в Aider, чаще всех решает с первой попытки, ~82 ток/с, контекст 512K |
+| **Служебная модель Open WebUI** (заголовки, теги, запросы) на RTX PRO 2000 | [Qwen3.5-9B Q4_K_M](models/qwen3.5-9b.md) или [BerryLM-OS Q4_K_M](models/berrylm-os.md) | обе целиком в 16 ГБ; Qwen — 100 % валидный JSON; BerryLM быстрее (87 ток/с) и сильнее в знаниях |
+| **Знания, математика, русский** | [BerryLM-OS Q6_K](models/berrylm-os.md) | GSM8K 95 %, MMLU-Pro 75 %, MGSM-ru 84 %; но слаб в правке кода (46 %) |
+| **Код на 16-гигабайтной карте целиком** | [Inkling-2-Mini NVFP4 GGUF](models/inkling-2-mini.md) | 64 % в Aider, качество оригинала, 56 ток/с на PRO 2000 |
+
+**Про форматы:** Q4_K_M на всех проверенных моделях держит качество BF16/оригинала; NVFP4 (FP4-ядра Blackwell)
+ускоряет только чтение промпта и только когда модель целиком в видеопамяти — и стоит 1–4 п.п. качества
+([Qwen3.5-9B](models/qwen3.5-9b.md)). Сильное пересжатие (Strata SQ-15 у Inkling, Compact у Qwen4) бьёт по коду
+сильнее, чем по простым тестам. Подробнее — в выводах на страницах моделей и карт.
+
+## Чего не хватает
+
+- **lm-eval** (GSM8K, IFEval, MMLU-Pro, MGSM-ru, RULER) для Qwen3.8-Flash-Next, DeepSeek, Hy4, Qwen3.6, Qwen4, GigaChat.
+- **Aider** для Qwen3.5-9B. **BFCL** (вызов функций) — пока только у Qwen3.5-9B.
+- **Скорость на RTX PRO 2000** для DeepSeek (не помещается) и **на 5090** для BerryLM и Inkling NVFP4 GGUF в llama.cpp.
+- В очереди: Ornith-1.5-9B, Nemotron-Nano-9B-v2, Gemma-4-E4B, Inkling-2-Mini SQ-10.
+
+## Как устроен репозиторий
+
+| Папка | Что внутри |
 |---|---|
-| `response.md` | The model's raw output |
-| `main.py` (coding only) | The extracted code that was actually tested |
-| `timing.json` | Load/prompt/eval duration, tokens generated, tokens/sec |
-| `pytest_result.txt` (coding) / `grade_result.txt` (reasoning) | Full test/grading output |
-| `wall_clock.txt` | Total wall-clock time for the run |
-| `ollama_ps_before.txt` / `ollama_ps_after.txt` | Memory footprint while loaded (`ollama ps`) |
+| [`models/`](models/) | страница на каждую модель: варианты, качество, скорость, выводы, оговорки |
+| [`hardware/`](hardware/) | машины и видеокарты: подробные таблицы скорости, выводы по каждой карте, шина / память / процессор |
+| [`methods/`](methods/) | описание тестов и методики замеров, подводные камни |
+| [`studies/`](studies/) | исходные исследования с сырыми данными и скриптами (Aider-90, бенчи движков, квантование на PRO 2000) |
+| [`archive/2026-10-ollama/`](archive/2026-10-ollama/) | октябрьские тесты под Ollama |
 
-## Checking results
+## Ранние тесты (октябрь 2026, Ollama)
 
-```bash
-# Coding: pass/fail count is at the bottom of pytest_result.txt
-tail -5 coding-benchmark/runs/<model-tag>/pytest_result.txt
+Другая методика и движок: свой тест на код (REST API, 23 автотеста), 12 задач на рассуждение, агентная задача с игрой
+на Three.js; ~30 моделей на RTX 5090 + 5070 Ti в Fedora. С результатами выше напрямую не сравниваются.
+Сводка «чемпионов» — [`archive/2026-10-ollama/CHAMPIONS.md`](archive/2026-10-ollama/CHAMPIONS.md), полные результаты —
+[`RESULTS.md`](archive/2026-10-ollama/RESULTS.md), описание тестов — [`methods/ollama-oct2026.md`](methods/ollama-oct2026.md).
 
-# Reasoning: per-question PASS/FAIL + total is in grade_result.txt
-cat reasoning-benchmark/runs/<model-tag>/grade_result.txt
-
-# Speed/timing for either
-cat coding-benchmark/runs/<model-tag>/timing.json
-```
-
-To compare against the baseline, fill in the same tables from `RESULTS.md`
-with your new hardware's numbers — the model list and grading are fixed,
-so scores and tok/s are directly comparable (see `HARDWARE.md` for what to
-expect to differ vs. not).
-
-## Adding a new model to the comparison
-
-1. Find a GGUF quant on Hugging Face sized to your available memory (see
-   the sizing snippet in `MODELS.md`).
-2. `./pull_and_build.sh <repo> <file> <tag>`
-3. `./run_detached.sh coding-benchmark <tag>`
-4. `./run_detached.sh reasoning-benchmark <tag>`
-5. Add a row to your results table.
-
-## Before you trust a "kill" or timeout
-
-If a run dies unexpectedly, check `ollama ps` — if the model is still
-listed as loaded/generating, the underlying inference didn't fail, only the
-watching process did. `run_detached.sh` already runs the actual benchmark
-fully detached from the calling shell for this reason; if it still dies,
-check the model's own log/response first before assuming it's a model
-problem (see the methodology notes at the bottom of `RESULTS.md` for the
-specific issues hit while building this).
+Безошибочно оба теста прошли: Nemotron 3.5 Lightning 30B-A3B (470–500 ток/с), Qwen3-Coder 30B-A3B (~300 ток/с),
+Nemotron 3.5 Bolt 74B-A9B IQ2 (160 ток/с), Nemotron 3.5 Super 120B-A12B, Devstral 2 123B, Qwen3.8-27B и
+Qwen3.8-Flash-Next IQ3_S в Strata.

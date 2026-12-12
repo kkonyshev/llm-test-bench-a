@@ -11,7 +11,7 @@ The benchmark writes `maya-bench.txt`. [`watch_bench.sh`](watch_bench.sh) copied
 to `raw/<time>__<label>.txt`. The GPU set is the `"gpu"` field of the model's JSON config, and the
 `setup:` line in each file shows the set actually used.
 
-Host: Machine 3 ([`../HARDWARE.md`](../HARDWARE.md)), 9800X3D, 4 × 32 GB DDR5,
+Host: Machine 3 ([`../HARDWARE.md`](../../archive/2026-10-ollama/HARDWARE.md)), 9800X3D, 4 × 32 GB DDR5,
 RTX 5090 (GPU 0) and RTX 5070 Ti (GPU 1). Maya v1.1.28 unless noted; v1.1.28 added a fast decode
 path for one GPU (DeepSeek only, Linux + NVIDIA + one GPU).
 
@@ -135,7 +135,7 @@ at 26.5–26.8 GB/s, and the 5070 Ti finishes its share in 1,203 ms.
   25 GB/s. A x16 slot (only one card in the board, or a Lenovo P620) should lift that toward the RAM
   read limit (~51–64 GB/s here). Not measured yet.
 - Estimates for a Lenovo P620 (3995WX, 8-channel DDR4-3200, 256 GB, PCIe 4.0 x16) are in
-  [`../HARDWARE.md`](../HARDWARE.md#machine-4-planned-lenovo-p620).
+  [`../HARDWARE.md`](../../archive/2026-10-ollama/HARDWARE.md#machine-4-planned-lenovo-p620).
 
 ## Gotchas met while benchmarking
 

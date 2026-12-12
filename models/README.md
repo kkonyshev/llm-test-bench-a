@@ -1,0 +1,17 @@
+# Модели
+
+[← главная](../README.md)
+
+| Модель | Тип | Варианты | Главное |
+|---|---|---|---|
+| [Qwen3.8-Flash-Next](qwen3.8-flash-next.md) | MoE ~125B, с подкачкой | NVFP4-GPTQ, IQ3_S (+ скорость NVFP4-NVIDIA, UD-Q4, Q8) | лучший суб-агент для кода: 92–93 % в Aider |
+| [DeepSeek V4.1 Flash](deepseek-v4.1-flash.md) | MoE, эксперты в RAM | IST-DAS 2.25 бит | главный агент: 90 %, только на P620 |
+| [Hy4-Flash](hy4-flash.md) | MoE 220B, эксперты на CPU | SQ-128 | 74 %, ~10 ток/с — не замена DeepSeek |
+| [Qwen3.6-35B-A3B](qwen3.6-35b-a3b.md) | MoE 35B/3B | Q8_0 | 70 % в Aider |
+| [Qwen4-35B-A3B](qwen4-35b-a3b.md) | MoE 35B/3B | Q4_K_M, Balanced, Compact | 63–67 %; Compact сильно хуже |
+| [Inkling-2-Mini](inkling-2-mini.md) | MoE, выпущена в NVFP4 | оригинал, NVFP4 GGUF, SQ-15, UD-Q4_K_XL | 62–64 % в Aider; SQ-15 теряет в коде |
+| [BerryLM-OS](berrylm-os.md) | MoE 18,3B/3,2B, русский | Q6_K, Q4_K_M | лучшая по знаниям и математике, самая быстрая на PRO 2000, слаба в коде |
+| [Qwen3.5-9B](qwen3.5-9b.md) | плотная 9B | BF16, Q8_0, Q4_K_M, NVFP4 W4A16 / W4A4 | исследование форматов: Q4 = BF16, NVFP4 −1…4 п.п. |
+| [GigaChat4-37B-A4B](gigachat4.md) | MoE 37B/4B | Q4_K_M | самая быстрая генерация, 23–29 % в коде |
+
+В очереди: Ornith-1.5-9B (Q8_0, Q4_K_M, NVFP4), Nemotron-Nano-9B-v2, Gemma-4-E4B, Inkling-2-Mini SQ-10.

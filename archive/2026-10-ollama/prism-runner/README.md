@@ -175,7 +175,7 @@ Medians over the active samples (30 s interval); peaks are maxima.
 RAM is the memory clock in MT/s (3600 before EXPO was enabled on 2026-10-25 22:04). The 5070 Ti
 link is from `nvidia-smi`: "Gen5" for runs before that reboot is inferred from `gen.max 5` on
 2026-10-22. Runs 4 and 10 had the 5070 Ti at PCIe 3.0 x8; with Gen5 forced, GLM's benchmark rose
-from ~40 to ~45 tok/s ([`../engine-bench-maya/`](../engine-bench-maya/)).
+from ~40 to ~45 tok/s ([`../engine-bench-maya/`](../../../studies/engine-bench-maya/)).
 
 CPU around 400–450% for a model that is fully on the GPU is llama.cpp threads busy-waiting. CPU
 around 800% means 8 threads doing real work.
@@ -371,4 +371,4 @@ or GLM APIs and about $170–200 on Sonnet 5.5.
 - `tools/headless_check.js`: the reviewer's browser check.
 
 Maya engine numbers, such as card combinations, context size and RAM speed, are in
-[`../engine-bench-maya/`](../engine-bench-maya/).
+[`../engine-bench-maya/`](../../../studies/engine-bench-maya/).
