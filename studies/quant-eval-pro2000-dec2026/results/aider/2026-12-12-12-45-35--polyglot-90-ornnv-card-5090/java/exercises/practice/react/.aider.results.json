@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/java/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 336.56447100639343,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13343,
+    "completion_tokens": 36966,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "b675e0325eedd7e4352351b63872c081f3df6809"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

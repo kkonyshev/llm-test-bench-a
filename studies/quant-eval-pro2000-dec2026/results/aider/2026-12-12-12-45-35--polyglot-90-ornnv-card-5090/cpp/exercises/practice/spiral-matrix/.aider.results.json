@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/cpp/exercises/practice/spiral-matrix",
+    "testcase": "spiral-matrix",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 123.80653858184814,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 29867,
+    "completion_tokens": 23633,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "498a30feccc3a0bdad54028840bc4893b7bcf5dd"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "bd2a4619e4ecbd034e96fcb795a521a113454d8e"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "c9f7e86779b710df0da68e4ed41e88896269c720"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "afa0a38751dc72fcc1a5a637a64507793364db11"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

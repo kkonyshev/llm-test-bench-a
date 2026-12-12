@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-23-48-41--polyglot-90-ornq8-card-5090/cpp/exercises/practice/zebra-puzzle",
+    "testcase": "zebra-puzzle",
+    "model": "openai/ornq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 225.18522787094116,
+    "test_timeouts": 1,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13946,
+    "completion_tokens": 32345,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "d6376ac4864e18a93ea099ed184be474dc4fa034"
+        ],
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "0df6e382aa9cf3c24dfbaed567cd3b4a4c216069"
+        ],
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "2c73c58fe20d336d6c0ba78c36eb94bdf2297c95"
+        ]
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/go/exercises/practice/pig-latin",
+    "testcase": "pig-latin",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 84.70546126365662,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 4,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 4,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 30356,
+    "completion_tokens": 13718,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "be3b3686e83a6d9d9ebe817c8e0469a9a8f09a26"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "b9011555c71f46ca94669b434733f179a05249a1"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "6358421a03033a59bc3a71d26f05dd7396246f05"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "1f69c41bdf092b2df4d5382077ee07abf8f673ad"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "2806ca800d12b4134b834b40b558b55093b9c15b"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "9f2b98f5c041fe66dc2b603b14b109aafd71337a"
+        ]
+    ]
+}

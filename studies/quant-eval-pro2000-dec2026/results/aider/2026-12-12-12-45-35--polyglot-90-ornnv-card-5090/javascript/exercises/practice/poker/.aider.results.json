@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/javascript/exercises/practice/poker",
+    "testcase": "poker",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 113.41367936134338,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 53712,
+    "completion_tokens": 21306,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "67f7555dc5a0a2b2a8b074dbcbca558b03cedd21"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "f29fe43c63784a684a0588d69bda6210c2c9fa6c"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "8ed48b720790ad6f6127f5e0158ee57d9524ef21"
+        ]
+    ]
+}

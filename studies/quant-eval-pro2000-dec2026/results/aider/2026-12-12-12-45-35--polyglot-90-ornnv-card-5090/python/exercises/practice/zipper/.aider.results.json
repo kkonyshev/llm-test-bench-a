@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/python/exercises/practice/zipper",
+    "testcase": "zipper",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 378.2034375667572,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 4,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 4,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 1,
+    "reasoning_effort": null,
+    "prompt_tokens": 82335,
+    "completion_tokens": 58268,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "2c41c9704701109f98143fa8e048edd806ccf1b4"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "6744e2205af6348b275a833ec3300d6082cf3e2b"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "586415a751908513a5a3e4165b55697a708c6157"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "8e0a9787d191bdf5b5f98263151326af1faf3287"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "c545a8da747a1c077ed3706d4efd027705417a31"
+        ]
+    ]
+}

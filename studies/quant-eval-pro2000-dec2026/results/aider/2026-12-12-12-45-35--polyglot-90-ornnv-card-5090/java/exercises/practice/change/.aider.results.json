@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/java/exercises/practice/change",
+    "testcase": "change",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 37.68642616271973,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 18249,
+    "completion_tokens": 5194,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "ff2ac11ca3d7db0d6ac99acd46731be4ff9275f4"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "7404222618d365460a0518b75e8a2e14313d2129"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "60ded1a24195b73e2d37a242f7517d8664f17887"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "b6cd254547e54bda4ac3a020cee2608349d84509"
+        ]
+    ]
+}

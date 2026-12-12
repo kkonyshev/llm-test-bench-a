@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-11-23-48-41--polyglot-90-ornq8-card-5090/cpp/exercises/practice/crypto-square",
+    "testcase": "crypto-square",
+    "model": "openai/ornq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 463.1052074432373,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 12917,
+    "completion_tokens": 32312,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "15479d3a75d021d0e3720b8cacbacaeaf135ad3f"
+        ],
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "211b846c80bd53bc16a8df46a43b88da46993d07"
+        ],
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "607a57e6f334766b0adbff71b195279c00050e02"
+        ],
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

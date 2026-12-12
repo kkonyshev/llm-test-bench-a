@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/go/exercises/practice/pov",
+    "testcase": "pov",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 149.26748991012573,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 17002,
+    "completion_tokens": 30210,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "567947ca03b1bafa6a3b79b400daa8152098c5af"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "f9130db52f126760c6aaf3fdfa9c5705ffd45e18"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "89276ea97c0e1222759882141abf66821e56f320"
+        ]
+    ]
+}

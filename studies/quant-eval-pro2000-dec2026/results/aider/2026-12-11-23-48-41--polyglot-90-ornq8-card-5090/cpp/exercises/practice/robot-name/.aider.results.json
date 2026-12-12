@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-23-48-41--polyglot-90-ornq8-card-5090/cpp/exercises/practice/robot-name",
+    "testcase": "robot-name",
+    "model": "openai/ornq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 379.00644183158875,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13000,
+    "completion_tokens": 12760,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "4537adecb7c0f2b70ac31a6cbd4adebe1d6f227b"
+        ],
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "a5a29147a706c750946271f6d44f959d34f1bb04"
+        ],
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "b845ac509a7f159d1cb27a61703f832ace2359a1"
+        ]
+    ]
+}

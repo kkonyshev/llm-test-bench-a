@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/python/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 365.25527024269104,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 28909,
+    "completion_tokens": 44610,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "fd452c4d433e24e52511071906e27a4a6cf71d68"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "d34f334f63774f4c3f969ab360e536e205a21f6e"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "6e4ab3902dc67ed2f6b0ae2bea5646b0ea5a59a7"
+        ]
+    ]
+}

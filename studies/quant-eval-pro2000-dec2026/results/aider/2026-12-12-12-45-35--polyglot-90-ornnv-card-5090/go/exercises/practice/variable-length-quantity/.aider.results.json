@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/go/exercises/practice/variable-length-quantity",
+    "testcase": "variable-length-quantity",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 196.6123788356781,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 3,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13082,
+    "completion_tokens": 7302,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "981cf7979d8f4fcf314709164a0015b3eaad209f"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "ca33ee107cf75dbd3354abe2dff59aec54cbab73"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "1d53568e25a906979f5b4eed9103d3040a233cb9"
+        ]
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-11-23-48-41--polyglot-90-ornq8-card-5090/python/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/ornq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 520.63481092453,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 11182,
+    "completion_tokens": 41274,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "b486fbe25a90656b3844e263fa98c024df3f2dc7"
+        ],
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "2f6371dfde5566bbd9976a4a72c7688a361733fe"
+        ]
+    ]
+}

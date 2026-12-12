@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-11-23-48-41--polyglot-90-ornq8-card-5090/javascript/exercises/practice/list-ops",
+    "testcase": "list-ops",
+    "model": "openai/ornq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 70.53672456741333,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 8961,
+    "completion_tokens": 9552,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "b98678d7a21801f8bc5c5a3dd80c1f18e49f45a0"
+        ],
+        [
+            "0d7b6f050f354bbffa03ef3330e4ec7405dc8cbf",
+            "30baa9fb77c3d6014fa37edd3f70e84b9a72f0a8"
+        ]
+    ]
+}

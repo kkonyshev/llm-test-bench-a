@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-12-07-58-12--polyglot-90-ornq4-card-5090/cpp/exercises/practice/circular-buffer",
+    "testcase": "circular-buffer",
+    "model": "openai/ornq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 477.6123299598694,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 2,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 19390,
+    "completion_tokens": 20942,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "1bec6aa202b41b6c27d2a7377f38cf8bd10e033c"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "b7f0c2855f26d2103a5a360a6d1d2222cc5b2a14"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

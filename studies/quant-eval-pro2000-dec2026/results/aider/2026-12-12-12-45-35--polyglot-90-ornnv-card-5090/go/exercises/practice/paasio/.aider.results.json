@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/go/exercises/practice/paasio",
+    "testcase": "paasio",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 112.4774100780487,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 19566,
+    "completion_tokens": 21788,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "744155ddab1af5fdcafdbe0f7c66b667160de8e1"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "74285989e839edb9fd9c7195bff3bbaa24733354"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "163e1b3798e6e80b63a613848fbca86caa9ab118"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "5ff7cf3974fcec5e81c6f3db692f4b098fd4dc09"
+        ]
+    ]
+}

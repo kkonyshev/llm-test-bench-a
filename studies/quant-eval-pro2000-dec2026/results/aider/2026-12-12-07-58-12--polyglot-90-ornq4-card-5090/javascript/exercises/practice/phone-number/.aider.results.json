@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-12-07-58-12--polyglot-90-ornq4-card-5090/javascript/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/ornq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 44.443763971328735,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 11192,
+    "completion_tokens": 7651,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "26c6e2c3af7f951976ef69bb18fa022076208f4f"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "479316de81990b1e9b0c77985c2c50fe411b1c5b"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "3cd0948457a8ee2a9f03b8287997f2569de04411"
+        ]
+    ]
+}

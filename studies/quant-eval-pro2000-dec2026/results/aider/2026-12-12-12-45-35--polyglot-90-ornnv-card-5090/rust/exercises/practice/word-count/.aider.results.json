@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/rust/exercises/practice/word-count",
+    "testcase": "word-count",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 75.38236117362976,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6760,
+    "completion_tokens": 16057,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "f0fbd27722b14b51c315a88ad877364aca0f015a"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "4a67917a79364598a25707e00fba844ff4424c4c"
+        ]
+    ]
+}

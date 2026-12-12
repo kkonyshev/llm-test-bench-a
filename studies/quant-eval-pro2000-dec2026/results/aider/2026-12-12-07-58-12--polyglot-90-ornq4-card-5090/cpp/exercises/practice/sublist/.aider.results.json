@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-12-07-58-12--polyglot-90-ornq4-card-5090/cpp/exercises/practice/sublist",
+    "testcase": "sublist",
+    "model": "openai/ornq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 315.74975776672363,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 6,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 45507,
+    "completion_tokens": 32279,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "7acd1efc6699c63bf49f298dd2cba7f64755dc98"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "a215908277da26f8b25d8d0771b8cfa196cb70f4"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "570f21c916d3a4d3663598021824ef5dd3e1aa34"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "f86093021000d9be0d0e2b8e45c2c3fa8ff76cf2"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "75f879e931b116b9b592183754959fe74172d697"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

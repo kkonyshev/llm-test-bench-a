@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/rust/exercises/practice/parallel-letter-frequency",
+    "testcase": "parallel-letter-frequency",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 114.90256834030151,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 54978,
+    "completion_tokens": 22288,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "ed7a844d9eb91cad102d08787867cbe3df8e1151"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "20afe051a74366ef93e63b2dd2afb9db24b03875"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "4010b755e1927395f13bf624faf545590b939e56"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "8ddc55da05f746894d5f031f90cc3bd670945ef4"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "c1d89b94aff0b75b141d6ed9ef6430fffe382d50"
+        ]
+    ]
+}

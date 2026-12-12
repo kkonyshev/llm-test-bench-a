@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/javascript/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 183.4136028289795,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 40175,
+    "completion_tokens": 37837,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "52d6c4ae4fa774fa678ba47dc062357c4b9581db"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "652b244ce3cfdf341941bec5cc5396e680018ed5"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "2f2e111ba93660cb4b979f504f5b28c7f8f98074"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "c29d051944f98b740983a78c701c9d326e3410a6"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "6aa9538e0d302ef805ea1a659185d003d7ca18fe"
+        ]
+    ]
+}

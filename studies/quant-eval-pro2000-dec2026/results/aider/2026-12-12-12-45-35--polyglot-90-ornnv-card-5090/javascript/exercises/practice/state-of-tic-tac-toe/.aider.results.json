@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/javascript/exercises/practice/state-of-tic-tac-toe",
+    "testcase": "state-of-tic-tac-toe",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 172.18345022201538,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 35184,
+    "completion_tokens": 34226,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "02d5a5f3906a5e4bc61ed2355ff0b5ca09bd54e5"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "c557a09e335d5edc96c9992fe193bc0a94743266"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "4c05c32ad8a7388dbe4932f1f0a4d9e33a5f436d"
+        ]
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/rust/exercises/practice/wordy",
+    "testcase": "wordy",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 431.937762260437,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 7,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 6,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 190883,
+    "completion_tokens": 83111,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "1a4217a6afc74dc4c07f17b565ed56f1b756e516"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "c5e0d61f6148ad9f6dc245000936001d9678f88a"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "2e12687f179ef4e083714355ee24bff7f0ba8f22"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "678c6d89e04bde0feaa1a3c14d8afeb6e345b678"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "97db44181301f755ef7a41051834be06bf7984d6"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "83db0307b5dbddeda380f3d3cb3a88f37e63f99c"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "dee7d0dd9aaaecb76b89b7031b537cac772ef778"
+        ]
+    ]
+}

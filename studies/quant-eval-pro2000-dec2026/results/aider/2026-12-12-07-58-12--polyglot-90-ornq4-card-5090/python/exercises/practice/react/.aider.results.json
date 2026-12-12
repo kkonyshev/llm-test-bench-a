@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-12-07-58-12--polyglot-90-ornq4-card-5090/python/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/ornq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 561.3155658245087,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 7,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 7,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 70838,
+    "completion_tokens": 99733,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "ff9e2d4885e676ac662a7402bc08b992ea8dfbd3"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "694ee5e7cc2abea965716fe7afe685f9f0af3cfc"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "728f61c6e43ce04fa93fb19564414737b46dff17"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "1dce178dbe177bf4318c0d569d6904bb76b01a25"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "a9a4e1f6017127f7f6e104700f9c56d452d86485"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "bc61221ff4f5f2095323af4a49068118e8935030"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "41ddd1d57f68ad4f93be5c16268ba9a5f36fa18e"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "bcc4ceec31e955e75bddb9ee12d78864a5b3f1e8"
+        ]
+    ]
+}

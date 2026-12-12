@@ -55,3 +55,38 @@ ornq4-pro2000 long n=8000: prompt 6028 tok 2424 tok/s, decode 256 tok 47.1 tok/s
 ornq4-pro2000 long n=30000: prompt 22528 tok 2331 tok/s, decode 256 tok 43.0 tok/s
 == ornnv (vllm) 1 x 48K | VRAM 13815 MiB
 ornnv-pro2000: decode mean 47.8 tok/s; prefill 2048=3549.0, 8192=3414.0, 32768=2992.0
+gigachat4-q4_k_m 48K ctx=49152 --reasoning-format auto --n-cpu-moe 4: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+gigachat4-q4_k_m 48K ctx=49152 --reasoning-format auto --n-cpu-moe 8: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+== gigachat4-q4_k_m 48K ctx=49152 --reasoning-format auto --n-cpu-moe 12 | VRAM 15863 MiB
+urllib.error.URLError: <urlopen error [Errno 111] Connection refused>
+gigachat4-q4_k_m 48K long n=8000: ERROR <urlopen error [Errno 111] Connection refused>
+gigachat4-q4_k_m 48K long n=30000: ERROR <urlopen error [Errno 111] Connection refused>
+qwen4-35b-a3b-q4_k_m 48K ctx=49152  --n-cpu-moe 4: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+qwen4-35b-a3b-q4_k_m 48K ctx=49152  --n-cpu-moe 8: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+qwen4-35b-a3b-q4_k_m 48K ctx=49152  --n-cpu-moe 12: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+== qwen4-35b-a3b-q4_k_m 48K ctx=49152  --n-cpu-moe 16 | VRAM 14639 MiB
+qwen4-35b-a3b-q4_k_m 48K: decode mean 23.4 tok/s; prefill 2048=612.0, 8192=971.0, 32768=1129.0
+qwen4-35b-a3b-q4_k_m 48K long n=8000: prompt 6038 tok 967 tok/s, decode 256 tok 44.9 tok/s
+qwen4-35b-a3b-q4_k_m 48K long n=30000: prompt 22525 tok 1324 tok/s, decode 256 tok 45.4 tok/s
+qwen3.6-35b-a3b-q8_0 48K ctx=49152  --n-cpu-moe 4: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+qwen3.6-35b-a3b-q8_0 48K ctx=49152  --n-cpu-moe 8: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+qwen3.6-35b-a3b-q8_0 48K ctx=49152  --n-cpu-moe 12: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+qwen3.6-35b-a3b-q8_0 48K ctx=49152  --n-cpu-moe 16: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+qwen3.6-35b-a3b-q8_0 48K ctx=49152  --n-cpu-moe 20: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+qwen3.6-35b-a3b-q8_0 48K ctx=49152  --n-cpu-moe 24: DOES NOT FIT (failed to fit params to free device memory: n_gpu_layers already set by user to 999)
+== qwen3.6-35b-a3b-q8_0 48K ctx=49152  --n-cpu-moe 28 | VRAM 13655 MiB
+qwen3.6-35b-a3b-q8_0 48K: decode mean 47.0 tok/s; prefill 2048=371.0, 8192=388.0, 32768=381.0
+qwen3.6-35b-a3b-q8_0 48K long n=8000: prompt 6026 tok 450 tok/s, decode 256 tok 45.5 tok/s
+qwen3.6-35b-a3b-q8_0 48K long n=30000: prompt 22526 tok 441 tok/s, decode 256 tok 44.5 tok/s
+== gigachat4-q4_k_m 48K ctx=49152 --reasoning-format auto --n-cpu-moe 16 | VRAM 13249 MiB
+gigachat4-q4_k_m 48K: decode mean 57.1 tok/s; prefill 2048=577.0, 8192=643.0, 32768=581.0
+gigachat4-q4_k_m 48K long n=8000: prompt 6023 tok 711 tok/s, decode 256 tok 54.7 tok/s
+gigachat4-q4_k_m 48K long n=30000: prompt 22523 tok 665 tok/s, decode 256 tok 50.9 tok/s
+== nemq8 (llama) 1 x 48K | VRAM 9717 MiB
+nemq8-pro2000: decode mean 29.3 tok/s; prefill 2048=166.0, 8192=1678.0, 32768=1675.0
+nemq8-pro2000 long n=8000: prompt 6025 tok 1705 tok/s, decode 256 tok 29.0 tok/s
+nemq8-pro2000 long n=30000: prompt 22525 tok 1727 tok/s, decode 256 tok 28.2 tok/s
+== nemq8 (llama) 1 x 48K | VRAM 9719 MiB
+nemq8-pro2000: decode mean 29.4 tok/s; prefill 2048=164.0, 8192=1676.0, 32768=1662.0
+nemq8-pro2000 long n=8000: prompt 6026 tok 1680 tok/s, decode 256 tok 28.9 tok/s
+nemq8-pro2000 long n=30000: prompt 22527 tok 1702 tok/s, decode 256 tok 28.1 tok/s

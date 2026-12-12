@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/cpp/exercises/practice/clock",
+    "testcase": "clock",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 247.51225924491882,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 19252,
+    "completion_tokens": 17117,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "ef4b7b01c6539141fd3b5ef07acb67e1db2a533c"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "e05d60c1dbe01ee300820518d64cdc451b7c3f0f"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "42c192822643a9d5d992c99a0702b1e344b3b57c"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "25d7cf9637c244b9d1efcd5f35b69791ee9cd1b3"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "3ba684abe772deabb3409b0037859d5c886dcd85"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

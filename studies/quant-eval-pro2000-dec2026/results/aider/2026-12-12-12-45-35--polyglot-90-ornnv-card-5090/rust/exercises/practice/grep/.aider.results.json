@@ -1,0 +1,55 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/rust/exercises/practice/grep",
+    "testcase": "grep",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 92.35197472572327,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 5,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 5,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 45005,
+    "completion_tokens": 14555,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "91cce330814f271ea41dd9c543e7813ad97334b7"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "c9121a6a0565459cc66f783b944cc9be75f92055"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "93787809412dd7f37ffbaff9a03a95869359ca59"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "31b201aaaef4538de556fa58787406f2ca9ae0c4"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "92e717e62e77aa0103def6e4806e636453acbca9"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "6c3b96f2cac07f1e313c164d18ec12cd1d0f084d"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "174483009025b6703ff0321cd1d96f716f048843"
+        ]
+    ]
+}

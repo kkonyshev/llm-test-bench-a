@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/java/exercises/practice/food-chain",
+    "testcase": "food-chain",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 35.5723979473114,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 10957,
+    "completion_tokens": 6580,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "5bd8a286ed933568fe13b607f72541c1fedc9e73"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "7ffe1426cf2a6e96ab6a0054607f36c86ec345ad"
+        ]
+    ]
+}

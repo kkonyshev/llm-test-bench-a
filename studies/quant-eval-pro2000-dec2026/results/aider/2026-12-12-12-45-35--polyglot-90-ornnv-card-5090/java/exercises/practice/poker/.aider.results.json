@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/java/exercises/practice/poker",
+    "testcase": "poker",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 467.4832806587219,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 5,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 4,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 90993,
+    "completion_tokens": 78814,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "21fb47870fdc321455c8e5364bc00c6b6f7a5f61"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "f00523b27f77348021ebfd4f9c3ade64cf5755e1"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "d0d4d699be23d035ef14229d2eceac2eeb3fa587"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "87ea36b4d5312e0cbfa81b177077db850a5871be"
+        ]
+    ]
+}

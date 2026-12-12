@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-12-07-58-12--polyglot-90-ornq4-card-5090/cpp/exercises/practice/queen-attack",
+    "testcase": "queen-attack",
+    "model": "openai/ornq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 333.299613237381,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 22047,
+    "completion_tokens": 29505,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "25f3cc84b5a174246b268de658e94ac96ea9dc57"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "67fac356518848a1a6657a6a233d556dd957f8ab"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "7558929e063c4844aad7102689b0d0adf92ed93d"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "d2152ce38c170b570b1d549ecfdf08dee1a5ef67"
+        ]
+    ]
+}

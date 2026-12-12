@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/javascript/exercises/practice/grade-school",
+    "testcase": "grade-school",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 27.723370790481567,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6901,
+    "completion_tokens": 6125,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "598d10ef0199e52021839c00f772150d46b01954"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "42c0fdbfbc0d58af6c8143ec23347cf9bda5a4a8"
+        ]
+    ]
+}

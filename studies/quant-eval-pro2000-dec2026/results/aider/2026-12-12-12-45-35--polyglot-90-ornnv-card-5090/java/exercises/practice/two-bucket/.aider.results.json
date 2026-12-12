@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/java/exercises/practice/two-bucket",
+    "testcase": "two-bucket",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 335.6375925540924,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 65852,
+    "completion_tokens": 25331,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "b5850d271f14529a642c8f27ca93b0641594e4d8"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "5fcdd95004beaef85fd268be1dae281b9b1e5814"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "381fe8a9d122bedd6c8c7f87cd15e4ad3cdd70a4"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "540ac6e00efe5436c18476928579764914830f41"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "00fe87197b7466c8f6e0c5ef2ae31db1ac753d69"
+        ]
+    ]
+}

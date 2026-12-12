@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/cpp/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 70.74496674537659,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 18477,
+    "completion_tokens": 14480,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "e441abfba4cf29edf314c24211b1f366fca3dbbb"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "9152e0721a6aba84cf9305e49db3e4a712f4b955"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "30a6c475011a0a0aa6957e9706b2d6732458e4da"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "91c21bfee6034c84601172239186eeaacc2b3fb5"
+        ]
+    ]
+}

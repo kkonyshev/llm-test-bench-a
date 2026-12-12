@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/go/exercises/practice/word-search",
+    "testcase": "word-search",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 124.76417016983032,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 3,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 3,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 31740,
+    "completion_tokens": 20787,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "36d5859f45bf2e4a1472a8e79c81bfc1eca4f726"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "18fd46532914287b371a69aabeef7a0dd5c7c6f1"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "5a83f788974ecc31506cb7f90acb259dbccf3c98"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "1d6957a14ee889162df996598cb4f3d18243f800"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "2f5420994b37857e7279ecabfef3b565dc01e0e9"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/java/exercises/practice/wordy",
+    "testcase": "wordy",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 526.4409511089325,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 68575,
+    "completion_tokens": 46521,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "ea351532bc1387e5d7249622b212df0a337781d6"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "6f5409467d92283a4d4571c162b0abe4ff1f88ca"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "8ad15daccad8ef33293a5d4ecd4a62ff0a8e0a3d"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "8e2a9524f7a1376789f45e5f031875439f68e8ea"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "f0bfdde06328db321a2decf3d9ec3b0dff36d6c7"
+        ]
+    ]
+}

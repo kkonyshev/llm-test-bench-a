@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/javascript/exercises/practice/house",
+    "testcase": "house",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 281.3701367378235,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 4,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 3,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 29858,
+    "completion_tokens": 14709,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "5d3a4090543c1f786b3a50357c51004739c11630"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "dc683ef3e536c17d342fbe38d5e9b99bbbc28695"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "b5638b98c5553ae00d267db7c5743c436c10ae5a"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

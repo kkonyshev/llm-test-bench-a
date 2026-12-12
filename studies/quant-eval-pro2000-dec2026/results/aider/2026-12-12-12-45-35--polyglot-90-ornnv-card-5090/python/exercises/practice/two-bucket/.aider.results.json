@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/python/exercises/practice/two-bucket",
+    "testcase": "two-bucket",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 191.1558084487915,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 7,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 7,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 66516,
+    "completion_tokens": 32503,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "8a0c062e5a0c1db61737baf6cfc0d66e822c2065"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "6bc79c0d6d3284dca61c7d47c64e3659c91be670"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "a50dabdff28219b847aac109b9bfb0dccc24655b"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "2951f9ff904d2037d1009f77c3baff8694599525"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "23b7512a01d9eaa53153c6715ce1a602fb1ef940"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "9c8fdf00e8bc74b04f3481af941e070238448448"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "9dec09b81c6e425f4ae86912aef7526ae0711683"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "d49ab8a24643f785933dd2647832c6c0fd0a8ab4"
+        ]
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/javascript/exercises/practice/rational-numbers",
+    "testcase": "rational-numbers",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 108.7631025314331,
+    "test_timeouts": 1,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 19550,
+    "completion_tokens": 22663,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "1664944810fc67c3bc206856ced4e808674c3afa"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "33633cc5dc76c93401bb736d3e0d55d61c32fe9f"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "0ee049cc73a33e78e350319121441ae029fb3c0b"
+        ]
+    ]
+}

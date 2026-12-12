@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/javascript/exercises/practice/parallel-letter-frequency",
+    "testcase": "parallel-letter-frequency",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 28.155949592590332,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 12478,
+    "completion_tokens": 4194,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "fdf5301d320b97f3c056e51b587e6ccb674bc970"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "a7e29e2de31a72bba11362fe2e9de4b94ccab280"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "9d6c2695a7160109e843c6c04eecfc88c545092a"
+        ]
+    ]
+}

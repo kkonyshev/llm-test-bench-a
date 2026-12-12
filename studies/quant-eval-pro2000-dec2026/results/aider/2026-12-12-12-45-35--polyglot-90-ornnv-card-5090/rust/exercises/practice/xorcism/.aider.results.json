@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/rust/exercises/practice/xorcism",
+    "testcase": "xorcism",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 335.501353263855,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 3,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 81916,
+    "completion_tokens": 33480,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "1db77546c0b4089a3bbf258758a3b71db8afeafd"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "39600dbcb314804e100acb2de0e7d3e8b4f8f099"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "1176e1c2eb0add13bb0995ec38e12a861b28364a"
+        ]
+    ]
+}

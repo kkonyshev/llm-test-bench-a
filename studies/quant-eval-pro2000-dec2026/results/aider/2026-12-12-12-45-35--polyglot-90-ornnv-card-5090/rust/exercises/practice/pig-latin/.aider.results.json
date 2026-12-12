@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/rust/exercises/practice/pig-latin",
+    "testcase": "pig-latin",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 115.85156965255737,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 28711,
+    "completion_tokens": 22861,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "1e27df130b4a0bdfb07ee8f0deda96296b56d4c1"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "40af0c6e8ba0414b78290b1f7419df5e8e8bf4e2"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "5e0e532fb8d88b111b1cc67212e453c52f6a88e9"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "f72afaf4bc4b267313b005e5375b2c83a1fafb79"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "773b43d4f7aa5f23d40707008995ed06b235f489"
+        ]
+    ]
+}

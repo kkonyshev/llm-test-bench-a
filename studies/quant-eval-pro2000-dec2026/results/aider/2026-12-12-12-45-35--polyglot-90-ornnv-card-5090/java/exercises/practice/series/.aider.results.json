@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/java/exercises/practice/series",
+    "testcase": "series",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 94.77702236175537,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 39400,
+    "completion_tokens": 18375,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "c9b952077d1709f8e2072d0a994bcc07a758c475"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "e2e798c461c8808728b9d1ffb33179630d930a33"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "6c2efd7662bc63157093decffa1f8308890aa44e"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "0759531580dc91ec7dfc6471bd6ade20ac3043f0"
+        ]
+    ]
+}

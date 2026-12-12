@@ -1,0 +1,34 @@
+{
+    "testdir": "/benchmarks/2026-12-12-07-58-12--polyglot-90-ornq4-card-5090/go/exercises/practice/pig-latin",
+    "testcase": "pig-latin",
+    "model": "openai/ornq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 30.559357404708862,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6217,
+    "completion_tokens": 4948,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "246e70b73a191d26a19bb3afbf0939196852fc8b"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "e83dc9fb35ae73f8c26c16eeffbfd6a4afe8509d"
+        ]
+    ]
+}

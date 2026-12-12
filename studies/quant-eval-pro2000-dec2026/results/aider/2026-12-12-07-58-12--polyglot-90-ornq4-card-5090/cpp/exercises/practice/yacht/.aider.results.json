@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-12-07-58-12--polyglot-90-ornq4-card-5090/cpp/exercises/practice/yacht",
+    "testcase": "yacht",
+    "model": "openai/ornq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 203.22863817214966,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 33014,
+    "completion_tokens": 6776,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "ec13a44c7b1b9a4514e0e53dacbfca43e4e9dba0"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "393fa191abe77330bdd2a94eb7fd23eecb0ab17a"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "017556d5dae25344c060fa947697b01198e2ecdb"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "dd6245c3400df0bed9625288fd9da52b37eb412c"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

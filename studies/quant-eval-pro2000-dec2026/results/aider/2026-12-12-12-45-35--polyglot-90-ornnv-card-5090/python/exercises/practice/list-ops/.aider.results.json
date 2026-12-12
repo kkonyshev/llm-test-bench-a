@@ -1,0 +1,34 @@
+{
+    "testdir": "/benchmarks/2026-12-12-12-45-35--polyglot-90-ornnv-card-5090/python/exercises/practice/list-ops",
+    "testcase": "list-ops",
+    "model": "openai/ornnv",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 13.517024993896484,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 5880,
+    "completion_tokens": 2334,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "f24051fde30533e668cad5a7d482a03d47b9623d"
+        ],
+        [
+            "d1e4055c30d777d8179a655917f6da77c05f32ec",
+            "b91ab2ae41cb48302481371e9a8590deaf3520a0"
+        ]
+    ]
+}

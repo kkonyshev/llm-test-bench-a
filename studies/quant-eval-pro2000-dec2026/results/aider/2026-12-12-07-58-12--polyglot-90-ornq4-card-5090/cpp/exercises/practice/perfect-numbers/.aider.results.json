@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-12-07-58-12--polyglot-90-ornq4-card-5090/cpp/exercises/practice/perfect-numbers",
+    "testcase": "perfect-numbers",
+    "model": "openai/ornq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 55.400888442993164,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 27585,
+    "completion_tokens": 7749,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "2042b74ab3b85ba6b14911605e80eef0dfea8393"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "d636467144e6af8c7bd43007a9f863a5622721c8"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "a9d26ee302a6452ea603a5f94874c94e31f297e6"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "df4a4336f43f54d4e1710237eec6bfe942ab1def"
+        ],
+        [
+            "35085b05f4fdde94b711c65400c381eec8541037",
+            "4840fed9fd78e5443a95a07f7efec960086fc1c1"
+        ]
+    ]
+}
