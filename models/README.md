@@ -13,5 +13,6 @@
 | [BerryLM-OS](berrylm-os.md) | MoE 18,3B/3,2B, русский | Q6_K, Q4_K_M | лучшая по знаниям и математике, самая быстрая на PRO 2000, слаба в коде |
 | [Qwen3.5-9B](qwen3.5-9b.md) | плотная 9B | BF16, Q8_0, Q4_K_M, NVFP4 W4A16 / W4A4 | исследование форматов: Q4 = BF16, NVFP4 −1…4 п.п. |
 | [GigaChat4-37B-A4B](gigachat4.md) | MoE 37B/4B | Q4_K_M | самая быстрая генерация, 23–29 % в коде |
+| [Ornith-1.5-9B](ornith-1.5-9b.md) | плотная 9B (архитектура Qwen3.5) | Q8_0, Q4_K_M, NVFP4 | тесты идут; слабее Qwen3.5-9B: MMLU-Pro 64 %, Aider 27 % |
 
-В очереди: Ornith-1.5-9B (Q8_0, Q4_K_M, NVFP4), Nemotron-Nano-9B-v2, Gemma-4-E4B, Inkling-2-Mini SQ-10.
+В очереди: Nemotron-Nano-9B-v2, Gemma-4-E4B, Inkling-2-Mini SQ-10.

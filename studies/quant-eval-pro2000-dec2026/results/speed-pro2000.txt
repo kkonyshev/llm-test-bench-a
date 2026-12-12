@@ -45,3 +45,13 @@ berrylm-q6_k test48K long n=30000: prompt 22528 tok 2055 tok/s, decode 256 tok 6
 inkling-nvfp4-gguf same-offload: decode mean 49.8 tok/s; prefill 2048=738.0, 8192=769.0, 32768=631.0
 inkling-nvfp4-gguf same-offload long n=8000: prompt 6027 tok 791 tok/s, decode 256 tok 46.5 tok/s
 inkling-nvfp4-gguf same-offload long n=30000: prompt 22515 tok 734 tok/s, decode 256 tok 42.2 tok/s
+== ornq8 (llama) 1 x 48K | VRAM 9979 MiB
+ornq8-pro2000: decode mean 30.8 tok/s; prefill 2048=2236.0, 8192=2559.0, 32768=2408.0
+ornq8-pro2000 long n=8000: prompt 6028 tok 2631 tok/s, decode 256 tok 30.0 tok/s
+ornq8-pro2000 long n=30000: prompt 22528 tok 2526 tok/s, decode 256 tok 28.3 tok/s
+== ornq4 (llama) 1 x 48K | VRAM 6747 MiB
+ornq4-pro2000: decode mean 48.7 tok/s; prefill 2048=2113.0, 8192=2380.0, 32768=2224.0
+ornq4-pro2000 long n=8000: prompt 6028 tok 2424 tok/s, decode 256 tok 47.1 tok/s
+ornq4-pro2000 long n=30000: prompt 22528 tok 2331 tok/s, decode 256 tok 43.0 tok/s
+== ornnv (vllm) 1 x 48K | VRAM 13815 MiB
+ornnv-pro2000: decode mean 47.8 tok/s; prefill 2048=3549.0, 8192=3414.0, 32768=2992.0
