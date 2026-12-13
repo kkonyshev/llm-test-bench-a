@@ -29,7 +29,7 @@
 | [**Inkling-2-Mini**](inkling-2-mini.md) | оригинал (NVFP4 + MXFP8) — тестировался | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 | | NVFP4 GGUF | [WhiskyAKM/Inkling-2-Mini-NVFP4-GGUF](https://huggingface.co/WhiskyAKM/Inkling-2-Mini-NVFP4-GGUF) |
 | | SQ-15 (Strata) | [strata-engine/Inkling-2-Mini-Strata](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) |
-| | SQ-10 (Strata, в очереди) | [strata-engine/Inkling-2-Mini-Strata](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) |
+| | SQ-10 (Strata) | [strata-engine/Inkling-2-Mini-Strata](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) |
 | | UD-Q4_K_XL | [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) |
 | [**BerryLM-OS**](berrylm-os.md) | оригинал | [rwb-ai/BerryLM-OS](https://huggingface.co/rwb-ai/BerryLM-OS) |
 | | Q6_K | [rwb-ai/BerryLM-OS-GGUF](https://huggingface.co/rwb-ai/BerryLM-OS-GGUF) |
