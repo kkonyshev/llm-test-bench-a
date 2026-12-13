@@ -1,0 +1,55 @@
+{
+    "testdir": "/benchmarks/2026-12-13-13-50-01--polyglot-90-inkling-sq10-card-5090/cpp/exercises/practice/spiral-matrix",
+    "testcase": "spiral-matrix",
+    "model": "openai/inkling-sq10",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 107.50682806968689,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 5,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 37090,
+    "completion_tokens": 9380,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "dbf353c5e7a201ddba60e4fb0de061dd26c16a2f"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "07461c041dfb1d388b215a03267ba23699a91f51"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "7267d5a6c9b572e35b945819599cb1ca8dfc0a60"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "af073dfac977af8af40f74c0ff1e984e67c8232d"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "30339b7391f9a0fd1f0f2de4056d931691a9a3cf"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "7942f1569fe92ec2aac7d642e00a49b1c51b811e"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "3486e27cac4449bbf5564dc297a915c84fe0a329"
+        ]
+    ]
+}

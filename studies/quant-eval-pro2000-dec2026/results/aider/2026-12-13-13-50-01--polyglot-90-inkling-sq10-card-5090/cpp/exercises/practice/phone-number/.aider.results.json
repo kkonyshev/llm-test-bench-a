@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-13-13-50-01--polyglot-90-inkling-sq10-card-5090/cpp/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/inkling-sq10",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 40.984763622283936,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 5,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 46255,
+    "completion_tokens": 3776,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "889b23fd12d7de71ba9a4c1afe31aa5fe12e50d2"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "1a86503a4b17ccfe0e0df7eac129c3964aa199ce"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "1d32d44a8a632e0d5f8a6110bddfbf82b8f79cbd"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "04852e6266bd2804430669ec9f1db6485095ca82"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "1f9bf780f0ec7ff64ff7378175eb1bf498b62a63"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "3ef328c485aa7436fcb4d238c57c2595f423ed98"
+        ]
+    ]
+}

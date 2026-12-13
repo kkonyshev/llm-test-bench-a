@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-13-13-50-01--polyglot-90-inkling-sq10-card-5090/javascript/exercises/practice/list-ops",
+    "testcase": "list-ops",
+    "model": "openai/inkling-sq10",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 26.366753816604614,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9577,
+    "completion_tokens": 2766,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "1992405c18264c63d652769570c6ae1dbe3e6f13"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "84730ccb3a8abf690fb7eaa7790dd2da5a8f23a3"
+        ]
+    ]
+}

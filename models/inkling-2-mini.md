@@ -18,25 +18,28 @@
 | **Оригинал** NVFP4 + MXFP8 | `thinkingmachines/Inkling-2-Mini` | 20,2 ГБ | vLLM 0.35.0, `--reasoning-parser inkling` | RTX 5090 (P620) | 48K |
 | **NVFP4 GGUF** («pure NVFP4») | [`WhiskyAKM/Inkling-2-Mini-NVFP4-GGUF`](https://huggingface.co/WhiskyAKM/Inkling-2-Mini-NVFP4-GGUF) `inkling-2-mini-nvfp4.gguf` | 15,1 ГБ | llama.cpp b12986 | RTX PRO 2000 | **32K** (48K не помещается) |
 | **SQ-15** (формат Strata) | [`strata-engine/Inkling-2-Mini-Strata`](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) `Inkling-2-Mini-SQ-15.strata` | 14,3 ГБ | Strata 0.2.26 | RTX PRO 2000 | 48K |
+| **SQ-10** (формат Strata) | то же, `Inkling-2-Mini-SQ-10.strata` | 10,5 ГБ | Strata 0.2.26 | RTX 5090 (`--gpu 0`) | 48K |
 | UD-Q4_K_XL | [`unsloth/Inkling-2-Mini-GGUF`](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | 17,6 ГБ | Strata 0.2.x (ноябрь) / llama.cpp | RTX 5070 Ti (только Aider, ноябрь) | 32K |
 
 ## Качество
 
 Тесты — [`methods/`](../methods/). lm-eval и задачи Open WebUI — без размышлений; Aider — с размышлениями (по умолчанию модели).
 
-| Тест | Оригинал | NVFP4 GGUF | SQ-15 | UD-Q4_K_XL |
+| Тест | Оригинал | NVFP4 GGUF | SQ-15 | SQ-10 | UD-Q4_K_XL |
 |---|---|---|---|---|
-| [Aider-90](../methods/aider.md): со 2-й / с 1-й попытки | 62,2 % / 23,3 % | **64,4 %** / 25,6 % | 53,3 % / 21,1 % | 51,1 % / 15,6 % |
-| Aider: правки без ошибок формата | 100 % | 99 % | 99 % | — |
-| [GSM8K](../methods/lm-eval.md#gsm8k) (1 319) | **92,0 %** | 90,0 % | **92,0 %** | — |
-| [IFEval](../methods/lm-eval.md#ifeval): запросы строго / инструкции | **71,0 %** / 82,9 % | 65,4 % / 80,9 % | 69,1 % / 81,3 % | — |
-| [MGSM-ru](../methods/lm-eval.md#mgsm-ru) (250) | 84,8 % | 72,0 % ² | **85,2 %** | — |
-| [MMLU-Pro](../methods/lm-eval.md#mmlu-pro) (1 400) | 68,1 % | **69,6 %** | 68,5 % | — |
-| [RULER](../methods/lm-eval.md#ruler) поиск 4K / 16K | 100 / 100 % | 100 / 100 % | 100 / 100 % | — |
-| RULER вопросы по тексту 4K / 16K | 77 / 70 % | 77 / 73 % | 76 / 71 % | — |
-| RULER variable tracking 4K / 16K | **100 / 100 %** | 100 / 100 % | **17 / 3 %** | — |
-| RULER common words 4K / 16K | 100 / 99 % | 100 / 98 % | 40 / 59 % | — |
-| [Open WebUI](../methods/openwebui-tasks.md): валидный JSON | 99,2 % | 96,9 % | 99,6 % | — |
+| [Aider-90](../methods/aider.md): со 2-й / с 1-й попытки | 62,2 % / 23,3 % | **64,4 %** / 25,6 % | 53,3 % / 21,1 % | 35,6 % / 13,3 % | 51,1 % / 15,6 % |
+| Aider: правки без ошибок формата | 100 % | 99 % | 99 % | 93 % | — |
+| [GSM8K](../methods/lm-eval.md#gsm8k) (1 319) | **92,0 %** | 90,0 % | **92,0 %** | 84,5 % | — |
+| [IFEval](../methods/lm-eval.md#ifeval): запросы строго / инструкции | **71,0 %** / 82,9 % | 65,4 % / 80,9 % | 69,1 % / 81,3 % | 64,5 % / 79,3 % | — |
+| [MGSM-ru](../methods/lm-eval.md#mgsm-ru) (250) | 84,8 % | 72,0 % ² | **85,2 %** | 84,0 % | — |
+| [MMLU-Pro](../methods/lm-eval.md#mmlu-pro) (1 400) | 68,1 % | **69,6 %** | 68,5 % | 62,4 % | — |
+| [RULER](../methods/lm-eval.md#ruler) поиск 4K / 16K | 100 / 100 % | 100 / 100 % | 100 / 100 % | 100 / 100 % | — |
+| RULER вопросы по тексту 4K / 16K | 77 / 70 % | 77 / 73 % | 76 / 71 % | 77 / 70 % | — |
+| RULER variable tracking 4K / 16K | **100 / 100 %** | 100 / 100 % | **17 / 3 %** | **0 / 0 %** ⁴ | — |
+| RULER common words 4K / 16K | 100 / 99 % | 100 / 98 % | 40 / 59 % | 90 / 98 % ⁴ | — |
+| [Open WebUI](../methods/openwebui-tasks.md): валидный JSON | 99,2 % | 96,9 % | 99,6 % | 99,6 % | — |
+
+⁴ Strata, как и vLLM без прокси, закрывает заготовку ответа RULER — variable tracking у Strata-сборок занижен движком; сравнивать SQ-10 и SQ-15 можно между собой, но не с оригиналом и GGUF.
 
 ## Скорость
 
@@ -49,6 +52,7 @@
 | NVFP4 GGUF | RTX PRO 2000 | llama.cpp b12986 | 48K, 6 слоёв на CPU | 13,5 ГБ | 49,8 · 46,5 · 42,2 | 738 / 769 / 631 |
 | UD-Q4_K_XL | RTX PRO 2000 | llama.cpp b12986 | 48K, 6 слоёв на CPU (меньше не влезает) | 15,8 ГБ | 43,7 · 40,2 · 37,4 | 714 / 751 / 619 |
 | SQ-15 | RTX PRO 2000 | Strata 0.2.26 | целиком, 4 × 48K, кэш контекста частично в RAM | 14,4 ГБ | 35,5 | 1 314 / 1 245 / 974 |
+| SQ-10 | RTX PRO 2000 | Strata 0.2.26 | целиком, 1 × 48K | 12,7 ГБ | 40,4 · 38,7 · 36,0 | 1 470 / 1 374 / 1 052 |
 | UD-Q4_K_XL | RTX 5070 Ti, Gen 5 x16 | Strata 0.2.x (ноябрь) | подкачка экспертов | ~15 ГБ | 83,9 | 1 722 / 1 820 / — |
 | UD-Q4_K_XL | RTX 5070 Ti, «Gen 5 x8» | Strata 0.2.x (ноябрь) | подкачка экспертов | ~15 ГБ | 70,4 | 1 123 / 1 208 / — |
 | UD-Q4_K_XL | RTX 5090 | Strata 0.2.x (ноябрь) | целиком | 23,7 ГБ | 195,7 | 4 151 / 6 452 / — |
@@ -71,7 +75,10 @@
    UD-Q4_K_XL читают промпт одинаково (738 против 714 ток/с). Ядра `mma … kind::mxf4nvf4` в llama.cpp есть, но у MoE
    с небольшими порциями токенов на эксперта упор не в умножения. Выигрыш NVFP4 — меньший файл: +14 % генерации и
    то, что он вообще влезает в 16 ГБ.
-4. **По сравнению с другими моделями** Inkling — середина: в коде ниже Qwen3.8-Flash-Next и DeepSeek (88–93 %), выше
+4. **SQ-10 (10,5 ГБ) теряет уже везде**: Aider 36 % (−17 п.п. к SQ-15, −27 к оригиналу), GSM8K −7,5 п.п., MMLU-Pro −6 п.п.
+   При этом на PRO 2000 он медленнее NVFP4 GGUF (40 против 54–56 ток/с). Брать его смысла нет; если не помещается NVFP4 GGUF —
+   лучше другая модель (Gemma-4-E4B, Qwen3.5-9B, BerryLM).
+5. **По сравнению с другими моделями** Inkling — середина: в коде ниже Qwen3.8-Flash-Next и DeepSeek (88–93 %), выше
    Qwen4 и BerryLM; по знаниям (MMLU-Pro 68–70 %) и следованию инструкциям (IFEval 65–71 %) — ниже Qwen3.5-9B и BerryLM.
    Сильная сторона — математика (GSM8K 90–92 %).
 

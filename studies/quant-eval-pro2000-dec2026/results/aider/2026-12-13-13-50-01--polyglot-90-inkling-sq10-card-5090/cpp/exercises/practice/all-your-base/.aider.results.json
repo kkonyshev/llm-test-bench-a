@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-13-13-50-01--polyglot-90-inkling-sq10-card-5090/cpp/exercises/practice/all-your-base",
+    "testcase": "all-your-base",
+    "model": "openai/inkling-sq10",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 43.36199235916138,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 22483,
+    "completion_tokens": 4591,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "f7a075391cc8ca085b0c88c5cce5103aa70c9e7a"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "568b93bb96f754a5922a58d2effc6b1ecb1d10b4"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "a5133d66e3988cdbb1544f19af87dbd1770d436c"
+        ],
+        [
+            "81df017f08175f4ac77e518103f7b7a2d60b54b7",
+            "d7164fab391b5e218025e59ec3808c719d6f55ea"
+        ]
+    ]
+}

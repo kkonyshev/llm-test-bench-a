@@ -9,7 +9,7 @@
 | [Hy4-Flash](hy4-flash.md) | MoE 220B, эксперты на CPU | SQ-128 | 74 %, ~10 ток/с — не замена DeepSeek |
 | [Qwen3.6-35B-A3B](qwen3.6-35b-a3b.md) | MoE 35B/3B | Q8_0 | лучшая по знаниям (MMLU-Pro 77 %) вместе с Qwen4; 70 % в Aider |
 | [Qwen4-35B-A3B](qwen4-35b-a3b.md) | MoE 35B/3B | Q4_K_M, Balanced, Compact | MMLU-Pro 78 %, GSM8K 90 %; в коде 63–67 %; Compact сильно хуже |
-| [Inkling-2-Mini](inkling-2-mini.md) | MoE, выпущена в NVFP4 | оригинал, NVFP4 GGUF, SQ-15, UD-Q4_K_XL | 62–64 % в Aider; SQ-15 теряет в коде |
+| [Inkling-2-Mini](inkling-2-mini.md) | MoE, выпущена в NVFP4 | оригинал, NVFP4 GGUF, SQ-15, SQ-10, UD-Q4_K_XL | 62–64 % в Aider; SQ-15 теряет в коде, SQ-10 — везде |
 | [BerryLM-OS](berrylm-os.md) | MoE 18,3B/3,2B, русский | Q6_K, Q4_K_M | лучшая по знаниям и математике, самая быстрая на PRO 2000, слаба в коде |
 | [Qwen3.5-9B](qwen3.5-9b.md) | плотная 9B | BF16, Q8_0, Q4_K_M, NVFP4 W4A16 / W4A4 | исследование форматов: Q4 = BF16, NVFP4 −1…4 п.п. |
 | [GigaChat4-37B-A4B](gigachat4.md) | MoE 37B/4B | Q4_K_M | лучшая в инструкциях (IFEval 87/93 %), самая быстрая генерация; в коде 23–29 % |
@@ -17,4 +17,3 @@
 | [Nemotron-Nano-9B-v2](nemotron-nano-9b-v2.md) | гибрид Mamba-2, 9B | Q8_0, Q4_K_M | инструкции и русская математика на уровне лучших; знания 52 %, код 3–4 % |
 | [Gemma-4-E4B](gemma-4-e4b.md) | ~4B (E4B, PLE) | Q8_0, Q4_K_M, QAT Q4_0 | самая быстрая на PRO 2000 (промпт ~6 000 ток/с), JSON 100 % — служебная модель; код 11–18 % |
 
-В работе: Inkling-2-Mini SQ-10.

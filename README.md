@@ -27,6 +27,8 @@
 | [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) Q4_K_M | llama.cpp b12986 | 66,7 % | 90,1 % | 79,3 % | **77,9 %** | 83,6 % | 99 / **76 %** | 98,8 % |
 | [Inkling-2-Mini](models/inkling-2-mini.md) NVFP4 GGUF | llama.cpp b12986 | 64,4 % ¹ | 90,0 % | 65,4 % | 69,6 % | 72,0 % ² | 100 / 73 % | 96,9 % |
 | [Inkling-2-Mini](models/inkling-2-mini.md) оригинал NVFP4+MXFP8 | vLLM 0.35 | 62,2 % | 92,0 % | 71,0 % | 68,1 % | 84,8 % | 100 / 70 % | 99,2 % |
+| [Inkling-2-Mini](models/inkling-2-mini.md) SQ-15 | Strata 0.2.26 | 53,3 % | 92,0 % | 69,1 % | 68,5 % | 85,2 % | 100 / 71 % | 99,6 % |
+| [Inkling-2-Mini](models/inkling-2-mini.md) SQ-10 | Strata 0.2.26 | 35,6 % | 84,5 % | 64,5 % | 62,4 % | 84,0 % | 100 / 70 % | 99,6 % |
 | [BerryLM-OS](models/berrylm-os.md) Q6_K | llama.cpp (PR #30234) | 45,6 % | **95,1 %** | 82,8 % | **74,6 %** | 84,0 % | 100 / 71 % | 97,7 % |
 | [Qwen3.5-9B](models/qwen3.5-9b.md) Q4_K_M | llama.cpp b12986 | — | 86,5 % | 83,4 % | 71,9 % | **84,8 %** | 100 / 70 % | **100 %** |
 | [Qwen3.5-9B](models/qwen3.5-9b.md) BF16 (эталон) | llama.cpp b12986 | — | 84,7 % | **84,1 %** | 71,8 % | 83,2 % | 100 / 71 % | 100 % |
@@ -64,6 +66,7 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 | Qwen4-35B-A3B Q4_K_M | llama.cpp b12986 | ~45 · 971 / 1 129 / — П ⁵ ⁶ | — | 209,9 · 7 155 / 7 851 Ц † |
 | Inkling-2-Mini NVFP4 GGUF | llama.cpp b12986 | 56,2 · 1 248 / — Ц (32K) | — | — |
 | Inkling-2-Mini SQ-15 | Strata 0.2.26 | 35,5 · 1 245 / 974 Ц | — | — |
+| Inkling-2-Mini SQ-10 | Strata 0.2.26 | 40,4 · 1 374 / 1 052 Ц | — | — |
 | Inkling-2-Mini UD-Q4_K_XL | Strata / llama.cpp | 43,7 · 751 / 619 П (llama.cpp) | 83,9 · 1 820 / — П (Strata) | 195,7 · 6 452 / — Ц (Strata) |
 | Inkling-2-Mini оригинал | vLLM 0.35 | — | — | ~80 ⁴ · 5 262 / 9 326 Ц |
 | BerryLM-OS Q4_K_M | llama.cpp (PR #30234) | **86,9 · 2 252 / 2 108 Ц** | — | — |
@@ -109,7 +112,7 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 - **lm-eval** (GSM8K, IFEval, MMLU-Pro, MGSM-ru, RULER) для Qwen3.8-Flash-Next (ждёт свободной службы на Fedora), DeepSeek, Hy4.
 - **Aider** для Qwen3.5-9B. **BFCL** (вызов функций) — пока только у Qwen3.5-9B.
 - **Скорость на RTX PRO 2000** для DeepSeek (не помещается) и **на 5090** для BerryLM и Inkling NVFP4 GGUF в llama.cpp.
-- В работе: Inkling-2-Mini SQ-10. В очереди: оценка ответов Open WebUI судьёй DeepSeek для всех моделей.
+- В очереди: оценка ответов Open WebUI судьёй DeepSeek для всех моделей (нужен запуск DeepSeek на 5090).
 
 ## Как устроен репозиторий
 
