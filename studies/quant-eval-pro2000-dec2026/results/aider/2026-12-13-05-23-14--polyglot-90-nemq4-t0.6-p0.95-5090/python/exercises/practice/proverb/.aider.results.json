@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/python/exercises/practice/proverb",
+    "testcase": "proverb",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 63.490978717803955,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16182,
+    "completion_tokens": 9390,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "5791cf2d3983f63efb14e03110e439eae2c67c88"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "5c9d51c7b9f164804aec324f046541bc05d50e94"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "de1bbbc773bd60d38b7a541a30776dfe3f1f7a96"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "ef165d1071c1ba55b033ad9e042c88214ff1f206"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "32c1065af9840562d36c8cf7d7b74e8ea5612807"
+        ]
+    ]
+}

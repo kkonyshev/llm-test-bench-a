@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/cpp/exercises/practice/queen-attack",
+    "testcase": "queen-attack",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 95.64648747444153,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 35803,
+    "completion_tokens": 9180,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "d174b71e82301bb5148111cf8bc1d5084af5fcf5"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "3731cf35ca4fac0ed5979798ee1830da115b40e9"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "2234fd924fbfa7e604d784ae4f99a5f501645cd5"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "2c3c5a256991f4a8296fe531f9387511c2328f1f"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "56a2e5adc7150256fc77c26510fcb615c8fda19f"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "4360ee8067f610eed2bb1fd7693e75f4701e6a47"
+        ]
+    ]
+}

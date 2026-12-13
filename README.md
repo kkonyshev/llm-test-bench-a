@@ -23,20 +23,22 @@
 | [DeepSeek V4.1 Flash](models/deepseek-v4.1-flash.md) IST-DAS 2.25 бит | Strata 0.2.8 (dsv41 0.1.56) | **90,0 %** | — | — | — | — | — | — |
 | [Qwen3.8-Flash-Next](models/qwen3.8-flash-next.md) IQ3_S | Strata 0.2.x | 87,8 % | — | — | — | — | — | — |
 | [Hy4-Flash](models/hy4-flash.md) SQ-128 | Strata 0.2.x | 74,4 % | — | — | — | — | — | — |
-| [Qwen3.6-35B-A3B](models/qwen3.6-35b-a3b.md) Q8_0 | Strata (strata-q36) | 70,0 % | — | — | — | — | — | — |
-| [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) Q4_K_M | llama.cpp b12986 | 66,7 % | — | — | — | — | — | — |
+| [Qwen3.6-35B-A3B](models/qwen3.6-35b-a3b.md) Q8_0 | Strata (Aider) / llama.cpp b12986 | 70,0 % | 87,8 % | 83,4 % | **77,4 %** | **86,4 %** | 100 / 75 % | **100 %** |
+| [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) Q4_K_M | llama.cpp b12986 | 66,7 % | 90,1 % | 79,3 % | **77,9 %** | 83,6 % | 99 / **76 %** | 98,8 % |
 | [Inkling-2-Mini](models/inkling-2-mini.md) NVFP4 GGUF | llama.cpp b12986 | 64,4 % ¹ | 90,0 % | 65,4 % | 69,6 % | 72,0 % ² | 100 / 73 % | 96,9 % |
 | [Inkling-2-Mini](models/inkling-2-mini.md) оригинал NVFP4+MXFP8 | vLLM 0.35 | 62,2 % | 92,0 % | 71,0 % | 68,1 % | 84,8 % | 100 / 70 % | 99,2 % |
 | [BerryLM-OS](models/berrylm-os.md) Q6_K | llama.cpp (PR #30234) | 45,6 % | **95,1 %** | 82,8 % | **74,6 %** | 84,0 % | 100 / 71 % | 97,7 % |
 | [Qwen3.5-9B](models/qwen3.5-9b.md) Q4_K_M | llama.cpp b12986 | — | 86,5 % | 83,4 % | 71,9 % | **84,8 %** | 100 / 70 % | **100 %** |
 | [Qwen3.5-9B](models/qwen3.5-9b.md) BF16 (эталон) | llama.cpp b12986 | — | 84,7 % | **84,1 %** | 71,8 % | 83,2 % | 100 / 71 % | 100 % |
-| [GigaChat4-37B-A4B](models/gigachat4.md) Q4_K_M | llama.cpp (Docker) | 28,9 % | — | — | — | — | — | — |
-| [Ornith-1.5-9B](models/ornith-1.5-9b.md) Q8_0 | llama.cpp b12986 | 26,7 % | 84,9 % | 82,3 % | 64,1 % | 75,6 % | 100 / 73 % | 94,2 % |
-| [Ornith-1.5-9B](models/ornith-1.5-9b.md) Q4_K_M | llama.cpp b12986 | 34,4 % | 85,7 % | 80,1 % | 64,1 % | 76,4 % | 100 / 72 % | 94,8 % |
-| [Ornith-1.5-9B](models/ornith-1.5-9b.md) NVFP4 | vLLM 0.35 | 11,1 % ³ | 84,7 % | 80,1 % | 62,9 % | 78,4 % | 100 / 73 % | 98,8 % |
+| [GigaChat4-37B-A4B](models/gigachat4.md) Q4_K_M | llama.cpp (Docker) | 28,9 % | 89,3 % | **86,7 %** | 67,1 % | 82,4 % | 100 / 73 % | 99,8 % |
+| [Ornith-1.5-9B](models/ornith-1.5-9b.md) Q8_0 | llama.cpp b12986 | 26,7 % | 84,9 % | 69,3 % | 64,1 % | 75,6 % | 100 / 73 % | 94,2 % |
+| [Ornith-1.5-9B](models/ornith-1.5-9b.md) Q4_K_M | llama.cpp b12986 | 34,4 % | 85,7 % | 66,2 % | 64,1 % | 76,4 % | 100 / 72 % | 94,8 % |
+| [Ornith-1.5-9B](models/ornith-1.5-9b.md) NVFP4 | vLLM 0.35 | 11,1 % ³ | 84,7 % | 66,2 % | 62,9 % | 78,4 % | 100 / 73 % | 98,8 % |
+| [Nemotron-Nano-9B-v2](models/nemotron-nano-9b-v2.md) Q8_0 | llama.cpp b12986 | 4,4 % | 88,2 % | 86,3 % | 51,9 % | **86,4 %** | 96 / 60 % | 100 % |
+| [Nemotron-Nano-9B-v2](models/nemotron-nano-9b-v2.md) Q4_K_M | llama.cpp b12986 | 3,3 % | 87,9 % | 85,4 % | 50,7 % | **88,0 %** | 96 / 60 % | 100 % |
 
 Aider-90 — доля решённых задач со 2-й попытки (с размышлениями, генерация по карточке модели); остальные тесты — без
-размышлений, жадная генерация. ¹ контекст 32K (48K не помещается в 16 ГБ). ² занижено способом отключения размышлений в
+размышлений, жадная генерация; IFEval — доля запросов, выполненных строго целиком; RULER 16K — поиск «иголки» / ответы на вопросы по тексту. ¹ контекст 32K (48K не помещается в 16 ГБ). ² занижено способом отключения размышлений в
 llama.cpp, см. [страницу модели](models/inkling-2-mini.md#оговорки). ³ испорченные слова в длинном коде у этой NVFP4-сборки, см. [страницу модели](models/ornith-1.5-9b.md#выводы).
 
 ## Скорость
@@ -53,9 +55,10 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 | DeepSeek V4.1 Flash IST-DAS 2.25 бит | Strata 0.2.8 | — | 16,9 · 879 / 1 334 / 1 306 П ³ | 46,9 · 778 / 1 532 / 2 209 П |
 | Hy4-Flash SQ-128 | Strata | — | 12,6 · 397 / 409 / 309 П | 10,6 · 748 / 867 / 919 П |
 | Qwen3.6-35B-A3B Q8_0 | Strata | — | 53,6 · 3 064 / 2 909 / 1 287 П | 202,3 · 1 505 / 1 542 / 1 339 Ц |
+| Qwen3.6-35B-A3B Q8_0 | llama.cpp b12986 | 47,0 · 388 / 381 / — П ⁵ | — | — |
 | Qwen4-35B-A3B Compact | Strata 0.2.26 | 90,2 · 1 468 / 1 455 / 1 375 Ц | — | — |
 | Qwen4-35B-A3B Balanced | Strata 0.2.26 | — | 32,6 · ~580 / — П † | 243,9 · 3 083 / 3 051 Ц † |
-| Qwen4-35B-A3B Q4_K_M | llama.cpp b12986 | — | — | 209,9 · 7 155 / 7 851 Ц † |
+| Qwen4-35B-A3B Q4_K_M | llama.cpp b12986 | ~45 · 971 / 1 129 / — П ⁵ ⁶ | — | 209,9 · 7 155 / 7 851 Ц † |
 | Inkling-2-Mini NVFP4 GGUF | llama.cpp b12986 | 56,2 · 1 248 / — Ц (32K) | — | — |
 | Inkling-2-Mini SQ-15 | Strata 0.2.26 | 35,5 · 1 245 / 974 Ц | — | — |
 | Inkling-2-Mini UD-Q4_K_XL | Strata / llama.cpp | 43,7 · 751 / 619 П (llama.cpp) | 83,9 · 1 820 / — П (Strata) | 195,7 · 6 452 / — Ц (Strata) |
@@ -69,10 +72,14 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 | Qwen3.5-9B Q8_0 | llama.cpp b12986 | 31,0 · 2 517 / 2 358 Ц | — | — |
 | Qwen3.5-9B NVFP4 W4A4 | vLLM 0.34 | 43,7 · **8 542 / 6 772** Ц | — | — |
 | Qwen3.5-9B BF16 | llama.cpp b12986 | — | — | 91,7 · 8 491 / 8 493 Ц |
-| GigaChat4-37B-A4B Q4_K_M | llama.cpp (Docker) | — | — | 251,6 · 6 198 / 5 721 Ц † |
+| GigaChat4-37B-A4B Q4_K_M | llama.cpp (Docker) | **57,1** · 643 / 581 / — П ⁵ | — | 251,6 · 6 198 / 5 721 Ц † |
+| Nemotron-Nano-9B-v2 Q8_0 | llama.cpp b12986 | 29,4 · 1 676 / 1 662 / — Ц | — | — |
+| Nemotron-Nano-9B-v2 Q4_K_M | llama.cpp b12986 | 40,4 · 1 689 / 1 696 / — Ц | — | — |
 
 ³ на Fedora не хватает оперативной памяти: Strata включает облегчённый режим (5 из 6 экспертов), часть читается с диска.
 ⁴ замер шёл одновременно с другими запросами к той же модели — генерация неточная.
+⁵ часть слоёв экспертов на процессоре (`--n-cpu-moe` 16 / 28 / 16 для Qwen4 / Qwen3.6 / GigaChat), контекст 48K; замер шёл, пока на 5090 работал другой тест (процессор почти не загружен им).
+⁶ генерация после промпта ~6K–23K; на коротком промпте замер дал 23 ток/с — не объяснено, проверяется.
 
 ## Что выбрать
 
@@ -82,6 +89,7 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 | **Суб-агенты для кода** | [Qwen3.8-Flash-Next NVFP4-GPTQ](models/qwen3.8-flash-next.md), Fedora + RTX 5070 Ti | 92–93 % в Aider, чаще всех решает с первой попытки, ~82 ток/с, контекст 512K |
 | **Служебная модель Open WebUI** (заголовки, теги, запросы) на RTX PRO 2000 | [Qwen3.5-9B Q4_K_M](models/qwen3.5-9b.md) или [BerryLM-OS Q4_K_M](models/berrylm-os.md) | обе целиком в 16 ГБ; Qwen — 100 % валидный JSON; BerryLM быстрее (87 ток/с) и сильнее в знаниях |
 | **Знания, математика, русский** | [BerryLM-OS Q6_K](models/berrylm-os.md) | GSM8K 95 %, MMLU-Pro 75 %, MGSM-ru 84 %; но слаб в правке кода (46 %) |
+| **Знания и общий чат** (карта 24–32 ГБ или с выгрузкой) | [Qwen3.6-35B-A3B](models/qwen3.6-35b-a3b.md) или [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) | лучшие по знаниям (MMLU-Pro 77–78 %), сильны во всём; Qwen3.6 — в инструкциях и русском, Qwen4 — в математике и длинном контексте |
 | **Код на 16-гигабайтной карте целиком** | [Inkling-2-Mini NVFP4 GGUF](models/inkling-2-mini.md) | 64 % в Aider, качество оригинала, 56 ток/с на PRO 2000 |
 
 **Про форматы:** Q4_K_M на всех проверенных моделях держит качество BF16/оригинала; NVFP4 (FP4-ядра Blackwell)
@@ -91,10 +99,10 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 
 ## Чего не хватает
 
-- **lm-eval** (GSM8K, IFEval, MMLU-Pro, MGSM-ru, RULER) для Qwen3.8-Flash-Next, DeepSeek, Hy4, Qwen3.6, Qwen4, GigaChat.
+- **lm-eval** (GSM8K, IFEval, MMLU-Pro, MGSM-ru, RULER) для Qwen3.8-Flash-Next (ждёт свободной службы на Fedora), DeepSeek, Hy4.
 - **Aider** для Qwen3.5-9B. **BFCL** (вызов функций) — пока только у Qwen3.5-9B.
 - **Скорость на RTX PRO 2000** для DeepSeek (не помещается) и **на 5090** для BerryLM и Inkling NVFP4 GGUF в llama.cpp.
-- В очереди: Ornith-1.5-9B, Nemotron-Nano-9B-v2, Gemma-4-E4B, Inkling-2-Mini SQ-10.
+- В работе: Gemma-4-E4B (Q8, Q4_K_M, QAT Q4_0). В очереди: Inkling-2-Mini SQ-10; оценка ответов Open WebUI судьёй DeepSeek для всех моделей.
 
 ## Как устроен репозиторий
 

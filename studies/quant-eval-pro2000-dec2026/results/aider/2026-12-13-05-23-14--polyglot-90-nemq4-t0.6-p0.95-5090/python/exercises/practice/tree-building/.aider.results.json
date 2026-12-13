@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/python/exercises/practice/tree-building",
+    "testcase": "tree-building",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 25.844629287719727,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 7531,
+    "completion_tokens": 3227,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "9ac0220e3423e0a4331d981f4d9cd99e91639187"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "47f88de2ca62dad9327b2c621ff175d17125e3ec"
+        ]
+    ]
+}

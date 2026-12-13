@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/java/exercises/practice/dominoes",
+    "testcase": "dominoes",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 92.5315854549408,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 20540,
+    "completion_tokens": 10883,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "d4360338fdb091637bc694177a4f65aeae677f33"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "8b924b6830263c97528526dfb541e3a30510567a"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "954a50f7c7eb1ae2d3194fb22b28fda8f605d64e"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "954a50f7c7eb1ae2d3194fb22b28fda8f605d64e"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "4928d9900304ebeae49a34dd9be222b89eeca921"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/go/exercises/practice/hexadecimal",
+    "testcase": "hexadecimal",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 52.03709602355957,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 5101,
+    "completion_tokens": 8806,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "4f0f7c8fa89ff71b7cf63b0931749a67d0d46880"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "17ee96086bbb408236434cab972314f8d58d7331"
+        ]
+    ]
+}

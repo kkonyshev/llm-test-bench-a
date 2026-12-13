@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/rust/exercises/practice/simple-cipher",
+    "testcase": "simple-cipher",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 124.09571433067322,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 6,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 6,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 46027,
+    "completion_tokens": 15560,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "93e760c339bf3ce068cc4af8eea677d1c3acf22d"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "bd946535f8504b280cf6497604079362265b1012"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "bd946535f8504b280cf6497604079362265b1012"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "131d7c05e1be516d903732fa568a7c270015ea33"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "b2cb709c2c395a2fa2110e72d4651d3987a79245"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "4091052ded6d180e681d0d89a8145ae2d156143f"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "509b9ea341778a89e79c7f7ed621d8a7d905904b"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "509b9ea341778a89e79c7f7ed621d8a7d905904b"
+        ]
+    ]
+}

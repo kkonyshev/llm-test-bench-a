@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/java/exercises/practice/kindergarten-garden",
+    "testcase": "kindergarten-garden",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 86.89880442619324,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 4,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 4,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 21034,
+    "completion_tokens": 13388,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "dcb016859d7dcbb346dcd1ef94d716ef089c376c"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "4f76ace1583b0bb7ddae3a121ac1297a624ec7a7"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "1bb003625442ee6e8ebadd76c9c16bc36eb3639c"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "6e0d275a4f5c7ae967dff693ff603415c4b0d9ae"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "94adabde577eeacc224bb448e25ec7eedbb8e2c0"
+        ]
+    ]
+}

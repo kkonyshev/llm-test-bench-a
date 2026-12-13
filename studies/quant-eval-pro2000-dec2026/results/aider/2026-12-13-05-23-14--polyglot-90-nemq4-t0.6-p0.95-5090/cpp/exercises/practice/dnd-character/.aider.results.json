@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/cpp/exercises/practice/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 87.3406593799591,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 4,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 4,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 33544,
+    "completion_tokens": 9434,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "374b6b75094657d966d74f35292b7259955ae1e3"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "cc81b2c50e1caabe0f7454c14ce2ede59a5f6950"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "d19d1e54f2a3d3af6a637bf844c8efc27edd977b"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "e93d4f55644428eca94caff27ba296a91086857e"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "0064a96255ac4228a3cfffaa096f469721e0248b"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "4a8088c872645069da3faba6b559df9f090b1643"
+        ]
+    ]
+}

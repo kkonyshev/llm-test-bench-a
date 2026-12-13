@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-01-24-23--polyglot-90-nemq8-t0.6-p0.95-5090/java/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/nemq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 305.2026937007904,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 6,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 6,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 27922,
+    "completion_tokens": 9928,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "becee792f7379145bf62019f459261a3a2dd6029"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "9565e94f99f39129614197e57a9e462525b77d4e"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "f97fcbfbbf0c506c1452c26d94c51ca535a0973d"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "0ee3055626200b7708f37b5b57ab3fe03a5df089"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "effe420f0845590e270595b2d7d4751a9ae6f11f"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "effe420f0845590e270595b2d7d4751a9ae6f11f"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "effe420f0845590e270595b2d7d4751a9ae6f11f"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "f97fcbfbbf0c506c1452c26d94c51ca535a0973d"
+        ]
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-01-24-23--polyglot-90-nemq8-t0.6-p0.95-5090/rust/exercises/practice/pig-latin",
+    "testcase": "pig-latin",
+    "model": "openai/nemq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 189.23700881004333,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 7,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 7,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 48022,
+    "completion_tokens": 26123,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "4776692c64b4bdf96d33b4a99f1accc1e07fe378"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "0413d6e6a892d263bafd482947d12fe25a1c8c37"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "80a5a65841e97650c4b055f9cf3ffbf556e0662d"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "7e8751b8ba57b9bb3ef36e9cc3e5e25d62eba666"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "4776692c64b4bdf96d33b4a99f1accc1e07fe378"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "f8a15257934cc992ecb4b681f4fb4cce0a665c53"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "91daf946e0f0c06baab0bd2ea6fe3ca426e7a693"
+        ],
+        [
+            "3a2bb2e657f197639ae82c4b09cbe8097cb65381",
+            "91daf946e0f0c06baab0bd2ea6fe3ca426e7a693"
+        ]
+    ]
+}

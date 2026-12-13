@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/javascript/exercises/practice/rational-numbers",
+    "testcase": "rational-numbers",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 125.68509340286255,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 4,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 4,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 56635,
+    "completion_tokens": 16505,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "f11ef9d0b3f07e09486a26a8ba1e93b99009c204"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "ebb5759580328e8ba0b5a3f6c8a5f9fb10365364"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "aa30f62f6ac459e9fed13d916fe0d13916fb94c9"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "3f1b30b0be409c3f57ab6256985b130656008ac8"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "26ff52b503fc08d7e626d376a6ff8b9ab04e4a68"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "26ff52b503fc08d7e626d376a6ff8b9ab04e4a68"
+        ]
+    ]
+}

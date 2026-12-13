@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/cpp/exercises/practice/crypto-square",
+    "testcase": "crypto-square",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 111.25394797325134,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 29731,
+    "completion_tokens": 15675,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "200133834d6001a43d53bf339a27d69513dc1974"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "c379ba072e5b478c8993c732d8ce143516dcb912"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "d30a79604a2e38b478fbcf936fe5625918cb4687"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "8e7a85137706946ca460ccdbc09eabdc13437fa5"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "14187d3bfffeb7f922c0155e1f6d95054fe3542d"
+        ]
+    ]
+}

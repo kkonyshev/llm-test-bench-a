@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/javascript/exercises/practice/triangle",
+    "testcase": "triangle",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 48.92532825469971,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6419,
+    "completion_tokens": 8426,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "3387327e62e49f708209c06a7314afe1b138b3f5"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "71aa07ffcdd8dcecdf317716c235072a903db4ff"
+        ]
+    ]
+}

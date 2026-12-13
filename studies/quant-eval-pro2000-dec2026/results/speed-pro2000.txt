@@ -90,3 +90,19 @@ nemq8-pro2000 long n=30000: prompt 22525 tok 1727 tok/s, decode 256 tok 28.2 tok
 nemq8-pro2000: decode mean 29.4 tok/s; prefill 2048=164.0, 8192=1676.0, 32768=1662.0
 nemq8-pro2000 long n=8000: prompt 6026 tok 1680 tok/s, decode 256 tok 28.9 tok/s
 nemq8-pro2000 long n=30000: prompt 22527 tok 1702 tok/s, decode 256 tok 28.1 tok/s
+== nemq4 (llama) 1 x 48K | VRAM 7133 MiB
+nemq4-pro2000: decode mean 40.4 tok/s; prefill 2048=200.0, 8192=1689.0, 32768=1696.0
+nemq4-pro2000 long n=8000: prompt 6027 tok 1692 tok/s, decode 256 tok 39.8 tok/s
+nemq4-pro2000 long n=30000: prompt 22527 tok 1746 tok/s, decode 256 tok 38.3 tok/s
+== gemq8 (llama) 1 x 48K | VRAM 6205 MiB
+gemq8-pro2000: decode mean 48.4 tok/s; prefill 2048=5404.0, 8192=6096.0, 32768=4847.0
+gemq8-pro2000 long n=8000: prompt 6024 tok 6334 tok/s, decode 256 tok 46.3 tok/s
+gemq8-pro2000 long n=30000: prompt 22524 tok 5423 tok/s, decode 256 tok 42.7 tok/s
+== gemq4 (llama) 1 x 48K | VRAM 4145 MiB
+gemq4-pro2000: decode mean 73.3 tok/s; prefill 2048=5325.0, 8192=5876.0, 32768=4680.0
+gemq4-pro2000 long n=8000: prompt 6024 tok 6074 tok/s, decode 256 tok 68.8 tok/s
+gemq4-pro2000 long n=30000: prompt 22523 tok 5220 tok/s, decode 256 tok 61.5 tok/s
+== gemqat (llama) 1 x 48K | VRAM 3959 MiB
+gemqat-pro2000: decode mean 77.7 tok/s; prefill 2048=5495.0, 8192=6099.0, 32768=4851.0
+gemqat-pro2000 long n=8000: prompt 6024 tok 6401 tok/s, decode 256 tok 72.7 tok/s
+gemqat-pro2000 long n=30000: prompt 22524 tok 5433 tok/s, decode 256 tok 64.5 tok/s

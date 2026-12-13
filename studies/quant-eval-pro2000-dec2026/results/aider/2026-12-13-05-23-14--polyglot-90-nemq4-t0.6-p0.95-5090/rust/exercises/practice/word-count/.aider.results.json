@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/rust/exercises/practice/word-count",
+    "testcase": "word-count",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 56.27694368362427,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6185,
+    "completion_tokens": 9827,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "4dcd048c7e430d12569d0d6e638f7c4dd9fbab40"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "14ab698e3a4ba7936a0f657b288ca01e91596c3f"
+        ]
+    ]
+}

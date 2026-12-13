@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/cpp/exercises/practice/yacht",
+    "testcase": "yacht",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 89.4025673866272,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 50275,
+    "completion_tokens": 10256,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "48b57bb0d3ce39107ea12fb9a1303dc1cd58ac55"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "2c5c3a8fbe29c72715f54dea6916375e969d2fad"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "34246c74079536b45db68626ed8832b7d5bfc186"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "34246c74079536b45db68626ed8832b7d5bfc186"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "34246c74079536b45db68626ed8832b7d5bfc186"
+        ]
+    ]
+}

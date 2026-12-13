@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/rust/exercises/practice/wordy",
+    "testcase": "wordy",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 30.034818410873413,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9124,
+    "completion_tokens": 4164,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "038fc3aae6940d9889185e58bfdb1f58e3a1d216"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "41c1627821bf9dd9c407e04fb2390d5909f4d6da"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "21d11dcc4e1f1bde29ab7b0b5157365d9010cb69"
+        ]
+    ]
+}

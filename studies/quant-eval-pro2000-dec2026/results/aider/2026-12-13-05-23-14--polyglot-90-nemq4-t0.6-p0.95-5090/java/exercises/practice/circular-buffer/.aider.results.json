@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/java/exercises/practice/circular-buffer",
+    "testcase": "circular-buffer",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 139.366770029068,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 7,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 7,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 41718,
+    "completion_tokens": 16388,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "fb1e753d85ae9d431131db0e197d196490c06e46"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "b91b6647f2ce4129cc180087236cd055bed89e1c"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "de2dd1eaa4ff96a537b0929e6a38ea7a9b3a89d5"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "da1be9d992837edab78f9c9e5955f75e40a06d9b"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "012df2ef2ad723f9efe292853fb36f91355b7f8a"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "e0d5c1e22be980d4fc8dcf6b7e2b48eea3442fad"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "1721e4e6b02636134b9880deca4705b1e9846198"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "b4b0ec6e87e29af43583bd06f4cc6197d8271659"
+        ]
+    ]
+}

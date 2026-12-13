@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/go/exercises/practice/ledger",
+    "testcase": "ledger",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 112.47572827339172,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 6,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 6,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 42012,
+    "completion_tokens": 16809,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "c7c56aa698489c2e866b95ea947d65e1adb7efbd"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "b461e2fc34ea9263381cebd91057acd8964d4ef8"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "eea490fdc8cfa08c6ae9b9a7a5d29949daa4ecd0"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "c6109ecedc49f23a781bcd744493426d7883048a"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "00b0f61cff9750619dbf641659fe61455405497f"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "fde407a697a21d19157ed249000806f7363464d4"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "a55490ab839717e3c04b644c5ef12bae4e57c436"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "25bb1050b1c27ca5e8824f58a114277921a4fd56"
+        ]
+    ]
+}

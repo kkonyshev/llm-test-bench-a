@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/rust/exercises/practice/gigasecond",
+    "testcase": "gigasecond",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 45.20064854621887,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 3,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 3,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16506,
+    "completion_tokens": 3597,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "aa4a1d12436ea9821016f65ee343a8fbe0644059"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "5098ee3e89f38bff9a20c6633157c3293d8ad40c"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "aa4a1d12436ea9821016f65ee343a8fbe0644059"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "17ad8c785bdcdd670d8edb0ad336d00cbd7b984e"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "25fffb060297a6944b0821f3a274ccc1d1da90dc"
+        ]
+    ]
+}

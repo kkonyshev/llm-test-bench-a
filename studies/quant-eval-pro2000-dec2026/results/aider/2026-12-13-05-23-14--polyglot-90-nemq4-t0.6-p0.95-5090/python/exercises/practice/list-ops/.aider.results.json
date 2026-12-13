@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/python/exercises/practice/list-ops",
+    "testcase": "list-ops",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 147.91714549064636,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 6,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 6,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 45988,
+    "completion_tokens": 14840,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "4949da15f7ccb0daadd288c29abe90acc5b4271d"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "bb6b37466dfcb6a7578265989c061fc0d08fb5a1"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "a64c67817443c83d8dd2f9be02d399c8d671bcb9"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "a92e571adcf9ca95495617c30996575ebef33dfe"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "a64c67817443c83d8dd2f9be02d399c8d671bcb9"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "b0f1ff373d389764b3787a171b5119b718d4cfd6"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "a64c67817443c83d8dd2f9be02d399c8d671bcb9"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "0e7242f69eb788d6a5fbb31137f089d9429a42e1"
+        ]
+    ]
+}

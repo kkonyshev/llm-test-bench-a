@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/rust/exercises/practice/poker",
+    "testcase": "poker",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 98.74685764312744,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 4,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 4,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 21117,
+    "completion_tokens": 14171,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "53ec358049809d8c031d6605349d38f26c7eebc7"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "87919c127d03bee125760ca108d00b04cc210077"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "ea0e09a22f1ee983ab29de5b93642d3f2a78c7f0"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "bdef3a5ce9057db397e32165a8ab243efde4c7c1"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "bdef3a5ce9057db397e32165a8ab243efde4c7c1"
+        ]
+    ]
+}

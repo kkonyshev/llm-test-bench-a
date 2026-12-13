@@ -1,0 +1,55 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/cpp/exercises/practice/spiral-matrix",
+    "testcase": "spiral-matrix",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 108.08556938171387,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 5,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 36047,
+    "completion_tokens": 11875,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "7e4323d778f02b5d084ebfe07c232ab3220e4381"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "9149e7cb6ef269a7c41664d19ddce1e1dfb36000"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "9149e7cb6ef269a7c41664d19ddce1e1dfb36000"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "bc35d70baae58ba9bff2fa393dc71d3fff5c00ad"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "7ff38768c18c26e16a952b827308ae4d8a922e63"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "ae849a928da86ea5aac170ec06502cb1ccdcb34e"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "a448f3565b01d1af68fd8190f6f79efbffd9261d"
+        ]
+    ]
+}

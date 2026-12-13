@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/cpp/exercises/practice/diamond",
+    "testcase": "diamond",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 96.97543382644653,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 3,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 3,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16481,
+    "completion_tokens": 14320,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "0dfc493c879e5745d8f63ac768defeefefe8ee66"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "d44f465886f022244f5087fa9766e3d062677f38"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "22622eab3471d167932338860e23734f33c060ee"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "33e323ca065759d9697a48c7ec4c01d2867aee00"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "b01069c344067eb1b4e6f176cf6d41579984f93c"
+        ]
+    ]
+}

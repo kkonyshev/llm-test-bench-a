@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/cpp/exercises/practice/parallel-letter-frequency",
+    "testcase": "parallel-letter-frequency",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 65.68746662139893,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 3,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 21179,
+    "completion_tokens": 11114,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "c22f5b178c9fe9da5fe04d19e1f0d00234e0c273"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "08a11a0afc609ff6cd83c538d9e8fb792f228781"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "b3115a26f51ca519d26f88f7ac1863a2e242bf7c"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "b3115a26f51ca519d26f88f7ac1863a2e242bf7c"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "da1ed087c6de0621d48c7c996f0afe7a49c2a975"
+        ]
+    ]
+}

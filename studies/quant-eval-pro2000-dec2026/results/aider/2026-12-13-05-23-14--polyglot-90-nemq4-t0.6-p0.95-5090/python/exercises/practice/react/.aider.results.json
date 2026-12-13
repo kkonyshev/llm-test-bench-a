@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/python/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 73.46583342552185,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 21069,
+    "completion_tokens": 11237,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "22967acefb602a5acf07af80eff6468512cba861"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "4befa014d43ab1f5d90eccc487c5158d0748890f"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "6d30c0a13a76972392dc357883d0aab76af43fd1"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "aa9f129c9270c65b7f0657b96d8afa0b9c963fd1"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "20d118ab20289727a60f453bc5f5daea1a6841e2"
+        ]
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/java/exercises/practice/food-chain",
+    "testcase": "food-chain",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 308.10876297950745,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 3,
+    "num_user_asks": 6,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 33878,
+    "completion_tokens": 14214,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "0f8a3c923d31ad209ded8cfe760a4676ad9f6642"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "6f50ec2585b36b595290decbe29664f4b02c5413"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "950a224c5d668303b2b81905634ed00f4a680cec"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "88881f3e73856dd0f4dea1552fabbb99601471b2"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "7dc5516b562f3e39c6f1e1e446d96d01d01d3f62"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "4d912c0889bd83871e87cf67acf639aa4e68c32a"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "909e6d871be8daf1cbad61163ced95271959891e"
+        ]
+    ]
+}

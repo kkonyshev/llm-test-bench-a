@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/cpp/exercises/practice/sublist",
+    "testcase": "sublist",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 47.875983238220215,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 3,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 15921,
+    "completion_tokens": 5315,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "10cf550d5bc787de6345a8d648ecd3c37c125e3f"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "2328e98ff8658f2ca479115f7a418f376ccc4c2a"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "1b18a246b0daae6e9178272c346939dc91691945"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "1826fd147d0c2bb6c44d6d33fb2c3a73e1a928e1"
+        ]
+    ]
+}

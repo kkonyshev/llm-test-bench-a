@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/java/exercises/practice/two-bucket",
+    "testcase": "two-bucket",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 138.91551995277405,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 6,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 6,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 46639,
+    "completion_tokens": 15263,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "5425e217d5693c83cca0394f90b09ed63a584642"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "a170640cb1630cd26ce30d12653154f909716c96"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "4d0c7f94c02e0ea9b8befab552a1e8d1e81e73aa"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "790dab1a810e59650facf5a108f9f5647579b0e5"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "790dab1a810e59650facf5a108f9f5647579b0e5"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "98f3656963674aacf486705c15f658b052550826"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "8975a54eb06179093c6a15e49cf8e864959cb6d5"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "8975a54eb06179093c6a15e49cf8e864959cb6d5"
+        ]
+    ]
+}

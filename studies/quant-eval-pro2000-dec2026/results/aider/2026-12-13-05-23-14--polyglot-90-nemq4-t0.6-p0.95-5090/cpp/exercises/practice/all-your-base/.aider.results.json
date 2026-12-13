@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/cpp/exercises/practice/all-your-base",
+    "testcase": "all-your-base",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 442.0977592468262,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 3,
+    "num_user_asks": 5,
+    "num_exhausted_context_windows": 2,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 19530,
+    "completion_tokens": 5341,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "939e75e14709cfdddc77cef67261eef21222e4b6"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "5ee2fb9dd97818d1f3f4c025aa33ee1b0c15d4b4"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "2e8bcb34d932d4e39a2470d7e3a1cda750453aa5"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "25d174c5108175fc7363785f3a9b57dd39a20236"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

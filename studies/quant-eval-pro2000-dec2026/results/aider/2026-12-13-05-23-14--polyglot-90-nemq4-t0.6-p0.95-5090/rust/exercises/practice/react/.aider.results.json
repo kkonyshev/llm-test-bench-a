@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/rust/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 189.1066644191742,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 8,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 8,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 96514,
+    "completion_tokens": 21897,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "8a15cec77856da5d7d91d1166dabe54e058945e7"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "9bd474a51dbcf51729ef76f295891623dc2e989f"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "9bd474a51dbcf51729ef76f295891623dc2e989f"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "9bd474a51dbcf51729ef76f295891623dc2e989f"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "7ed55e24c78a491fb0863688d51579d011390167"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "9ff80736ee8936791b0be23b8f1db45da1d13633"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "3ad15d16da8774222db45a0210239a4f51e607f6"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "5f2f44c52153510020e7f283fe9e790abd936b08"
+        ]
+    ]
+}

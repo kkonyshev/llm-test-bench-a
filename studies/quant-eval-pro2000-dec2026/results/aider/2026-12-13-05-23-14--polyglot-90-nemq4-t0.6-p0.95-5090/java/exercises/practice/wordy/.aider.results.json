@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-05-23-14--polyglot-90-nemq4-t0.6-p0.95-5090/java/exercises/practice/wordy",
+    "testcase": "wordy",
+    "model": "openai/nemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 130.52704167366028,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 7,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 7,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 31481,
+    "completion_tokens": 23032,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "5fdd7b2a7cf35420ca44d425629809ef94baa9d1"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "6e86d1f974e6c5d1ba48bd8a19dc4950f5b162d7"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "6e86d1f974e6c5d1ba48bd8a19dc4950f5b162d7"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "c29f11f30c057e5433ea81331939a457ea5bfb73"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "c29f11f30c057e5433ea81331939a457ea5bfb73"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "c29f11f30c057e5433ea81331939a457ea5bfb73"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "c29f11f30c057e5433ea81331939a457ea5bfb73"
+        ],
+        [
+            "0f7cac0fa42d51bdcff1820734d93162313c588f",
+            "c29f11f30c057e5433ea81331939a457ea5bfb73"
+        ]
+    ]
+}
