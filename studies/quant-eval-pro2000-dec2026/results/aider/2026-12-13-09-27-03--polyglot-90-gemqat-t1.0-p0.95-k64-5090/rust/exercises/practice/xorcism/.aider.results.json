@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-09-27-03--polyglot-90-gemqat-t1.0-p0.95-k64-5090/rust/exercises/practice/xorcism",
+    "testcase": "xorcism",
+    "model": "openai/gemqat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 96.754390001297,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 8,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 8,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 125358,
+    "completion_tokens": 18331,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "7d880d82bd3dfa49ad1d02fffed76187c24c46de"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "7d880d82bd3dfa49ad1d02fffed76187c24c46de"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "8765114506c04ba71924d734731b329e852a615d"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "e996e2e41f847cc47c526504185985463a68c1f1"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "293c0e7d401207242f1dd9ee648244af80e9a45f"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "8981cf6f1d7023755637802228491b8e4384d462"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "8981cf6f1d7023755637802228491b8e4384d462"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "8981cf6f1d7023755637802228491b8e4384d462"
+        ]
+    ]
+}

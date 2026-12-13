@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-09-27-03--polyglot-90-gemqat-t1.0-p0.95-k64-5090/rust/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/gemqat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 124.22752523422241,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 8,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 8,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 150350,
+    "completion_tokens": 27343,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "4ca0b9c16ee5f033f1e06840e0410eebeefe7026"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "685c779bb7ac57665bb074a577aa14f6455fb97c"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "385622eac61a3d5483313dda62df1e113b59e23f"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "028fb89ddffdd7ff2df85866d2b9789b92af9e70"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "8b3be959083a79d88169f8e0b67c810d10259dfa"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "36101aec307e8a98256d1c0c85042ba604f4450c"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "f4b26dfaad8e3a0f9c9c3a6a63c0878829f9fa76"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "c0d95e78d2c25e3f4d4374ac14c564ccca71bfe6"
+        ]
+    ]
+}

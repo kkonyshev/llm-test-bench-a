@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-13-08-07-42--polyglot-90-gemq8-t1.0-p0.95-k64-5090/cpp/exercises/practice/yacht",
+    "testcase": "yacht",
+    "model": "openai/gemq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 115.4616494178772,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 6,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 2,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 74435,
+    "completion_tokens": 10567,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "1b1f003ec65b4bcec4b409ef144524e548f8928c"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "56d0690cd963a4fbba333fe1cebd38e67205bce7"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "33d260fcdb73e17768f3d4277db3f8d9bbccc172"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "c8152a9ca73c83d3daa419f3bceb87b83d4ecac5"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "8383ffc57c22c9c4d2cf0e09b7ff8124f725a7a7"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "50666108ab4dc342438a189252d0ba3afbe55206"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "d1aa39d6f054b06f315c810b2382c7d0d399f98d"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "c07c0e8eedc7c31a976b12054d9a46c8a36620a7"
+        ]
+    ]
+}

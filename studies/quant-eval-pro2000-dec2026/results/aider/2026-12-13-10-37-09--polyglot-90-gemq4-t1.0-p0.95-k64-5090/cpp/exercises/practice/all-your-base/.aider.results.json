@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-13-10-37-09--polyglot-90-gemq4-t1.0-p0.95-k64-5090/cpp/exercises/practice/all-your-base",
+    "testcase": "all-your-base",
+    "model": "openai/gemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 23.95256471633911,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 5,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 5,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 36495,
+    "completion_tokens": 5215,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "88361e3d958917c7133eaf407966aa87268d9c12"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "b0dcd55559273b9f7c795883e81662f81b8c09b0"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "a4f1446ab0bc8f4dbf11f246bb955704c7ab08b8"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "9cbb6da44d5a15ab1a8f478e3a0d994d9b061555"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "9cbb6da44d5a15ab1a8f478e3a0d994d9b061555"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "0cb16e5ce711873a5370f5b036af0efe6c7ae3f1"
+        ]
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-13-10-37-09--polyglot-90-gemq4-t1.0-p0.95-k64-5090/cpp/exercises/practice/diamond",
+    "testcase": "diamond",
+    "model": "openai/gemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 40.487067461013794,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13424,
+    "completion_tokens": 7268,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "764441ec3411d804e1c5f20db18a0b67d8a5cd69"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "11f2954c6062e7bbd839c8901b8ad44020bc7fb6"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "07cf7f51f237c4dba8282c5518f0e160f4c3fac7"
+        ]
+    ]
+}

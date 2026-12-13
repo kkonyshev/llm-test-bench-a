@@ -1,0 +1,55 @@
+{
+    "testdir": "/benchmarks/2026-12-13-09-27-03--polyglot-90-gemqat-t1.0-p0.95-k64-5090/cpp/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/gemqat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 44.5316367149353,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 5,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 42579,
+    "completion_tokens": 5327,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "88d15a447501d3ffbb3252c4dfc2d799cac6fa2f"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "8c35a704d7b362959e45872dd35558f121d9328e"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "206727447ba0f1b5877e91b33cb4428e86c4d30f"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "9844200b88a6c6818e740b3096fe0060c05c04f7"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "9746198d9d9c90aeddd5abb66406270d49b88184"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "b20af0f7586c552080de160b52c18cd9be24c73f"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "2b9ee50dc0de787ca8a661ad408862cf6de916e2"
+        ]
+    ]
+}

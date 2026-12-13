@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-13-10-37-09--polyglot-90-gemq4-t1.0-p0.95-k64-5090/go/exercises/practice/bowling",
+    "testcase": "bowling",
+    "model": "openai/gemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 77.99116134643555,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 27850,
+    "completion_tokens": 13830,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "d3c16971aea902615f69caf34e364356c3b390c0"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "24d6f26acc591d8b55db1949f0e853e3f7a75204"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "f4177e1ff1bab705319dc965e0f2e0bb899fe8d5"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "195bdcb59839f55b8777ef0bfe5e2fd40517ff48"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "40264ca308a5d26e6bf8a1fcd8a5b7143b0765db"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "86d689be8c86448e682cce49aaf9584272f70dc2"
+        ]
+    ]
+}

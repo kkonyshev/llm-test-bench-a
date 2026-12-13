@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-13-08-07-42--polyglot-90-gemq8-t1.0-p0.95-k64-5090/rust/exercises/practice/poker",
+    "testcase": "poker",
+    "model": "openai/gemq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 34.752511501312256,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 11004,
+    "completion_tokens": 5197,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "0503e5c2950b6a497c3da8e0521b939a6a7f0ac1"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "c70bf3c748b8703866e60e9b4e04083d4d0add2e"
+        ]
+    ]
+}

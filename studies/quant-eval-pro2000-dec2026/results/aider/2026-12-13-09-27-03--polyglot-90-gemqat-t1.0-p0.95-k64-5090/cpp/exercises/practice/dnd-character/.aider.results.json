@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-09-27-03--polyglot-90-gemqat-t1.0-p0.95-k64-5090/cpp/exercises/practice/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/gemqat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 58.141332149505615,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 48537,
+    "completion_tokens": 8989,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "e53d7f03202d3ef7571f386bc33f156cf58e94e3"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "e16773c4c45cefc3330fa91d9fef3886dc6a73f7"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "84f9235fcc3614c80fd6b59becf1a8efffa16fee"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "089dcd61f362fafd61eb9c78a70be1ec9bda1a61"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "ce438ab39a5aef5ecb3328ad7763cd91774d2beb"
+        ]
+    ]
+}

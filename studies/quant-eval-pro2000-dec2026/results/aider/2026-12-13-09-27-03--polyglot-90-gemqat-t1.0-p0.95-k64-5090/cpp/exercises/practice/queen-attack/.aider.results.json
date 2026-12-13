@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-13-09-27-03--polyglot-90-gemqat-t1.0-p0.95-k64-5090/cpp/exercises/practice/queen-attack",
+    "testcase": "queen-attack",
+    "model": "openai/gemqat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 10.632033348083496,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 8874,
+    "completion_tokens": 2443,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "804a70931bd5754f5786e0bbe473e7d6fc062600"
+        ],
+        [
+            "d63f4cd877e8012e9df8f706f355fdeedd7eb80f",
+            "c83eaf22523d8cbb64c29fc46604b1a527483ad8"
+        ]
+    ]
+}

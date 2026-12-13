@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-13-10-37-09--polyglot-90-gemq4-t1.0-p0.95-k64-5090/go/exercises/practice/word-search",
+    "testcase": "word-search",
+    "model": "openai/gemq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 59.0068781375885,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 21342,
+    "completion_tokens": 9977,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "cdfb4c4fab031670b8cf7cd591094ab7740302e8"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "7c6e7c6be77892728cd819780dd470a1711a86e4"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "ff6d130ad7634a141b33462b0baf276c4e8589dc"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "b361e78b5c02ab1490507be9476fea5545e131f7"
+        ],
+        [
+            "84a2c254781ed4a2fe7d5da5fac10df906d36894",
+            "aabaccd83227807dbed1e768d59e170bd416c8ad"
+        ]
+    ]
+}

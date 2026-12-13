@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-13-08-07-42--polyglot-90-gemq8-t1.0-p0.95-k64-5090/cpp/exercises/practice/spiral-matrix",
+    "testcase": "spiral-matrix",
+    "model": "openai/gemq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 19.567668914794922,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 8625,
+    "completion_tokens": 2161,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "1c6f39de29cbc50901d9bdcf28c0fb76abae7004"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "83a7efd23802bf8a6e023646af5db830137146d1"
+        ]
+    ]
+}

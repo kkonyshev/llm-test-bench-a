@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-13-08-07-42--polyglot-90-gemq8-t1.0-p0.95-k64-5090/rust/exercises/practice/pig-latin",
+    "testcase": "pig-latin",
+    "model": "openai/gemq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 91.80072784423828,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 15395,
+    "completion_tokens": 13726,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "4b616a9400937f5b266102f078d88933366adeaf"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "21bba37fbc741e15ef70b6a0f2ec7b9296d3d35a"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "17a502395b7b24bd3f30cb4e623450d16ac9325e"
+        ]
+    ]
+}

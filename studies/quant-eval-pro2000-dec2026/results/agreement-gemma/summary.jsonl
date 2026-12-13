@@ -1,0 +1,2 @@
+{"label": "gemq4", "positions": 7970, "top1_agreement": 0.9918, "kl_topk": 0.01755, "ppl_of_reference_text": 1.0244}
+{"label": "gemqat", "positions": 7970, "top1_agreement": 0.9923, "kl_topk": 0.03422, "ppl_of_reference_text": 1.0427}

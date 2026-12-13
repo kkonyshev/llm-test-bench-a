@@ -1,0 +1,51 @@
+{
+    "testdir": "/benchmarks/2026-12-13-08-07-42--polyglot-90-gemq8-t1.0-p0.95-k64-5090/cpp/exercises/practice/zebra-puzzle",
+    "testcase": "zebra-puzzle",
+    "model": "openai/gemq8",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 47.54147982597351,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 23871,
+    "completion_tokens": 4768,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "a00fe9f70c6184177c3334409a119a10b1fbc9b3"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "ca050949f3500c636a55d4e16cc4742eb9b099bb"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "a7de4a803671132e2130e39e9f461642945a34fb"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "c093a84036df86ebc6dd4c39e9384bde2faa0443"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "e55b69f7fcbfc75af415b32d0b4c092702ec078a"
+        ],
+        [
+            "aa191ca01e53d028e7ab2744af7a9b39038a7b15",
+            "bea048dae5b89b5b23f9d49eb8a497430b5ee599"
+        ]
+    ]
+}

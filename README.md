@@ -36,6 +36,9 @@
 | [Ornith-1.5-9B](models/ornith-1.5-9b.md) NVFP4 | vLLM 0.35 | 11,1 % ³ | 84,7 % | 66,2 % | 62,9 % | 78,4 % | 100 / 73 % | 98,8 % |
 | [Nemotron-Nano-9B-v2](models/nemotron-nano-9b-v2.md) Q8_0 | llama.cpp b12986 | 4,4 % | 88,2 % | 86,3 % | 51,9 % | **86,4 %** | 96 / 60 % | 100 % |
 | [Nemotron-Nano-9B-v2](models/nemotron-nano-9b-v2.md) Q4_K_M | llama.cpp b12986 | 3,3 % | 87,9 % | 85,4 % | 50,7 % | **88,0 %** | 96 / 60 % | 100 % |
+| [Gemma-4-E4B](models/gemma-4-e4b.md) Q8_0 | llama.cpp b12986 | 12,2 % | 76,0 % | 86,3 % | 66,6 % | 78,8 % | 100 / 66 % | 100 % |
+| [Gemma-4-E4B](models/gemma-4-e4b.md) QAT Q4_0 | llama.cpp b12986 | 17,8 % | 77,5 % | 84,1 % | 63,4 % | 78,8 % | 100 / 65 % | 100 % |
+| [Gemma-4-E4B](models/gemma-4-e4b.md) Q4_K_M | llama.cpp b12986 | 11,1 % | 77,6 % | 83,2 % | 64,7 % | 78,4 % | 99 / 61 % | 99,8 % |
 
 Aider-90 — доля решённых задач со 2-й попытки (с размышлениями, генерация по карточке модели); остальные тесты — без
 размышлений, жадная генерация. Ссылки на модели и их варианты — [models/links.md](models/links.md). IFEval — доля запросов, выполненных строго целиком; RULER 16K — поиск «иголки» / ответы на вопросы по тексту. ¹ контекст 32K (48K не помещается в 16 ГБ). ² занижено способом отключения размышлений в
@@ -75,6 +78,9 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 | GigaChat4-37B-A4B Q4_K_M | llama.cpp (Docker) | **57,1** · 643 / 581 / — П ⁵ | — | 251,6 · 6 198 / 5 721 Ц † |
 | Nemotron-Nano-9B-v2 Q8_0 | llama.cpp b12986 | 29,4 · 1 676 / 1 662 / — Ц | — | — |
 | Nemotron-Nano-9B-v2 Q4_K_M | llama.cpp b12986 | 40,4 · 1 689 / 1 696 / — Ц | — | — |
+| Gemma-4-E4B Q8_0 | llama.cpp b12986 | 48,4 · 6 096 / 4 847 / — Ц | — | — |
+| Gemma-4-E4B QAT Q4_0 | llama.cpp b12986 | **77,7 · 6 099 / 4 851** / — Ц | — | — |
+| Gemma-4-E4B Q4_K_M | llama.cpp b12986 | 73,3 · 5 876 / 4 680 / — Ц | — | — |
 
 ³ на Fedora не хватает оперативной памяти: Strata включает облегчённый режим (5 из 6 экспертов), часть читается с диска.
 ⁴ замер шёл одновременно с другими запросами к той же модели — генерация неточная.
@@ -88,7 +94,7 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 |---|---|---|
 | **Главный агент** (Claude Code и т. п.) | [DeepSeek V4.1 Flash](models/deepseek-v4.1-flash.md), P620 + RTX 5090 | 90 % в Aider, думает коротко (~7K токенов на задачу), контекст 1M; ~47 ток/с |
 | **Суб-агенты для кода** | [Qwen3.8-Flash-Next NVFP4-GPTQ](models/qwen3.8-flash-next.md), Fedora + RTX 5070 Ti | 92–93 % в Aider, чаще всех решает с первой попытки, ~82 ток/с, контекст 512K |
-| **Служебная модель Open WebUI** (заголовки, теги, запросы) на RTX PRO 2000 | [Qwen3.5-9B Q4_K_M](models/qwen3.5-9b.md) или [BerryLM-OS Q4_K_M](models/berrylm-os.md) | обе целиком в 16 ГБ; Qwen — 100 % валидный JSON; BerryLM быстрее (87 ток/с) и сильнее в знаниях |
+| **Служебная модель Open WebUI** (заголовки, теги, запросы) на RTX PRO 2000 | [Gemma-4-E4B QAT Q4_0](models/gemma-4-e4b.md); если нужны знания или русский — [Qwen3.5-9B Q4_K_M](models/qwen3.5-9b.md) или [BerryLM-OS Q4_K_M](models/berrylm-os.md) | Gemma: 4 ГБ, промпт ~6 000 ток/с, 78 ток/с, JSON 100 %, инструкции 90 %; Qwen — 100 % JSON и знания; BerryLM — 87 ток/с и русский |
 | **Знания, математика, русский** | [BerryLM-OS Q6_K](models/berrylm-os.md) | GSM8K 95 %, MMLU-Pro 75 %, MGSM-ru 84 %; но слаб в правке кода (46 %) |
 | **Знания и общий чат** (карта 24–32 ГБ или с выгрузкой) | [Qwen3.6-35B-A3B](models/qwen3.6-35b-a3b.md) или [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) | лучшие по знаниям (MMLU-Pro 77–78 %), сильны во всём; Qwen3.6 — в инструкциях и русском, Qwen4 — в математике и длинном контексте |
 | **Код на 16-гигабайтной карте целиком** | [Inkling-2-Mini NVFP4 GGUF](models/inkling-2-mini.md) | 64 % в Aider, качество оригинала, 56 ток/с на PRO 2000 |
@@ -103,7 +109,7 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 - **lm-eval** (GSM8K, IFEval, MMLU-Pro, MGSM-ru, RULER) для Qwen3.8-Flash-Next (ждёт свободной службы на Fedora), DeepSeek, Hy4.
 - **Aider** для Qwen3.5-9B. **BFCL** (вызов функций) — пока только у Qwen3.5-9B.
 - **Скорость на RTX PRO 2000** для DeepSeek (не помещается) и **на 5090** для BerryLM и Inkling NVFP4 GGUF в llama.cpp.
-- В работе: Gemma-4-E4B (Q8, Q4_K_M, QAT Q4_0). В очереди: Inkling-2-Mini SQ-10; оценка ответов Open WebUI судьёй DeepSeek для всех моделей.
+- В работе: Inkling-2-Mini SQ-10. В очереди: оценка ответов Open WebUI судьёй DeepSeek для всех моделей.
 
 ## Как устроен репозиторий
 

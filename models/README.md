@@ -15,5 +15,6 @@
 | [GigaChat4-37B-A4B](gigachat4.md) | MoE 37B/4B | Q4_K_M | лучшая в инструкциях (IFEval 87/93 %), самая быстрая генерация; в коде 23–29 % |
 | [Ornith-1.5-9B](ornith-1.5-9b.md) | плотная 9B (архитектура Qwen3.5) | Q8_0, Q4_K_M, NVFP4 | слабее Qwen3.5-9B (MMLU-Pro 64 %, Aider 27–34 %); Q4 = Q8; NVFP4 портит длинный код |
 | [Nemotron-Nano-9B-v2](nemotron-nano-9b-v2.md) | гибрид Mamba-2, 9B | Q8_0, Q4_K_M | инструкции и русская математика на уровне лучших; знания 52 %, код 3–4 % |
+| [Gemma-4-E4B](gemma-4-e4b.md) | ~4B (E4B, PLE) | Q8_0, Q4_K_M, QAT Q4_0 | самая быстрая на PRO 2000 (промпт ~6 000 ток/с), JSON 100 % — служебная модель; код 11–18 % |
 
-В работе: Gemma-4-E4B. В очереди: Inkling-2-Mini SQ-10.
+В работе: Inkling-2-Mini SQ-10.

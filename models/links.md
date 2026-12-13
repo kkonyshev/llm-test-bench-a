@@ -49,7 +49,7 @@
 | [**Nemotron-Nano-9B-v2**](nemotron-nano-9b-v2.md) | оригинал | [nvidia/NVIDIA-Nemotron-Nano-9B-v2](https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2) |
 | | Q8_0 | [bartowski/nvidia_NVIDIA-Nemotron-Nano-9B-v2-GGUF](https://huggingface.co/bartowski/nvidia_NVIDIA-Nemotron-Nano-9B-v2-GGUF) |
 | | Q4_K_M | [bartowski/nvidia_NVIDIA-Nemotron-Nano-9B-v2-GGUF](https://huggingface.co/bartowski/nvidia_NVIDIA-Nemotron-Nano-9B-v2-GGUF) |
-| **Gemma-4-E4B** (страница — после окончания тестов) | оригинал | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) |
+| [**Gemma-4-E4B**](gemma-4-e4b.md) | оригинал | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) |
 | | Q8_0 | [unsloth/gemma-4-E4B-it-GGUF](https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF) |
 | | Q4_K_M | [unsloth/gemma-4-E4B-it-GGUF](https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF) |
 | | QAT Q4_0 (Google) | [google/gemma-4-E4B-it-qat-q4_0-gguf](https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-gguf) |
