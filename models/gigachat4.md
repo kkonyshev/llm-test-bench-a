@@ -4,7 +4,7 @@
 
 ## Что это
 
-- Сбер, MoE 37B / 4B активных, режим размышлений (`reasoning` в шаблоне); **Q4_K_M** GGUF (23 ГБ; токенизатор и шаблон — из [`ai-sage/GigaChat4-37B-A4B`](https://huggingface.co/ai-sage/GigaChat4-37B-A4B))
+- Сбер, MoE 37B / 4B активных, режим размышлений (`reasoning` в шаблоне); **Q4_K_M** ([`ai-sage/GigaChat4-37B-A4B-GGUF`](https://huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF), 23 ГБ; токенизатор и шаблон — из [`ai-sage/GigaChat4-37B-A4B`](https://huggingface.co/ai-sage/GigaChat4-37B-A4B))
   в llama.cpp (Docker-образ `gigachat4-llamacpp` на P620).
 
 ## Качество
