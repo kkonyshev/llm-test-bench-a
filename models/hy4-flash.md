@@ -1,10 +1,11 @@
 # Hy4-Flash (Tencent)
 
-[← все модели](README.md) · [главная](../README.md)
+[← все модели](README.md) · [главная](../README.md) · [ссылки на Hugging Face](links.md)
 
 ## Что это
 
-- Tencent Hy4-Flash, большая MoE (220B / 12B активных); сборка Strata **SQ-128** — 170 ГБ, из них таблица Engram 67 ГБ.
+- Tencent Hy4-Flash ([`tencent/Hy4-flash`](https://huggingface.co/tencent/Hy4-flash)), большая MoE (220B / 12B активных); сборка Strata **SQ-128** —
+  [`strata-engine/Hy4-Flash-Strata`](https://huggingface.co/strata-engine/Hy4-Flash-Strata) `Hy4-Flash-SQ-128.strata`, 170 ГБ, из них таблица Engram 67 ГБ.
 - ~102 ГБ экспертов считает **процессор**; кэш разговоров на диске (до 16 ГБ).
 - Проверяли как возможную замену DeepSeek.
 

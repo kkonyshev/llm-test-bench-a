@@ -1,11 +1,11 @@
 # DeepSeek V4.1 Flash
 
-[← все модели](README.md) · [главная](../README.md)
+[← все модели](README.md) · [главная](../README.md) · [ссылки на Hugging Face](links.md)
 
 ## Что это
 
-- DeepSeek, большая MoE с контекстом до 1M и режимом размышлений.
-- Сборка **IST-DAS 2.25 бита** (~155 ГБ экспертов + таблица Engram 111 ГБ), движок Strata 0.2.8 со своим `strata-dsv41` 0.1.56.
+- DeepSeek, большая MoE с контекстом до 1M и режимом размышлений ([`deepseek-ai/DeepSeek-V4.1-Flash-1017`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)).
+- Сборка **IST-DAS 2.25 бита** — GSQ-RCO IQ2_XS из [`ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF`](https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF) (~155 ГБ экспертов + таблица Engram 111 ГБ), движок Strata 0.2.8 со своим `strata-dsv41` 0.1.56.
   Новая Strata (0.1.66+) DeepSeek больше не предлагает — работает только старая установка.
 - **Главная модель** (главный агент) на P620 + RTX 5090.
 

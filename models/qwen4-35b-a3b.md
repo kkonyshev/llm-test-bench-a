@@ -1,6 +1,6 @@
 # Qwen4-35B-A3B
 
-[← все модели](README.md) · [главная](../README.md)
+[← все модели](README.md) · [главная](../README.md) · [ссылки на Hugging Face](links.md)
 
 ## Что это
 

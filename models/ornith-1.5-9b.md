@@ -1,6 +1,6 @@
 # Ornith-1.5-9B
 
-[← все модели](README.md) · [главная](../README.md)
+[← все модели](README.md) · [главная](../README.md) · [ссылки на Hugging Face](links.md)
 
 ## Что это
 
