@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-14-22-27-23--polyglot-90-q35q4-t0.6-p0.95-k20-5090/javascript/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/q35q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 29.300860166549683,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 7863,
+    "completion_tokens": 3152,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "498bcc888c21aeb250447b7c3419e44dddc78a04"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "776d8cd0437634715ea317126fdfd9c1e293f4e4"
+        ]
+    ]
+}

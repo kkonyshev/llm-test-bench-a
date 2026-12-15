@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-15-00-21-54--polyglot-90-gptoss-t1.0-p1.0-5090/cpp/exercises/practice/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/gptoss",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 81.37979316711426,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 16001,
+    "completion_tokens": 23612,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "667b3c002106c6cf44ddc40556050a6b1fb5eb84"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "866f7d08e825facb687d7750a221a2db4ca8b412"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "0c46340cbbe03e8c230d283fb9de5734833746c4"
+        ]
+    ]
+}

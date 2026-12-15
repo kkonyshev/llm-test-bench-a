@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-15-04-48-13--polyglot-90-g12qat-t1.0-p0.95-k64-5090/go/exercises/practice/kindergarten-garden",
+    "testcase": "kindergarten-garden",
+    "model": "openai/g12qat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 166.83152222633362,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 7424,
+    "completion_tokens": 20916,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "8a6b7dc8c6cf6452f431f0202637a1b4ea6c03b6"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "ffde2a784af2148fe0690f8a7fa975e94dce7037"
+        ]
+    ]
+}

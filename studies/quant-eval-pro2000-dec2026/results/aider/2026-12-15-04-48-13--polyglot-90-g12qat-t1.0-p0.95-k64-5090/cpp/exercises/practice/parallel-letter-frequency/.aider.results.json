@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-15-04-48-13--polyglot-90-g12qat-t1.0-p0.95-k64-5090/cpp/exercises/practice/parallel-letter-frequency",
+    "testcase": "parallel-letter-frequency",
+    "model": "openai/g12qat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 342.1425898075104,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9712,
+    "completion_tokens": 10778,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "edec4277385701ad6f3d403fa954816652b58055"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "593178143c7283fc96be28a7ad2efa040d543426"
+        ]
+    ]
+}

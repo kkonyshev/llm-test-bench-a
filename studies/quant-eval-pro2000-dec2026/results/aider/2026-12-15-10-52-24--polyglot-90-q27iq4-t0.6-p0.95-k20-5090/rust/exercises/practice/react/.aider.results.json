@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-15-10-52-24--polyglot-90-q27iq4-t0.6-p0.95-k20-5090/rust/exercises/practice/react",
+    "testcase": "react",
+    "model": "openai/q27iq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 573.4571192264557,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 5831,
+    "completion_tokens": 8452,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aaebc5a854eb68597d143e0a560048fd0d90d85b",
+            "fd2de4ee1cd26626084e7d4325047830889ea2cc"
+        ],
+        [
+            "aaebc5a854eb68597d143e0a560048fd0d90d85b",
+            "eef42b6da88396e5fa1ad53fa9bd92c9515906b0"
+        ]
+    ]
+}

@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-15-04-48-13--polyglot-90-g12qat-t1.0-p0.95-k64-5090/cpp/exercises/practice/all-your-base",
+    "testcase": "all-your-base",
+    "model": "openai/g12qat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 431.9955577850342,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 37265,
+    "completion_tokens": 54524,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "f67264d0bff20ad8ee80bcf62d5a36542e01390a"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "d468c9265b05954c8291b8a3318d0c5b0baecaf4"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "822adabcc866d36522321d837ae54c1bab31441d"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "6ebfb3afd9ae027c154f88dc401aeb6aaf5d87e1"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "cf1be4f05693b7eb5a3f3ac0c15953ab9ec44aaa"
+        ]
+    ]
+}

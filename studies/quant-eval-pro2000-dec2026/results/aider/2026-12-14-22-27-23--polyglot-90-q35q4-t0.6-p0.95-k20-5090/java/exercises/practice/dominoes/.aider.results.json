@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-14-22-27-23--polyglot-90-q35q4-t0.6-p0.95-k20-5090/java/exercises/practice/dominoes",
+    "testcase": "dominoes",
+    "model": "openai/q35q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 58.69505476951599,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9528,
+    "completion_tokens": 5321,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "e05a71e266e376c1fea3d1383e5f694022af0f83"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "ad05a35b42307d382208c91d10fcf1e285306a1c"
+        ]
+    ]
+}

@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-15-04-48-13--polyglot-90-g12qat-t1.0-p0.95-k64-5090/cpp/exercises/practice/diamond",
+    "testcase": "diamond",
+    "model": "openai/g12qat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 360.043607711792,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 25726,
+    "completion_tokens": 46079,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "b81976ec7a732ead2c01abcfd064e10115b830d6"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "6d822d2d09601485e37dc95c85f90133e273bea8"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "2096159f818c2922524d86651fd446a3191b49ab"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "3284e9a053df80b24400ef56365f7eaf6beb9422"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "83575570672ed552f85d4f02fb5c03fe3191ac1a"
+        ]
+    ]
+}

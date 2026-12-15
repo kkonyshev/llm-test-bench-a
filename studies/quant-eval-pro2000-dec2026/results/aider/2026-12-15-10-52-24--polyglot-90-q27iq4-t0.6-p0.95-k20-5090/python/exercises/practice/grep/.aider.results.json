@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-15-10-52-24--polyglot-90-q27iq4-t0.6-p0.95-k20-5090/python/exercises/practice/grep",
+    "testcase": "grep",
+    "model": "openai/q27iq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 41.227556467056274,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 13603,
+    "completion_tokens": 2171,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aaebc5a854eb68597d143e0a560048fd0d90d85b",
+            "d95f323043334c3cc7dab22e26f8c4617fa7860d"
+        ],
+        [
+            "aaebc5a854eb68597d143e0a560048fd0d90d85b",
+            "3babd9efe67508debefca1adc5653ebc65910eda"
+        ]
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-14-22-27-23--polyglot-90-q35q4-t0.6-p0.95-k20-5090/cpp/exercises/practice/circular-buffer",
+    "testcase": "circular-buffer",
+    "model": "openai/q35q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 548.8618817329407,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 8,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 112096,
+    "completion_tokens": 10722,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "29537a6cbeb1ed1f7ebc7750209ab9ebdec70d6a"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "1fbc258481c33f5fdbb6897208ab4cef495cd0f0"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "e0496cf536b3387f6e048c57910fa89cfba3cc86"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "44b8fbfbb6c29d1972792d50f6f8a9a8fa545f44"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "69c24f436edef07443126fd18ea3f6acd859605d"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "31f3d73e4b76e33a4d893be29945964e275d34a0"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "5e4bd595d7543432e8a65eace3a73303d7ce1fd6"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "7d90b0dab87005d7a59e62d6cdfdaf413f5c28e4"
+        ]
+    ]
+}

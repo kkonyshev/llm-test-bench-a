@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-14-22-27-23--polyglot-90-q35q4-t0.6-p0.95-k20-5090/go/exercises/practice/bowling",
+    "testcase": "bowling",
+    "model": "openai/q35q4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 145.07656931877136,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 40046,
+    "completion_tokens": 11649,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "de17c8da7f7d905a37755706edbb959b8d8c7724"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "2a3801160acf75da483c39fd82a30f682c99d8c0"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "6a8cec0c4a36ea1165327e0258a083e7ab1ad9a4"
+        ],
+        [
+            "bed60fb4508fb9d99ab3c2a3f3aed0bff6a4dd92",
+            "2a6400ac2bb149ff118488fe932e6b3461a02d83"
+        ]
+    ]
+}

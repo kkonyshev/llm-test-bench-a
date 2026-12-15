@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-15-00-21-54--polyglot-90-gptoss-t1.0-p1.0-5090/python/exercises/practice/tree-building",
+    "testcase": "tree-building",
+    "model": "openai/gptoss",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 259.0981020927429,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 14752,
+    "completion_tokens": 46582,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "417d14d696545ade86da4f764e68c502b0a88314"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "6a24beff873e71ba17771dcc1830f2d24915e369"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "b41074b6bbefa7fe76dd59d933c15475d55aca14"
+        ]
+    ]
+}

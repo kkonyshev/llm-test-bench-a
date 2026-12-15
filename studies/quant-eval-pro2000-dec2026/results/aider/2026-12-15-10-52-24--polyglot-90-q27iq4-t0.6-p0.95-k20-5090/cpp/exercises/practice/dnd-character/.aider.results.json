@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-15-10-52-24--polyglot-90-q27iq4-t0.6-p0.95-k20-5090/cpp/exercises/practice/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/q27iq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 115.39034008979797,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 17451,
+    "completion_tokens": 4485,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aaebc5a854eb68597d143e0a560048fd0d90d85b",
+            "c5d7254e3e684a5b6d5a51911f04a335a15c7955"
+        ],
+        [
+            "aaebc5a854eb68597d143e0a560048fd0d90d85b",
+            "ab45329906ead238f69d518f26092d6c21a7e6c5"
+        ],
+        [
+            "aaebc5a854eb68597d143e0a560048fd0d90d85b",
+            "ebe777ddc851ecbd0a29d7e905bce69da5a6fd65"
+        ]
+    ]
+}

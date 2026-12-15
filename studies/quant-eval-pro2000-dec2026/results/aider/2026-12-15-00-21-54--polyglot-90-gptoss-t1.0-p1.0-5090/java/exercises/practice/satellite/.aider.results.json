@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-15-00-21-54--polyglot-90-gptoss-t1.0-p1.0-5090/java/exercises/practice/satellite",
+    "testcase": "satellite",
+    "model": "openai/gptoss",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 191.12541913986206,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 23486,
+    "completion_tokens": 55109,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "b9298a19fa58f12fabdae92856f1a9086b65e9ff"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "0219a16f041aad8f5fe10ed8b760a25e5d21fbe7"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "2b31378c96a82f88735331f7739e546b28664cc6"
+        ]
+    ]
+}

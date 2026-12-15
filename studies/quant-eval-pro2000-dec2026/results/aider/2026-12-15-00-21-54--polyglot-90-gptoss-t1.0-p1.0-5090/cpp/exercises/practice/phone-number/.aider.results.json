@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-15-00-21-54--polyglot-90-gptoss-t1.0-p1.0-5090/cpp/exercises/practice/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/gptoss",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 288.5542161464691,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 21045,
+    "completion_tokens": 68570,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "49b5a0739cc6365d6819e721fd64a41fe3a04333"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "ec2df9587cf00ea3edccbbc0fbdbf96b19f81755"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "030cbbf60798c6aa22c8790fa864da1e1107650e"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "7e874fe54cea3974f56dfcf74765b73b39607181"
+        ]
+    ]
+}

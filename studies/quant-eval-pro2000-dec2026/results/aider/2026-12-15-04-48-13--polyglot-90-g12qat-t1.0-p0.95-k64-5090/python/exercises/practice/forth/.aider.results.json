@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-15-04-48-13--polyglot-90-g12qat-t1.0-p0.95-k64-5090/python/exercises/practice/forth",
+    "testcase": "forth",
+    "model": "openai/g12qat",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 152.69240307807922,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 22185,
+    "completion_tokens": 17418,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "cb1dee7470c89c11ed54559f8d305763bf7d8306"
+        ],
+        [
+            "9e887ff6e5e30f6235ce6f3cf5dc7a69010533c7",
+            "ae891f08241a27198b7e182d4b3ebe452c5a85b9"
+        ]
+    ]
+}

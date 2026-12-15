@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-15-10-52-24--polyglot-90-q27iq4-t0.6-p0.95-k20-5090/java/exercises/practice/satellite",
+    "testcase": "satellite",
+    "model": "openai/q27iq4",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 37.38927412033081,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 5666,
+    "completion_tokens": 2415,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "aaebc5a854eb68597d143e0a560048fd0d90d85b",
+            "e698c4180a26b9f96bdee63220fadd860dc552ca"
+        ],
+        [
+            "aaebc5a854eb68597d143e0a560048fd0d90d85b",
+            "bb8368b5e34d9aa83c69b037764b003971951634"
+        ]
+    ]
+}

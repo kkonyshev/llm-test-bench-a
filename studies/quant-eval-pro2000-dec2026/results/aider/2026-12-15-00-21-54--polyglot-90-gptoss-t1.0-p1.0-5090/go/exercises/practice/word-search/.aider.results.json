@@ -1,0 +1,59 @@
+{
+    "testdir": "/benchmarks/2026-12-15-00-21-54--polyglot-90-gptoss-t1.0-p1.0-5090/go/exercises/practice/word-search",
+    "testcase": "word-search",
+    "model": "openai/gptoss",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 306.43618083000183,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 8,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 8,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 46268,
+    "completion_tokens": 45244,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "0668273bba2075ea866ca3125d52368ba21b9385"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "0152ffde6563f615097e83a7c61a0161ff6f41f4"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "f3dd034dc21449b726874a2c7b8996543fbc78b8"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "f3dd034dc21449b726874a2c7b8996543fbc78b8"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "ba0254c9bfa96431b1adf08fdff102c9e1f4f4b3"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "ba0254c9bfa96431b1adf08fdff102c9e1f4f4b3"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "4939cbd7df6a485eaa2f828edc2c4bc7e13ba082"
+        ],
+        [
+            "ac897d0effc10ffdb6a4ca791f82016091091fbd",
+            "4939cbd7df6a485eaa2f828edc2c4bc7e13ba082"
+        ]
+    ]
+}

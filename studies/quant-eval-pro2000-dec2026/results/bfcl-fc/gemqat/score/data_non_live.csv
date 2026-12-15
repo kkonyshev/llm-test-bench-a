@@ -1,0 +1,2 @@
+Rank,Model,Non-Live Overall Acc,AST Summary,Simple AST,Python Simple AST,Java Simple AST,JavaScript Simple AST,Multiple AST,Parallel AST,Parallel Multiple AST,Irrelevance Detection
+1,GPT-4o-2024-11-20 (FC),84.60%,84.60%,74.42%,90.25%,63.00%,70.00%,91.50%,88.50%,84.00%,87.08%

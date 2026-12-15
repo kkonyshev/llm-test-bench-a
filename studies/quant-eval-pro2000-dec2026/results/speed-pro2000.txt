@@ -111,3 +111,15 @@ inkling-sq10-pro2000 long n=8000: prompt 6025 tok 1535 tok/s, decode 256 tok 38.
 inkling-sq10-pro2000 long n=30000: prompt 22525 tok 1270 tok/s, decode 256 tok 36.0 tok/s
 == inkling-sq10 (strata) 1 x 48K, bench2 rerun | VRAM 12709 MiB
 inkling-sq10-pro2000: decode mean 40.4 tok/s; prefill 2048=1470.0, 8192=1374.0, 32768=1052.0
+== gptoss (llama) 1 x 48K | VRAM 12547 MiB
+gptoss-pro2000: decode mean 91.3 tok/s; prefill 2048=3621.0, 8192=3992.0, 32768=3178.0
+gptoss-pro2000 long n=8000: prompt 6017 tok 4523 tok/s, decode 256 tok 81.0 tok/s
+gptoss-pro2000 long n=30000: prompt 22517 tok 3846 tok/s, decode 256 tok 75.2 tok/s
+== g12qat (llama) 1 x 48K | VRAM 8253 MiB
+g12qat-pro2000: decode mean 35.9 tok/s; prefill 2048=1066.0, 8192=1333.0, 32768=1228.0
+g12qat-pro2000 long n=8000: prompt 6028 tok 1424 tok/s, decode 256 tok 33.5 tok/s
+g12qat-pro2000 long n=30000: prompt 22528 tok 1343 tok/s, decode 256 tok 32.3 tok/s
+== q27iq4 (llama) 1 x 48K | VRAM 15151 MiB
+q27iq4-pro2000: decode mean 18.2 tok/s; prefill 2048=641.0, 8192=706.0, 32768=640.0
+q27iq4-pro2000 long n=8000: prompt 6028 tok 709 tok/s, decode 256 tok 17.3 tok/s
+q27iq4-pro2000 long n=30000: prompt 22528 tok 670 tok/s, decode 256 tok 15.7 tok/s

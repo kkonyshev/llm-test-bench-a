@@ -5,7 +5,7 @@
 Все модели декабрьских тестов. Для каждого варианта — репозиторий, из которого скачаны веса; если несколько вариантов из
 одного репозитория, ссылка повторяется. Строка **«оригинал»** — карточка исходной модели с описанием (веса оттуда в тестах
 не использовались, кроме Inkling-2-Mini, которая выпущена сразу в NVFP4 + MXFP8). Источники сверены с именами скачанных
-файлов; все ссылки проверены 13.12.2026. Модели октябрьских тестов брались из библиотеки Ollama — см. [архив](../archive/2026-10-ollama/).
+файлов; все ссылки проверены 13.12.2026 (новые — 15.12). Модели октябрьских тестов брались из библиотеки Ollama — см. [архив](../archive/2026-10-ollama/).
 
 | Модель | Вариант | Карточка |
 |---|---|---|
@@ -49,6 +49,13 @@
 | [**Nemotron-Nano-9B-v2**](nemotron-nano-9b-v2.md) | оригинал | [nvidia/NVIDIA-Nemotron-Nano-9B-v2](https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2) |
 | | Q8_0 | [bartowski/nvidia_NVIDIA-Nemotron-Nano-9B-v2-GGUF](https://huggingface.co/bartowski/nvidia_NVIDIA-Nemotron-Nano-9B-v2-GGUF) |
 | | Q4_K_M | [bartowski/nvidia_NVIDIA-Nemotron-Nano-9B-v2-GGUF](https://huggingface.co/bartowski/nvidia_NVIDIA-Nemotron-Nano-9B-v2-GGUF) |
+| [**Qwen3.8-27B**](qwen3.8-27b.md) | оригинал | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) |
+| | UD-IQ4_XS | [unsloth/Qwen3.8-27B-GGUF](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF) |
+| | NVFP4 (не тестировалась: 22 ГБ) | [nvidia/Qwen3.8-27B-NVFP4](https://huggingface.co/nvidia/Qwen3.8-27B-NVFP4) |
+| [**Gemma-4-12B**](gemma-4-12b.md) | оригинал | [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) |
+| | QAT Q4_0 (Google) | [google/gemma-4-12B-it-qat-q4_0-gguf](https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf) |
+| [**gpt-oss-20b**](gpt-oss-20b.md) (OpenAI) | оригинал (MXFP4) | [openai/gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) |
+| | MXFP4 GGUF | [ggml-org/gpt-oss-20b-GGUF](https://huggingface.co/ggml-org/gpt-oss-20b-GGUF) |
 | [**Gemma-4-E4B**](gemma-4-e4b.md) | оригинал | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) |
 | | Q8_0 | [unsloth/gemma-4-E4B-it-GGUF](https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF) |
 | | Q4_K_M | [unsloth/gemma-4-E4B-it-GGUF](https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF) |
