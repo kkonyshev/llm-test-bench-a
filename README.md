@@ -65,7 +65,7 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 
 | Модель, вариант | BFCL | simple Python | multiple | parallel | parallel multiple | irrelevance | Судья |
 |---|---|---|---|---|---|---|---|
-| [Qwen3.8-27B](models/qwen3.8-27b.md) UD-IQ4_XS | **87,5 %** | **96,8** | **96,5** | 86,5 | 87,5 | 64,6 | — ¹ |
+| [Qwen3.8-27B](models/qwen3.8-27b.md) UD-IQ4_XS | **87,5 %** | **96,8** | **96,5** | 86,5 | 87,5 | 64,6 | 4,00 ¹ |
 | [Qwen3.6-35B-A3B](models/qwen3.6-35b-a3b.md) Q8_0 | 86,4 % | 93,0 | 89,0 | 91,0 | **89,5** | 91,7 | 3,71 |
 | [Qwen3.5-9B](models/qwen3.5-9b.md) Q4_K_M | 85,6 % | 93,8 | 94,5 | 88,0 | 88,0 | 82,5 | 3,81 |
 | [Gemma-4-E4B](models/gemma-4-e4b.md) Q8_0 | 85,2 % | 92,0 | 93,5 | 90,0 | 86,5 | 89,6 | 3,67 |
@@ -81,23 +81,21 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 | [Qwen3.5-9B](models/qwen3.5-9b.md) NVFP4 W4A4 (vLLM) ⁶ | 80,5 % | 93,5 | 93,0 | 76,5 | 81,0 | 84,6 | 3,69 |
 | [Inkling-2-Mini](models/inkling-2-mini.md) оригинал (vLLM) ⁵ | 79,8 % | 93,3 | 89,0 | 86,5 | 81,5 | 81,3 | 3,96 |
 | [Inkling-2-Mini](models/inkling-2-mini.md) NVFP4 GGUF ⁷ | 77,9 % | 92,0 | 88,0 | 90,5 | 80,0 | 84,6 | 3,92 |
+| [Inkling-2-Mini](models/inkling-2-mini.md) UD-Q4_K_XL ³ | 77,6 % | 91,8 | 88,5 | 89,0 | 80,5 | 84,2 | — |
 | [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) Q4_K_M | 71,9 % | 89,8 | 91,5 | 66,5 | 72,5 | 75,0 | **4,06** |
-| [Inkling-2-Mini](models/inkling-2-mini.md) UD-Q4_K_XL ³ | 53,2 % | 52,0 | 56,0 | 73,0 | 62,5 | **92,5** | — |
 | [GigaChat4-37B-A4B](models/gigachat4.md) Q4_K_M | 42,2 % ⁴ | 93,3 | 94,5 | 0 | 0 | 75,4 | 3,74 |
 | [gpt-oss-20b](models/gpt-oss-20b.md) MXFP4, low | 41,2 % ⁴ | 92,3 | 89,5 | 0 | 0 | 70,8 | 3,36 |
 
 Судья — для остальных вариантов: Inkling SQ-15 3,98; Qwen3.5-9B Q8 3,82; Ornith Q8 3,75, NVFP4 3,74;
 BerryLM Q4 3,73. Разные прогоны судьи сведены через общий вариант Qwen3.5-9B Q4_K_M (3,76–3,86 в разных прогонах) — разница
 меньше ~0,1 — шум.
-¹ ещё не оценена (нужен DeepSeek на 5090). ² 48K × 4: с 64K модель не помещается в 16 ГБ. ³ 32K × 4, 8 слоёв экспертов на CPU;
-провал simple / multiple при хорошем irrelevance — вероятно, наш шаблон без размышлений (`inkling-nothink.jinja`) мешает разбору
-вызовов в llama.cpp; SQ-10 той же модели — 81 %. ⁴ 0 % в parallel / parallel multiple: через llama.cpp модель выдаёт только один
+¹ в одном прогоне с Qwen3.5-9B Q4_K_M (3,82) и Gemma-4-E4B QAT (3,44): +0,18 к общему варианту — на уровне Qwen3.8-Flash-Next. ² 48K × 4: с 64K модель не помещается в 16 ГБ. ³ 32K × 4, 8 слоёв экспертов на CPU, встроенный шаблон модели с `reasoning_effort: none`; с нашим шаблоном
+`inkling-nothink.jinja` было 53,2 % — он ломает разбор вызовов в llama.cpp. ⁴ 0 % в parallel / parallel multiple: через llama.cpp модель выдаёт только один
 вызов за ход — одиночные вызовы на уровне лучших. ⁵ vLLM 0.35, парсер `inkling`, без размышлений; слабее в простых вызовах на Java / JavaScript
 (43 / 50 %), на проверочный запрос о погоде отвечает текстом вместо вызова. ⁶ vLLM 0.35, парсер `qwen3_coder`, 40K × 4; против Q4_K_M
 той же модели теряет в parallel (−11,5 п.п.) и parallel multiple (−7) — квантование активаций или разбор вызовов vLLM, по одному
 прогону не разделить. ⁷ llama.cpp, 32K × 4, 2 слоя экспертов на CPU, встроенный шаблон модели с `reasoning_effort: none`;
-Python simple 92 %, но Java / JavaScript 27 / 40 % (у оригинала 43 / 50 %). С этим шаблоном вызовы разбираются нормально — значит,
-провал UD-Q4_K_XL (³) действительно из-за нашего `inkling-nothink.jinja`.
+Python simple 92 %, но Java / JavaScript 27 / 40 % (у оригинала 43 / 50 %). С этим шаблоном вызовы разбираются нормально (см. ³).
 
 ## Скорость
 

@@ -38,10 +38,11 @@
 | RULER variable tracking 4K / 16K | **100 / 100 %** | 100 / 100 % | **17 / 3 %** | **0 / 0 %** ⁴ | — |
 | RULER common words 4K / 16K | 100 / 99 % | 100 / 98 % | 40 / 59 % | 90 / 98 % ⁴ | — |
 | [Open WebUI](../methods/openwebui-tasks.md): валидный JSON | 99,2 % | 96,9 % | 99,6 % | 99,6 % | — |
-| [BFCL](../methods/lm-eval.md#bfcl) non-live (стандартный вызов инструментов) | 79,8 % | 77,9 % ⁵ | — | **81,2 %** | 53,2 % ⁶ |
+| [BFCL](../methods/lm-eval.md#bfcl) non-live (стандартный вызов инструментов) | 79,8 % | 77,9 % ⁵ | — | **81,2 %** | 77,6 % ⁶ |
 
 ⁵ llama.cpp, встроенный шаблон модели с `reasoning_effort: none`, 32K × 4, 2 слоя экспертов на CPU; Java / JavaScript simple — 27 / 40 %.
-⁶ с нашим шаблоном `inkling-nothink.jinja` — он, видимо, мешает разбору вызовов: NVFP4 GGUF со встроенным шаблоном — 77,9 %.
+⁶ llama.cpp, 32K × 4, 8 слоёв экспертов на CPU, встроенный шаблон с `reasoning_effort: none`. С нашим шаблоном
+`inkling-nothink.jinja` было 53,2 % — этот шаблон ломает разбор вызовов в llama.cpp; для инструментов его не использовать.
 ⁴ Strata, как и vLLM без прокси, закрывает заготовку ответа RULER — variable tracking у Strata-сборок занижен движком; сравнивать SQ-10 и SQ-15 можно между собой, но не с оригиналом и GGUF.
 
 ## Скорость
