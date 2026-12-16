@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-16-21-04-31--polyglot-90-qbasalt-card-basalt/cpp/exercises/practice/robot-name",
+    "testcase": "robot-name",
+    "model": "openai/qbasalt",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 80.19813966751099,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 17350,
+    "completion_tokens": 6785,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "78d2187bb024f091b304c290b7bb6e6f1267a0d4"
+        ],
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "62ad2a4366ab836531e2853d7c88f1eacf8ac0c0"
+        ],
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "aba33ba47f237b6af3adbf29171b16b00273ed36"
+        ],
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "5ce2110b39bd4efdff22f165fa292bdc1faa353d"
+        ]
+    ]
+}

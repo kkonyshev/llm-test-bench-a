@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-16-21-04-31--polyglot-90-qbasalt-card-basalt/python/exercises/practice/grep",
+    "testcase": "grep",
+    "model": "openai/qbasalt",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 114.11229848861694,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 41680,
+    "completion_tokens": 8497,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "4f93cd6a1db0bec4a70ce200b3dc193cc68537ff"
+        ],
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "f9723d96991f25e9565aed6de866cf11a49c291c"
+        ],
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "60ac7781844bda8a2dcd0ef9d91528e6ae841c73"
+        ],
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "377520c36389da272dea07ec7c3cae7c342dce75"
+        ]
+    ]
+}

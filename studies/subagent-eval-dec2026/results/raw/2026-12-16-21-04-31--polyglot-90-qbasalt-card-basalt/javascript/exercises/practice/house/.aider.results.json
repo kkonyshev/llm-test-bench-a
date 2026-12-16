@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-16-21-04-31--polyglot-90-qbasalt-card-basalt/javascript/exercises/practice/house",
+    "testcase": "house",
+    "model": "openai/qbasalt",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 89.1058259010315,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 12089,
+    "completion_tokens": 11573,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "12eb861de7f12c43cd19edb17f6ba74a6878042a"
+        ],
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "5382e00addf9daebe9ebb975cb179198cbc0ae14"
+        ]
+    ]
+}

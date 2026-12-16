@@ -1,0 +1,34 @@
+{
+    "testdir": "/benchmarks/2026-12-16-21-04-31--polyglot-90-qbasalt-card-basalt/cpp/exercises/practice/yacht",
+    "testcase": "yacht",
+    "model": "openai/qbasalt",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 75.22176456451416,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9433,
+    "completion_tokens": 8968,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "1d6e9ea3d437c65e8c4cdfdcd3366e1cba1bcde3"
+        ],
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "7e8aac3bca2b5d400435e623093cb1b658e50806"
+        ]
+    ]
+}

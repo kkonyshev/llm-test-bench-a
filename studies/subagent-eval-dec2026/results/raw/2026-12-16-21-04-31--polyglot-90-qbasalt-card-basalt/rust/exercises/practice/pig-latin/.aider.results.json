@@ -1,0 +1,30 @@
+{
+    "testdir": "/benchmarks/2026-12-16-21-04-31--polyglot-90-qbasalt-card-basalt/rust/exercises/practice/pig-latin",
+    "testcase": "pig-latin",
+    "model": "openai/qbasalt",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 53.773826122283936,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 2746,
+    "completion_tokens": 7702,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "06f418977eda9af00336c5f78d42d63f064a57d1"
+        ]
+    ]
+}

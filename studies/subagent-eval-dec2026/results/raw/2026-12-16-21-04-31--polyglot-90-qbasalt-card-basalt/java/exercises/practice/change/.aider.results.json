@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-16-21-04-31--polyglot-90-qbasalt-card-basalt/java/exercises/practice/change",
+    "testcase": "change",
+    "model": "openai/qbasalt",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 55.8087592124939,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9081,
+    "completion_tokens": 6230,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "87e3a9366c82f37d7e5e85e5d0d10cfe12c8bc0b"
+        ],
+        [
+            "5f7fc0b9dad3f772b694bbe69e8b5c80eabc965a",
+            "9e34cabbfeaaa93c59bd1beec798d2f9908e168b"
+        ]
+    ]
+}

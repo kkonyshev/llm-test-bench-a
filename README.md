@@ -26,7 +26,7 @@
 | [Qwen3.8-27B](models/qwen3.8-27b.md) UD-IQ4_XS (плотная) | llama.cpp b12986 | **72,2 %** | 90,4 % | 81,3 % | 76,6 % | 84,8 % | **100 / 71 %** | 99,8 % |
 | [Qwen3.6-35B-A3B](models/qwen3.6-35b-a3b.md) Q8_0 | Strata (Aider) / llama.cpp b12986 | 70,0 % | 87,8 % | 83,4 % | **77,4 %** | **86,4 %** | 100 / 75 % | **100 %** |
 | [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) Q4_K_M | llama.cpp b12986 | 66,7 % | 90,1 % | 79,3 % | **77,9 %** | 83,6 % | 99 / **76 %** | 98,8 % |
-| [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) NVFP4, KV nvfp4 | basalt 0.8.0 | идёт | 90,1 % | 78,2 % | 76,0 % | 84,8 % | 96 / 72 % | 99,2 % |
+| [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) NVFP4, KV nvfp4 | basalt 0.8.0 | 66,7 % | 90,1 % | 78,2 % | 76,0 % | 84,8 % | 96 / 72 % | 99,2 % |
 | [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) Balanced | Strata 0.2.26 | 63,3 % | ◦ | ◦ | ◦ | ◦ | ◦ | ◦ |
 | [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) Compact | Strata 0.2.26 | 35,5 % ⁴ | ◦ | ◦ | ◦ | ◦ | ◦ | ◦ |
 | [Inkling-2-Mini](models/inkling-2-mini.md) NVFP4 GGUF | llama.cpp b12986 | 64,4 % ¹ | 90,0 % | 65,4 % | 69,6 % | 72,0 % ² | 100 / 73 % | 96,9 % |

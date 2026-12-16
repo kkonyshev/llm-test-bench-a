@@ -137,8 +137,10 @@
 | RULER поиск / вопросы, 16K | 96 / 72 % | 99 / 76 % |
 | BFCL non-live | **84,6 %** (parallel 91,5) | 71,9 % (parallel 66,5) |
 | Open WebUI: валидный JSON | 99,2 % | 98,8 % |
+| Aider-90 (с размышлениями, 48K): 2-я / 1-я попытка | 66,7 / 24,4 % | 66,7 / 27,8 % |
 
-lm-eval на 4 слотах занял 2 часа. Aider-90 и оценка судьёй — идут. Данные: `results/lm-eval/`, `results/bfcl-fc/`.
+lm-eval на 4 слотах занял 2 часа, Aider-90 — 2,4 часа (в среднем ~11,9K токенов ответа на задачу). Оценка судьёй — идёт.
+Данные: `results/lm-eval/`, `results/bfcl-fc/`, Aider — [`../subagent-eval-dec2026/results/raw/2026-12-16-21-04-31--polyglot-90-qbasalt-card-basalt/`](../subagent-eval-dec2026/results/raw/2026-12-16-21-04-31--polyglot-90-qbasalt-card-basalt/).
 
 ## Данные
 
