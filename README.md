@@ -26,7 +26,7 @@
 | [Qwen3.8-27B](models/qwen3.8-27b.md) UD-IQ4_XS (плотная) | llama.cpp b12986 | **72,2 %** | 90,4 % | 81,3 % | 76,6 % | 84,8 % | **100 / 71 %** | 99,8 % |
 | [Qwen3.6-35B-A3B](models/qwen3.6-35b-a3b.md) Q8_0 | Strata (Aider) / llama.cpp b12986 | 70,0 % | 87,8 % | 83,4 % | **77,4 %** | **86,4 %** | 100 / 75 % | **100 %** |
 | [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) Q4_K_M | llama.cpp b12986 | 66,7 % | 90,1 % | 79,3 % | **77,9 %** | 83,6 % | 99 / **76 %** | 98,8 % |
-| [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) NVFP4 | basalt 0.8.0 | идёт | идёт | идёт | идёт | идёт | идёт | идёт |
+| [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) NVFP4, KV nvfp4 | basalt 0.8.0 | идёт | 90,1 % | 78,2 % | 76,0 % | 84,8 % | 96 / 72 % | 99,2 % |
 | [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) Balanced | Strata 0.2.26 | 63,3 % | ◦ | ◦ | ◦ | ◦ | ◦ | ◦ |
 | [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) Compact | Strata 0.2.26 | 35,5 % ⁴ | ◦ | ◦ | ◦ | ◦ | ◦ | ◦ |
 | [Inkling-2-Mini](models/inkling-2-mini.md) NVFP4 GGUF | llama.cpp b12986 | 64,4 % ¹ | 90,0 % | 65,4 % | 69,6 % | 72,0 % ² | 100 / 73 % | 96,9 % |
@@ -37,7 +37,7 @@
 | [BerryLM-OS](models/berrylm-os.md) Q6_K | llama.cpp (PR #30234) | 45,6 % | **95,1 %** | 82,8 % | **74,6 %** | 84,0 % | 100 / 71 % | 97,7 % |
 | [Gemma-4-12B](models/gemma-4-12b.md) QAT Q4_0 | llama.cpp b12986 | 43,3 % | 88,0 % | **89,1 %** | 74,6 % | 84,8 % | 100 / 64 % | **100 %** |
 | [gpt-oss-20b](models/gpt-oss-20b.md) MXFP4, reasoning low | llama.cpp b12986 | 40,0 % ⁵ | 86,1 % | 72,3 % | 47,2 % | 81,6 % | 88 / 62 % | 99,4 % |
-| [gpt-oss-20b](models/gpt-oss-20b.md) MXFP4, reasoning high | llama.cpp b12986 | (40,0 % ⁵) | 93,8 % | 88,4 % | идёт | 80,4 % | — | — |
+| [gpt-oss-20b](models/gpt-oss-20b.md) MXFP4, reasoning high | llama.cpp b12986 | (40,0 % ⁵) | 93,8 % | 88,4 % | 52,4 % | 80,4 % | — | — |
 | [BerryLM-OS](models/berrylm-os.md) Q4_K_M | llama.cpp (PR #30234) | 36,7 % | 94,7 % | 81,7 % | 73,8 % | 84,8 % | 100 / **79 %** | 97,7 % |
 | [Qwen3.5-9B](models/qwen3.5-9b.md) Q4_K_M | llama.cpp b12986 | 26,7 % | 86,5 % | 83,4 % | 71,9 % | **84,8 %** | 100 / 70 % | **100 %** |
 | [Qwen3.5-9B](models/qwen3.5-9b.md) BF16 (эталон) | llama.cpp b12986 | — | 84,7 % | **84,1 %** | 71,8 % | 83,2 % | 100 / 71 % | 100 % |
@@ -69,6 +69,7 @@ llama.cpp, см. [страницу модели](models/inkling-2-mini.md#ого
 |---|---|---|---|---|---|---|---|
 | [Qwen3.8-27B](models/qwen3.8-27b.md) UD-IQ4_XS | **87,5 %** | **96,8** | **96,5** | 86,5 | 87,5 | 64,6 | 4,00 ¹ |
 | [Qwen3.6-35B-A3B](models/qwen3.6-35b-a3b.md) Q8_0 | 86,4 % | 93,0 | 89,0 | 91,0 | **89,5** | 91,7 | 3,71 |
+| [Qwen4-35B-A3B](models/qwen4-35b-a3b.md) NVFP4 (basalt) ⁸ | 84,6 % | 93,5 | 92,5 | 91,5 | 84,5 | 74,2 | идёт |
 | [Qwen3.5-9B](models/qwen3.5-9b.md) Q4_K_M | 85,6 % | 93,8 | 94,5 | 88,0 | 88,0 | 82,5 | 3,81 |
 | [Gemma-4-E4B](models/gemma-4-e4b.md) Q8_0 | 85,2 % | 92,0 | 93,5 | 90,0 | 86,5 | 89,6 | 3,67 |
 | [Gemma-4-E4B](models/gemma-4-e4b.md) Q4_K_M | 84,7 % | 91,0 | 91,0 | 88,0 | 88,5 | 88,3 | 3,62 |
@@ -97,7 +98,8 @@ BerryLM Q4 3,73. Разные прогоны судьи сведены чере�
 (43 / 50 %), на проверочный запрос о погоде отвечает текстом вместо вызова. ⁶ vLLM 0.35, парсер `qwen3_coder`, 40K × 4; против Q4_K_M
 той же модели теряет в parallel (−11,5 п.п.) и parallel multiple (−7) — квантование активаций или разбор вызовов vLLM, по одному
 прогону не разделить. ⁷ llama.cpp, 32K × 4, 2 слоя экспертов на CPU, встроенный шаблон модели с `reasoning_effort: none`;
-Python simple 92 %, но Java / JavaScript 27 / 40 % (у оригинала 43 / 50 %). С этим шаблоном вызовы разбираются нормально (см. ³).
+Python simple 92 %, но Java / JavaScript 27 / 40 % (у оригинала 43 / 50 %). С этим шаблоном вызовы разбираются нормально (см. ³). ⁸ basalt 0.8.0, 4 × 48K, KV nvfp4; против Q4_K_M
+в llama.cpp (71,9 %) намного лучше в parallel (91,5 против 66,5) — скорее всего, разбор нескольких вызовов за ход у basalt; Java / JavaScript — 58 / 58 %.
 
 ## Скорость
 
