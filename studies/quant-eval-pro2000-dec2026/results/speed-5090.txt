@@ -1,0 +1,32 @@
+== inkling-nvfp4-gguf 48K x 1 | VRAM 16813 MiB
+inkling-nvfp4-gguf: decode mean 147.8 tok/s; prefill 2048=3584.0, 8192=4505.0, 32768=3408.0
+inkling-nvfp4-gguf long n=8000: prompt 6027 tok 4349 tok/s, decode 256 tok 141.8 tok/s
+inkling-nvfp4-gguf long n=30000: prompt 22515 tok 4462 tok/s, decode 256 tok 133.7 tok/s
+== inkling-ud-q4_k_xl 48K x 1 | VRAM 19133 MiB
+inkling-ud-q4_k_xl: decode mean 139.7 tok/s; prefill 2048=3384.0, 8192=4419.0, 32768=3350.0
+inkling-ud-q4_k_xl long n=8000: prompt 6027 tok 4771 tok/s, decode 256 tok 132.7 tok/s
+inkling-ud-q4_k_xl long n=30000: prompt 22515 tok 4354 tok/s, decode 256 tok 126.0 tok/s
+== gemma-4-e4b-qat 48K x 1 | VRAM 4285 MiB
+gemma-4-e4b-qat: decode mean 254.5 tok/s; prefill 2048=14572.0, 8192=21736.0, 32768=21059.0
+gemma-4-e4b-qat long n=8000: prompt 6024 tok 24210 tok/s, decode 256 tok 243.5 tok/s
+gemma-4-e4b-qat long n=30000: prompt 22524 tok 25001 tok/s, decode 256 tok 223.5 tok/s
+== gemma-4-e4b-q8 48K x 1 | VRAM 6531 MiB
+gemma-4-e4b-q8: decode mean 189.2 tok/s; prefill 2048=14524.0, 8192=21935.0, 32768=21270.0
+gemma-4-e4b-q8 long n=8000: prompt 6024 tok 24318 tok/s, decode 256 tok 183.0 tok/s
+gemma-4-e4b-q8 long n=30000: prompt 22524 tok 25300 tok/s, decode 256 tok 172.4 tok/s
+== gemma-4-12b-qat 48K x 1 | VRAM 8677 MiB
+gemma-4-12b-qat: decode mean 155.4 tok/s; prefill 2048=2620.0, 8192=5053.0, 32768=5258.0
+gemma-4-12b-qat long n=8000: prompt 6028 tok 5280 tok/s, decode 256 tok 148.4 tok/s
+gemma-4-12b-qat long n=30000: prompt 22528 tok 6400 tok/s, decode 256 tok 143.3 tok/s
+== gpt-oss-20b 48K x 1 | VRAM 12879 MiB
+gpt-oss-20b: decode mean 340.8 tok/s; prefill 2048=11884.0, 8192=16250.0, 32768=11535.0
+gpt-oss-20b long n=8000: prompt 6077 tok 20470 tok/s, decode 256 tok 316.9 tok/s
+gpt-oss-20b long n=30000: prompt 22517 tok 18168 tok/s, decode 256 tok 295.9 tok/s
+== qwen3.8-27b-iq4_xs 48K x 1 | VRAM 16859 MiB
+qwen3.8-27b-iq4_xs: decode mean 80.5 tok/s; prefill 2048=2190.0, 8192=3117.0, 32768=3009.0
+qwen3.8-27b-iq4_xs long n=8000: prompt 6028 tok 3208 tok/s, decode 256 tok 81.7 tok/s
+qwen3.8-27b-iq4_xs long n=30000: prompt 22527 tok 3241 tok/s, decode 256 tok 77.4 tok/s
+== qwen3.5-9b-q4_k_m 48K x 1 | VRAM 7225 MiB
+qwen3.5-9b-q4_k_m: decode mean 198.1 tok/s; prefill 2048=5748.0, 8192=9356.0, 32768=9280.0
+qwen3.5-9b-q4_k_m long n=8000: prompt 6028 tok 10070 tok/s, decode 256 tok 196.4 tok/s
+qwen3.5-9b-q4_k_m long n=30000: prompt 22528 tok 10211 tok/s, decode 256 tok 181.3 tok/s

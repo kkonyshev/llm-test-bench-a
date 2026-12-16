@@ -26,6 +26,7 @@
 | | Q4_K_M (+ MTP) | [ggml-org/Qwen4-35B-A3B-GGUF](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF) |
 | | Balanced (Strata) | [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) |
 | | Compact (Strata) | [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) |
+| | NVFP4 (basalt) | [jesdga/Qwen4-35B-A3B-Basalt](https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt) · движок [jesdga95/basalt](https://github.com/jesdga95/basalt) |
 | [**Inkling-2-Mini**](inkling-2-mini.md) | оригинал (NVFP4 + MXFP8) — тестировался | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 | | NVFP4 GGUF | [WhiskyAKM/Inkling-2-Mini-NVFP4-GGUF](https://huggingface.co/WhiskyAKM/Inkling-2-Mini-NVFP4-GGUF) |
 | | SQ-15 (Strata) | [strata-engine/Inkling-2-Mini-Strata](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) |

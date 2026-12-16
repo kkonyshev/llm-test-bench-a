@@ -77,7 +77,8 @@ BerryLM-OS Q6_K (MoE 18,3B, ~3B активных), llama.cpp, 8 слотов × 
 (потоковые ответы: vLLM не отдаёт замеры llama.cpp; скорость на запрос — по токенам после первого, поэтому с BerryLM
 сравнима примерно). Данные: [W4A4](../studies/quant-eval-pro2000-dec2026/results/conc-q35-nvfp4.json),
 [W4A16](../studies/quant-eval-pro2000-dec2026/results/conc-q35-nvfp4-w4a16.json),
-[Inkling](../studies/quant-eval-pro2000-dec2026/results/conc-inkgguf.json).
+[Inkling](../studies/quant-eval-pro2000-dec2026/results/conc-inkgguf.json),
+[Gemma QAT](../studies/quant-eval-pro2000-dec2026/results/conc-gemqat.json), [Qwen3.5 Q4](../studies/quant-eval-pro2000-dec2026/results/conc-q35q4.json).
 
 | Модель, движок, конфигурация | 1 запрос, ток/с (промпт ~220 / ~1 700) | 8 запросов: суммарно | 8: на запрос | 8: первый токен (длинный) |
 |---|---|---|---|---|
@@ -85,6 +86,15 @@ BerryLM-OS Q6_K (MoE 18,3B, ~3B активных), llama.cpp, 8 слотов × 
 | Qwen3.5-9B NVFP4 W4A16, vLLM 0.35, 40K на всех | 42 / 39 | 281 / 180 | 38 / 29 | 4,3 с |
 | [BerryLM-OS](../models/berrylm-os.md) Q6_K, llama.cpp, 8 × 5K | **72 / 58** | 168 / 111 | 25 / 22 | 4,6 с |
 | [Inkling-2-Mini](../models/inkling-2-mini.md) NVFP4 GGUF, llama.cpp, 8 × 4K, 4 слоя экспертов на CPU | 48 / 33 | 110 / 53 | 16 / 12 | 21 с |
+| [Gemma-4-E4B](../models/gemma-4-e4b.md) QAT Q4_0, llama.cpp, 8 × 5K | **77 / 61** | **339** / 226 | **45 / 37** | 2,6 с |
+| [Qwen3.5-9B](../models/qwen3.5-9b.md) Q4_K_M, llama.cpp, 8 × 5K | 47 / 40 | 252 / 148 | 37 / 30 | 6,4 с |
+
+У Gemma QAT и Qwen3.5 Q4 при 4 запросах сумма проседает (128 / 83 ток/с — меньше, чем при 2), при 8 снова растёт —
+похоже на особенность распределения слотов в llama.cpp; по одному прогону не разобрать.
+
+**Qwen4-35B-A3B NVFP4 на движке basalt** (другая машина: Dell T5810, PCIe 3.0 x8, 16 ГБ RAM) — 4 слота дают до 160 ток/с
+суммарно на коротких промптах, один запрос — ~100 ток/с; замеры для 6 режимов сервера и контекста до 56K —
+[`studies/basalt-t5810-dec2026/`](../studies/basalt-t5810-dec2026/).
 
 Плотная 9B в vLLM масштабируется почти линейно (×7 при 8 запросах): веса читаются один раз на шаг для всех запросов,
 а кэш контекста у vLLM общий (40K на всех, а не по 5K на слот). Здесь Blackwell помогает: W4A4 считает промпт на FP4-ядрах,
