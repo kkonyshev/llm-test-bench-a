@@ -55,6 +55,7 @@ MGSM-ru — с нашим пересчётом):
 | Q4_K_M, 16 слоёв экспертов на CPU, 48K | RTX PRO 2000 | llama.cpp b12986 | 40,6 ¹ · 577 / 907 / 1 141 / — |
 | **NVFP4**, 1 × 32K ‡ | RTX PRO 2000 (Dell T5810, PCIe 3.0 x8, 16 ГБ RAM) | basalt 0.8.0 | **~100** · 2 095 / 3 650 / 3 858 (28K) / — П |
 | NVFP4, 2 × 64K ‡ | то же | basalt 0.8.0 | 93 · 1 581 / — / 2 717 (28K) / — П; на 56K — 81 · 1 761 |
+| NVFP4, 4 × 48K, 2 карты ‡ | две RTX PRO 2000 (bot1, 22.12) | basalt 0.8.0 | **~100** · 2 495 / 4 977 / 7 910 (28K) / — |
 | Balanced † | RTX 5090 | Strata 0.2.26 | **243,9** · 3 068 / 3 083 / 3 051 / — (целиком) |
 | Q4_K_M + MTP † | RTX 5090 | llama.cpp b12986 | 209,9 · **5 343 / 7 155 / 7 851** / — (целиком) |
 | Balanced † | RTX 5070 Ti | Strata 0.2.26 | 32,6 · 601 / 582 / — / — (не помещается) |
@@ -69,7 +70,8 @@ MGSM-ru — с нашим пересчётом):
 
 Другая машина: Dell Precision T5810, Xeon E5-1630 v3, 16 ГБ DDR4-2133 одной планкой, PCIe 3.0 x8. Сумма по всем запросам,
 ток/с, при 8 (у 2 × 64K — при 4) одновременных запросах; ответ 256 токенов. Полные таблицы, один поток и выводы —
-[`studies/basalt-t5810-dec2026/`](../studies/basalt-t5810-dec2026/).
+[`studies/basalt-t5810-dec2026/`](../studies/basalt-t5810-dec2026/). Повтор 22.12 на двух картах, режим 4 × 48K —
+[`studies/basalt-bot1-2gpu-dec2026/`](../studies/basalt-bot1-2gpu-dec2026/).
 
 | Режим сервера (слотов × контекст) | промпт 1K | 7,5K | 15K | 28K | 56K | один запрос, генерация |
 |---|---|---|---|---|---|---|
@@ -101,4 +103,5 @@ MGSM-ru — с нашим пересчётом):
 
 - Aider: [`studies/subagent-eval-dec2026/results/`](../studies/subagent-eval-dec2026/results/), llama.cpp Docker — [`studies/subagent-eval-dec2026/qwen4-server/`](../studies/subagent-eval-dec2026/qwen4-server/)
 - lm-eval: `studies/quant-eval-pro2000-dec2026/results/lm-eval/qwen4/`; скорость PRO 2000 — [`speed-pro2000.txt`](../studies/quant-eval-pro2000-dec2026/results/speed-pro2000.txt)
-- basalt NVFP4 (скорость, параллельные запросы, скрипты): [`studies/basalt-t5810-dec2026/`](../studies/basalt-t5810-dec2026/)
+- basalt NVFP4 (скорость, параллельные запросы, скрипты): [`studies/basalt-t5810-dec2026/`](../studies/basalt-t5810-dec2026/);
+  две карты, 22.12: [`studies/basalt-bot1-2gpu-dec2026/`](../studies/basalt-bot1-2gpu-dec2026/)
