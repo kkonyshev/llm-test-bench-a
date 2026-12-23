@@ -8,13 +8,13 @@
   ([`Qwen/Qwen3.8-Flash-Next`](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)).
 - В 16–32 ГБ целиком не помещается: Strata держит горячих экспертов в кэше на видеокарте, остальные — в оперативной памяти
   и подкачивает по PCIe. С MTP или черновой моделью DFlash2 для ускорения генерации.
-- **Рабочая модель суб-агентов** на Fedora (RTX 5070 Ti), сборка NVFP4-GPTQ.
+- **Рабочая модель суб-агентов** на Fedora (с 23 декабря RTX PRO 4000, раньше RTX 5070 Ti), сборка NVFP4-GPTQ.
 
 ## Варианты, которые тестировали
 
 | Вариант | Файл | Размер | Движок | Где |
 |---|---|---|---|---|
-| **NVFP4-GPTQ** | [`Maximilian228/Qwen3.8-Flash-Next-NVFP4-GPTQ-Strata`](https://huggingface.co/Maximilian228/Qwen3.8-Flash-Next-NVFP4-GPTQ-Strata) — эксперты пересжаты из BF16 методом GPTQ | 75 ГБ (120 ГБ с таблицей PLE) | Strata | Fedora 5070 Ti, P620 5090 / PRO 2000 |
+| **NVFP4-GPTQ** | [`Maximilian228/Qwen3.8-Flash-Next-NVFP4-GPTQ-Strata`](https://huggingface.co/Maximilian228/Qwen3.8-Flash-Next-NVFP4-GPTQ-Strata) — эксперты пересжаты из BF16 методом GPTQ | 75 ГБ (120 ГБ с таблицей PLE) | Strata | Fedora 5070 Ti / PRO 4000, P620 5090 / PRO 2000 |
 | **IQ3_S** (GSQ-RCO) | Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S | 78 ГБ | Strata | Fedora 5070 Ti, P620 5090 / PRO 2000 |
 | NVFP4-NVIDIA | [`nvidia/Qwen3.8-Flash-Next-NVFP4`](https://huggingface.co/nvidia/Qwen3.8-Flash-Next-NVFP4) (простое округление), для Strata — `Maximilian228/…-NVIDIA-NVFP4-Strata` | 71 ГБ | Strata | только скорость (ноябрь) |
 | UD-Q4_K_XL | `unsloth` | 104–111 ГБ | Strata | только скорость; в Strata 0.1.66 падает |
@@ -51,6 +51,8 @@ UD-Q4_K_XL — 93,1 % / 0,056; **IQ3_S — 87,7 % / 0,144** ([`docs/NVFP4.md`](h
 |---|---|---|---|
 | NVFP4-GPTQ | RTX 5090 (P620) | Strata 0.2.x | 112,4 · 813 / 3 042 / 7 159 / **8 174** |
 | NVFP4-GPTQ | RTX 5070 Ti, Gen 5 x16 | Strata 0.2.x | 82,3 · 2 096 / 4 231 / 4 281 / 4 008 |
+| NVFP4-GPTQ | RTX 5070 Ti, Gen 5 x16, 23.12 | Strata 0.1.73 | 83,1 · 2 063 / 4 233 / 4 230 / 3 996 |
+| NVFP4-GPTQ | RTX PRO 4000, Gen 5 x16, 23.12 | Strata 0.1.73 | 80,7 · 2 156 / 3 512 / 3 926 / 3 851 |
 | NVFP4-GPTQ | RTX 5070 Ti, «x8» | Strata 0.2.x | 78,0 · 1 856 / 2 826 / 2 811 / 2 685 |
 | NVFP4-GPTQ | RTX PRO 2000 | Strata 0.2.26 + MTP | 61,6 · 1 008 / 1 466 / 1 517 / 1 513 |
 | IQ3_S | RTX 5090 (P620) | Strata 0.2.x | **210,6** · 3 073 / 5 756 / 7 603 / — |
@@ -85,10 +87,12 @@ UD-Q4_K_XL — 93,1 % / 0,056; **IQ3_S — 87,7 % / 0,144** ([`docs/NVFP4.md`](h
 - lm-eval, задачи Open WebUI и BFCL для NVFP4-GPTQ — против рабочей службы Strata на Fedora (без размышлений: `reasoning_effort: none`
   через прокси; lm-eval 4 запроса × 32K, BFCL — служба с 1 слотом). Для IQ3_S не планируются — служба работает на GPTQ, переключать её ради теста не стали (см. [пробелы](../README.md#пробелы-и-почему)).
 - Скорость ноября и декабря — разные версии движка Strata (0.1.55–0.1.66 и 0.1.73); сравнивать с осторожностью.
+  Замер PRO 4000 23.12 сравнивать с прогоном 5070 Ti того же дня на engine 0.1.73, не с ноябрьской строкой.
+  Подробно: [`studies/strata-pro4000-fedora-dec2026/`](../studies/strata-pro4000-fedora-dec2026/).
 - NVFP4-GPTQ и NVIDIA на 5090 в Fedora и в P620 менялись местами по скорости (NVIDIA +11–17 % в Fedora, GPTQ +30 % в P620).
 
 ## Данные
 
 - Aider: [`studies/subagent-eval-dec2026/results/`](../studies/subagent-eval-dec2026/results/) (SUMMARY, tasks-matrix, by-language)
-- Скорость: [`studies/engine-bench-strata-pcie-nov2026/`](../studies/engine-bench-strata-pcie-nov2026/), [`studies/engine-bench-strata-nov2026/`](../studies/engine-bench-strata-nov2026/)
+- Скорость: [`studies/engine-bench-strata-pcie-nov2026/`](../studies/engine-bench-strata-pcie-nov2026/), [`studies/engine-bench-strata-nov2026/`](../studies/engine-bench-strata-nov2026/), [`studies/strata-pro4000-fedora-dec2026/`](../studies/strata-pro4000-fedora-dec2026/)
 - Октябрь (Ollama/Strata, свой тест на код и рассуждение): IQ3_S в Strata — 23/23 и 12/12, [`CHAMPIONS.md`](../archive/2026-10-ollama/CHAMPIONS.md)

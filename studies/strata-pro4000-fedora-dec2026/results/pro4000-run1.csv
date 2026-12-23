@@ -1,0 +1,9 @@
+time,label,model,kind,prompt_tokens,completion_tokens,ttft_s,tok_s
+2026-12-23 12:46:45,strata-pro4000-qwen-flash,qwen3.8-flash-next-nvfp4-nvfp4,decode,35,239,0.29,85.0
+2026-12-23 12:46:45,strata-pro4000-qwen-flash,qwen3.8-flash-next-nvfp4-nvfp4,decode,29,256,0.29,71.3
+2026-12-23 12:46:45,strata-pro4000-qwen-flash,qwen3.8-flash-next-nvfp4-nvfp4,decode,29,256,0.29,83.6
+2026-12-23 12:46:45,strata-pro4000-qwen-flash,qwen3.8-flash-next-nvfp4-nvfp4,decode1k,33,1024,0.32,84.0
+2026-12-23 12:46:45,strata-pro4000-qwen-flash,qwen3.8-flash-next-nvfp4-nvfp4,prefill2048,1975,16,0.96,2067.0
+2026-12-23 12:46:45,strata-pro4000-qwen-flash,qwen3.8-flash-next-nvfp4-nvfp4,prefill8192,7812,16,2.25,3479.0
+2026-12-23 12:46:45,strata-pro4000-qwen-flash,qwen3.8-flash-next-nvfp4-nvfp4,prefill32768,31159,16,7.95,3921.0
+2026-12-23 12:46:45,strata-pro4000-qwen-flash,qwen3.8-flash-next-nvfp4-nvfp4,prefill131072,124547,16,32.34,3852.0
