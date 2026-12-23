@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-22-23-46-35--polyglot-90-muse-card/javascript/exercises/practice/rational-numbers",
+    "testcase": "rational-numbers",
+    "model": "openai/muse",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 440.9773471355438,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 8746,
+    "completion_tokens": 16604,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "6d7bab0912e923b44f38cd0e6d0b3efc8ebbbab1"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "a3848e8c9dd19083229d003417609ebf165a8059"
+        ]
+    ]
+}

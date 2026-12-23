@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-22-23-46-35--polyglot-90-muse-card/cpp/exercises/practice/clock",
+    "testcase": "clock",
+    "model": "openai/muse",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 1635.9941606521606,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 27934,
+    "completion_tokens": 52140,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "7a5ca0646ec3ddcc49d28d3e6fb9ed698652b507"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "e1e7b95d7efc80e89c43b1154f7ef6f0e125211e"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "18fa63de099142626e8dbc201fd1ea3fdd74f94d"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "b19d109ca049a44e6d8140844cca84c0369eb086"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "e77a4c613f2c026a0b407299e6dda9ded077c183"
+        ]
+    ]
+}

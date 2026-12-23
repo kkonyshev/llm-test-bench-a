@@ -1,0 +1,16 @@
+Muse Glimmer 1.5 30B NVFP4 on bot1, 2026-12-22
+Scored from /tmp/muse-quality-full-2026-12-22/quality_rows.txt against ref_glimmer15_bf16_assistant.safetensors.
+410 conversations, 315157 assistant rows. 7 long conversations skipped (max_context 5120).
+Overall matches basalt-bench: KLD 0.053721, top-1 92.71%, missing reference ids 5727457.
+
+kind rows mean_kld top1 convs
+chat 176421 0.063554 91.3548% 150
+code 57777 0.031108 95.7007% 80
+multi 55328 0.064909 91.6643% 70
+reason 17720 0.013284 97.4266% 60
+tools 7911 0.011919 97.6994% 50
+long 0 skipped 7
+all 315157 0.053721 92.7065% 410
+
+Published nvfp4, 417 conversations including long:
+chat 0.0636 / 91.37%, code 0.0311 / 95.70%, long 0.0567 / 93.76%, multi 0.0648 / 91.64%, reason 0.0132 / 97.45%, tools 0.0119 / 97.78%, all 0.0538 / 92.74%.

@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-22-23-46-35--polyglot-90-muse-card/go/exercises/practice/pov",
+    "testcase": "pov",
+    "model": "openai/muse",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 173.45154356956482,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 8042,
+    "completion_tokens": 5493,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "6befe70016217240dfe1113fd93f88f2d06df1c9"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "11b1cb60ebe9202296eb8ffd7849c940bb49e81d"
+        ]
+    ]
+}

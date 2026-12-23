@@ -1,0 +1,8 @@
+{
+ "tasks": 480,
+ "json_ok": 99.6,
+ "schema_ok": 99.6,
+ "judge_anchor_q4": 3.721,
+ "judge_model": 4.456,
+ "judge_note": "anchor q4 = Qwen3.5-9B Q4_K_M, 3.75-3.86 in published runs; compare the model to the anchor of the same run"
+}

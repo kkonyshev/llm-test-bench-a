@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-22-23-46-35--polyglot-90-muse-card/cpp/exercises/practice/sublist",
+    "testcase": "sublist",
+    "model": "openai/muse",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 1090.2212083339691,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 17351,
+    "completion_tokens": 30492,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "a771d2706380e917e7becc532a90d6c05c27dd9a"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "76d4f3fce4774e5da37399a368197c1a51f258fa"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "2e17361b4301f668d5a467e6fee38f7d3ba3fd05"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "15b70accb2a865f42d119bd43df89b0f5229d71d"
+        ]
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-22-23-46-35--polyglot-90-muse-card/cpp/exercises/practice/all-your-base",
+    "testcase": "all-your-base",
+    "model": "openai/muse",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 691.4351863861084,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 22705,
+    "completion_tokens": 22288,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "4c3c40d207119995e723f95e92f010d44dd47a80"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "91a81c82872cf3597a7b85bbfd4a55e70eda7a63"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "a51807ef944452d327594b9aa6c4a818121318c1"
+        ],
+        [
+            "bb38a8a6c1e21cd332ea2bf693b4ca2b4862e0db",
+            "433b03647967907774e6cf202b2e73ff1eafe4e5"
+        ]
+    ]
+}

@@ -14,3 +14,4 @@
 | [`quant-eval-pro2000-dec2026/`](quant-eval-pro2000-dec2026/) | 7–12 декабря | форматы квантования Qwen3.5-9B; Inkling-2-Mini и BerryLM-OS; скорость RTX PRO 2000 |
 | [`basalt-t5810-dec2026/`](basalt-t5810-dec2026/) | 16 декабря | Qwen4-35B-A3B NVFP4 на движке basalt (RTX PRO 2000 в Dell T5810): один поток и параллельные запросы, 6 режимов, контекст до 56K |
 | [`basalt-bot1-2gpu-dec2026/`](basalt-bot1-2gpu-dec2026/) | 22 декабря | basalt на двух RTX PRO 2000 в той же машине (bot1): E5-2680 v4, 32 ГБ, `split` 4 × 48K, затем `peer`, 8 слотов, 0.10.0 и одна карта |
+| [`muse-glimmer-bot1-dec2026/`](muse-glimmer-bot1-dec2026/) | 22–23 декабря | Muse Glimmer 1.5 30B NVFP4 на basalt 0.10.0, две RTX PRO 2000: качество, RULER, Aider-90, скорость |

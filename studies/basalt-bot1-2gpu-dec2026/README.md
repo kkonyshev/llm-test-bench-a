@@ -1,6 +1,6 @@
 # Qwen4-35B-A3B NVFP4 на basalt: две RTX PRO 2000 (22 декабря 2026)
 
-[← исследования](../README.md) · [главная](../../README.md) · [модель](../../models/qwen4-35b-a3b.md) · [замер 16.12 на одной карте](../basalt-t5810-dec2026/)
+[← исследования](../README.md) · [главная](../../README.md) · [модель](../../models/qwen4-35b-a3b.md) · [замер 16.12 на одной карте](../basalt-t5810-dec2026/) · [Muse Glimmer на тех же картах](../muse-glimmer-bot1-dec2026/)
 
 ## Что и на чём
 

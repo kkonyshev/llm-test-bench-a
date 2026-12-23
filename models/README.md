@@ -9,6 +9,7 @@
 | [Hy4-Flash](hy4-flash.md) | MoE 220B, эксперты на CPU | SQ-128 | 74 %, ~10 ток/с — не замена DeepSeek |
 | [Qwen3.6-35B-A3B](qwen3.6-35b-a3b.md) | MoE 35B/3B | Q8_0 | лучшая по знаниям (MMLU-Pro 77 %) вместе с Qwen4; 70 % в Aider |
 | [Qwen4-35B-A3B](qwen4-35b-a3b.md) | MoE 35B/3B | Q4_K_M, Balanced, Compact | MMLU-Pro 78 %, GSM8K 90 %; в коде 63–67 %; Compact сильно хуже |
+| [Muse Glimmer 1.5](muse-glimmer-1.5.md) | плотная 30B | NVFP4 (basalt) | Aider 78 %, GSM8K 97 %, MMLU-Pro 80 %; на двух PRO 2000 около 26 ток/с; размышления не выключаются |
 | [Inkling-2-Mini](inkling-2-mini.md) | MoE, выпущена в NVFP4 | оригинал, NVFP4 GGUF, SQ-15, SQ-10, UD-Q4_K_XL | 62–64 % в Aider; SQ-15 теряет в коде, SQ-10 — везде |
 | [BerryLM-OS](berrylm-os.md) | MoE 18,3B/3,2B, русский | Q6_K, Q4_K_M | лучшая по знаниям и математике, самая быстрая на PRO 2000, слаба в коде |
 | [Qwen3.5-9B](qwen3.5-9b.md) | плотная 9B | BF16, Q8_0, Q4_K_M, NVFP4 W4A16 / W4A4 | исследование форматов: Q4 = BF16, NVFP4 −1…4 п.п. |

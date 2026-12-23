@@ -5,7 +5,7 @@
 Все модели декабрьских тестов. Для каждого варианта — репозиторий, из которого скачаны веса; если несколько вариантов из
 одного репозитория, ссылка повторяется. Строка **«оригинал»** — карточка исходной модели с описанием (веса оттуда в тестах
 не использовались, кроме Inkling-2-Mini, которая выпущена сразу в NVFP4 + MXFP8). Источники сверены с именами скачанных
-файлов; все ссылки проверены 13.12.2026 (новые — 15.12). Модели октябрьских тестов брались из библиотеки Ollama — см. [архив](../archive/2026-10-ollama/).
+файлов; все ссылки проверены 13.12.2026 (новые — 15.12, Muse Glimmer — 23.12). Модели октябрьских тестов брались из библиотеки Ollama — см. [архив](../archive/2026-10-ollama/).
 
 | Модель | Вариант | Карточка |
 |---|---|---|
@@ -27,6 +27,8 @@
 | | Balanced (Strata) | [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) |
 | | Compact (Strata) | [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) |
 | | NVFP4 (basalt) | [jesdga/Qwen4-35B-A3B-Basalt](https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt) · движок [jesdga95/basalt](https://github.com/jesdga95/basalt) |
+| [**Muse Glimmer 1.5 30B**](muse-glimmer-1.5.md) | оригинал | [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| | NVFP4 (basalt) | [jesdga/Muse-Glimmer-1.5-Basalt](https://huggingface.co/jesdga/Muse-Glimmer-1.5-Basalt) · движок [jesdga95/basalt](https://github.com/jesdga95/basalt) |
 | [**Inkling-2-Mini**](inkling-2-mini.md) | оригинал (NVFP4 + MXFP8) — тестировался | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 | | NVFP4 GGUF | [WhiskyAKM/Inkling-2-Mini-NVFP4-GGUF](https://huggingface.co/WhiskyAKM/Inkling-2-Mini-NVFP4-GGUF) |
 | | SQ-15 (Strata) | [strata-engine/Inkling-2-Mini-Strata](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) |
