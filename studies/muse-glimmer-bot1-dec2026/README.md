@@ -112,10 +112,10 @@ KLD разных моделей между собой не сравнивает�
 
 ## Данные
 
-- Скорость: [`results/single-split-4x48k.json`](results/single-split-4x48k.json), [`results/conc-split-4x48k.json`](results/conc-split-4x48k.json), [`results/speed-run.log`](results/speed-run.log)
+- Скорость: [`results/single-split-4x48k.json`](results/single-split-4x48k.json), [`results/conc-split-4x48k.json`](results/conc-split-4x48k.json)
 - lm-eval: [`results/lm-eval/`](results/lm-eval/), пересчёт MGSM-ru — [`results/lm-eval/mgsm_ru/rescored.json`](results/lm-eval/mgsm_ru/rescored.json)
 - Aider: [`results/aider-score.txt`](results/aider-score.txt), исходы задач — [`results/aider/`](results/aider/)
 - Судья: [`results/judge.json`](results/judge.json). Тексты чатов Open WebUI в репозиторий не входят.
-- Совпадение с BF16: [`results/quality-full-run.log`](results/quality-full-run.log), [`results/quality-by-kind.txt`](results/quality-by-kind.txt)
-- Короткий bench: [`results/bench-short-run.log`](results/bench-short-run.log)
+- Совпадение с BF16: [`results/quality-by-kind.txt`](results/quality-by-kind.txt). Итог полного прогона: KLD 0,053721, top-1 92,71 %, отношение перплексий 1,076601.
+- Короткий bench: диалог 44,4 ток/с, структура 205,8, проза 29,5.
 - Скрипты скорости: [`single_ctx.py`](scripts/single_ctx.py), [`conc_ctx.py`](scripts/conc_ctx.py)
